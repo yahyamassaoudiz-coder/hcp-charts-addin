@@ -1,6 +1,6 @@
 # Rapport de mappage des indicateurs
 
-Généré le 2026-11-29T10:20:12.819Z — source https://data.gov.ma/data/api/3/action — 82 jeux HCP.
+Généré le 2026-11-30T11:32:31.148Z — source https://data.gov.ma/data/api/3/action — 82 jeux HCP.
 
 Corrigez les lignes 🟡/🟠 dans `src/constants/indicatorMap.json` puis mettez `"locked": true`.
 
