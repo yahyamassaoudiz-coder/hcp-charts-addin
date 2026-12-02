@@ -305,7 +305,7 @@ export const INDICATORS = BASE_INDICATORS.map((base) => {
   if (m) {
     for (const k of MAP_FIELDS) if (m[k] !== undefined) merged[k] = m[k];
     merged.fieldName = m.valueField || base.fieldName;
-    merged.mapped = !!m.mapped && !!(m.resourceUrl || (m.datastoreActive && m.resourceId));
+    merged.mapped = !!m.mapped && !!(m.resourceUrl || (m.datastoreActive && m.resourceId) || m.derived || m.worldbank);
     if (!merged.regionField) merged.availableRegions = "national";
   }
   // GitHub Pages build: data comes from nightly snapshots (public/data/<id>.json)
