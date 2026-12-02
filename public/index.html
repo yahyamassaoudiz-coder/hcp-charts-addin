@@ -57,7 +57,7 @@
 
   <h2>Catalogue complet HCP</h2>
   <p id="cat-meta" class="muted">Chargement…</p>
-  <div class="scroll"><table><thead><tr><th>Thème</th><th>Jeux de données</th><th>Annuels</th><th>Trimestriels</th><th>Mensuels</th></tr></thead><tbody id="cat-rows"></tbody></table></div>
+  <div class="scroll"><table><thead><tr><th>Thème</th><th>Indicateurs</th><th>Annuels</th><th>Trimestriels</th><th>Mensuels</th></tr></thead><tbody id="cat-rows"></tbody></table></div>
   <p class="muted">Dans l'outil, onglet <b>Catalogue complet</b> : choisissez un jeu, cochez les valeurs de ses dimensions (région, sexe, âge, produit…) et la période.</p>
 </main>
 <script>
@@ -77,9 +77,9 @@
     }
   }).catch(() => { document.getElementById("data-meta").textContent = "État des données indisponible."; });
   fetch("data/catalog/index.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : Promise.reject()).then(c => {
-    document.getElementById("cat-meta").textContent = `${c.count} jeux de données HCP (data.gov.ma) · actualisé le ${new Date(c.generatedAt).toLocaleString("fr-FR")}`;
+    document.getElementById("cat-meta").textContent = `${c.count} indicateurs de la Base de données statistiques du HCP · actualisé le ${new Date(c.generatedAt).toLocaleString("fr-FR")}`;
     const by = {};
-    for (const d of c.datasets) { const t = (by[d.theme] ||= { n: 0, annual: 0, quarterly: 0, monthly: 0 }); t.n++; t[d.freq] = (t[d.freq] || 0) + 1; }
+    for (const d of c.datasets) { const t = (by[d.theme || "Autres"] ||= { n: 0, annual: 0, quarterly: 0, monthly: 0 }); t.n++; t[d.freq] = (t[d.freq] || 0) + 1; }
     const tb = document.getElementById("cat-rows");
     for (const [theme, t] of Object.entries(by).sort((a, b) => b[1].n - a[1].n)) {
       const tr = document.createElement("tr");

@@ -73,3 +73,29 @@ describe("catalog selection", () => {
     expect(keywordsOf("Produit intérieur brut aux prix courants")).toContain("pib");
   });
 });
+
+describe("BDS (bds.hcp.ma) conversion", async () => {
+  const { cubeFromBds, flattenTree } = await import("../../scripts/build-bds.js");
+  const ind = {
+    code: "I1", label: "Taux de chômage", metaData: { unit: "%", frequency: "T", source: "Enquête Emploi", definitionFr: "ND" },
+    periods: ["2025T2", "2025T1", "2024T4"],
+    dimensions: [
+      { id: 2, rank: 2, label: "Sexe", modalites: [{ id: 21, rank: 2, label: "Femmes", total: false }, { id: 20, rank: 1, label: "Total", total: true }] },
+      { id: 1, rank: 1, label: "Milieu", modalites: [{ id: 10, rank: 1, label: "Urbain", total: false }, { id: 11, rank: 2, label: "National", total: true }] }
+    ],
+    data: { "11.20_2025T2": { value: "12.8" }, "11.20_2025T1": { value: "13,7" }, "11.20_2024T4": { value: "13.3" },
+            "10.21_2025T2": { value: "ND" }, "10.21_2025T1": { value: null }, "99.20_2025T1": { value: "1" } }
+  };
+  it("sorts dimensions/values by rank, periods chronologically, decodes keyed values", () => {
+    const c = cubeFromBds(ind);
+    expect(c.freq).toBe("quarterly");
+    expect(c.periods.map(p => p.key)).toEqual(["2024-Q4", "2025-Q1", "2025-Q2"]);
+    expect(c.dims).toEqual([{ name: "Milieu", values: ["Urbain", "National"], default: "National" }, { name: "Sexe", values: ["Total", "Femmes"], default: "Total" }]);
+    expect(c.rows).toEqual([{ d: [1, 0], v: [13.3, 13.7, 12.8] }]);    // empty row and unknown id dropped
+    expect(c.meta).toMatchObject({ unit: "%", source: "Enquête Emploi", definition: undefined });
+  });
+  it("flattens the theme tree", () => {
+    expect(flattenTree([{ label: "Economie", subjects: [{ label: "Prix", subSubjects: [{ label: "IPC", indicators: [{ code: "I9", label: "IPC" }] }] }] }]))
+      .toEqual([{ code: "I9", label: "IPC", theme: "Economie", subject: "Prix", subSubject: "IPC" }]);
+  });
+});

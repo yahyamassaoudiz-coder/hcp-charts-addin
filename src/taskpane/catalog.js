@@ -55,7 +55,7 @@ export function labelsFor(doc, picked, startIdx, endIdx) {
     xAxisTitle: AXIS[doc.freq] || "Période",
     yAxisTitle: unit || "",
     hasYAxis: !!unit,
-    sourceNote: `Source : HCP — data.gov.ma${doc.meta?.source ? ` (${doc.meta.source})` : ""}`
+    sourceNote: `Source : HCP${doc.source === "bds" ? " — Base de données statistiques" : " — data.gov.ma"}${doc.meta?.source && !/^HCP$/i.test(doc.meta.source) ? ` (${doc.meta.source})` : ""}`
   };
 }
 
@@ -75,7 +75,7 @@ export function mountCatalog(host, { base, onChange }) {
   host.innerHTML =
     '<label class="filter-label" for="input-catalog-search"><span class="filter-label__icon">🗂️</span> Jeu de données HCP ' +
     '<span id="catalog-count" class="filter-badge" data-count="0">0</span></label>' +
-    '<div class="filter-search"><input type="text" id="input-catalog-search" class="filter-search__input" placeholder="Rechercher : chômage, PIB, prix, région…" aria-label="Rechercher un jeu de données"/></div>' +
+    '<div class="filter-search"><input type="text" id="input-catalog-search" class="filter-search__input" placeholder="Rechercher parmi les indicateurs HCP : chômage, PIB, prix, région…" aria-label="Rechercher un jeu de données"/></div>' +
     '<div id="catalog-list" class="indicator-list catalog-list" role="listbox" aria-label="Jeux de données HCP"></div>' +
     '<div id="catalog-detail" class="catalog-detail" hidden></div>';
   const list = host.querySelector("#catalog-list");
@@ -85,7 +85,7 @@ export function mountCatalog(host, { base, onChange }) {
   function renderList() {
     const q = fold(st.query);
     const items = (st.index?.datasets || []).filter(d => !q || q.split(" ").every(w =>
-      fold(d.title + " " + (d.keywords || "") + " " + d.dims.map(x => x.name).join(" ")).includes(w)));
+      fold(d.title + " " + d.code + " " + (d.subject || "") + " " + (d.subSubject || "") + " " + (d.keywords || "") + " " + d.dims.map(x => x.name).join(" ")).includes(w)));
     host.querySelector("#catalog-count").textContent = String(st.index?.datasets.length || 0);
     if (st.error) { list.innerHTML = '<div class="indicator-no-results" style="display:block">' + escapeHtml(st.error) + '</div>'; return; }
     if (!st.index) { list.innerHTML = '<div class="indicator-no-results" style="display:block">Chargement du catalogue…</div>'; return; }
@@ -100,8 +100,8 @@ export function mountCatalog(host, { base, onChange }) {
       const sel = st.doc?.id === d.id;
       html += '<button type="button" class="catalog-item' + (sel ? " catalog-item--selected" : "") + '" data-id="' + escapeHtml(d.id) + '" role="option" aria-selected="' + sel + '">' +
         '<span class="catalog-item__title">' + escapeHtml(shortTitle(d.title)) + '</span>' +
-        '<span class="catalog-item__meta">' + escapeHtml(FREQ_LABELS[d.freq] || "") + " · " + escapeHtml(d.first || "") + " → " + escapeHtml(d.last || "") +
-        (d.unit ? " · " + escapeHtml(d.unit) : "") + '</span></button>';
+        '<span class="catalog-item__meta">' + (d.subSubject ? escapeHtml(d.subSubject) + " · " : "") + escapeHtml(FREQ_LABELS[d.freq] || "") + " · " + escapeHtml(d.first || "") + " → " + escapeHtml(d.last || "") +
+        (d.unit ? " · " + escapeHtml(d.unit) : "") + (d.discontinued ? " · arrêté" : "") + '</span></button>';
     }
     list.innerHTML = html;
   }
@@ -114,7 +114,7 @@ export function mountCatalog(host, { base, onChange }) {
     let html = '<div class="catalog-detail__head"><b>' + escapeHtml(shortTitle(doc.title)) + '</b>' +
       '<span>' + escapeHtml([FREQ_LABELS[doc.freq], meta.unit, meta.source].filter(Boolean).join(" · ")) + '</span>' +
       (meta.definition ? '<details><summary>Définition</summary><p>' + escapeHtml(meta.definition) + '</p></details>' : "") +
-      '<a href="' + escapeHtml(doc.url) + '" target="_blank" rel="noopener">Voir sur data.gov.ma</a></div>';
+      '<a href="' + escapeHtml(doc.url) + '" target="_blank" rel="noopener">' + (doc.source === "bds" ? "Base de données statistiques du HCP" : "Voir sur data.gov.ma") + (doc.code ? " · " + escapeHtml(doc.code) : "") + '</a></div>';
     doc.dims.forEach((dim, di) => {
       const n = st.picked[di]?.size || 0;
       html += '<div class="catalog-dim"><div class="catalog-dim__head"><span>' + escapeHtml(dim.name) + '</span>' +

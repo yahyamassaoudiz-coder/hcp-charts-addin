@@ -35,6 +35,13 @@ export function parsePeriod(header) {
     const y = +raw;
     return { key: raw, label: raw, freq: "annual", year: y };
   }
+  // BDS API notation: 2025T4, 2026M10, 2025S1
+  if ((m = /^((?:19|20)\d{2})T([1-4])$/.exec(raw))) return { key: `${m[1]}-Q${m[2]}`, label: `T${m[2]} ${m[1]}`, freq: "quarterly", year: +m[1] };
+  if ((m = /^((?:19|20)\d{2})M(1[0-2]|0?[1-9])$/.exec(raw))) {
+    const mo = +m[2];
+    return { key: `${m[1]}-${String(mo).padStart(2, "0")}`, label: `${MONTH_LABELS[mo - 1]} ${m[1]}`, freq: "monthly", year: +m[1] };
+  }
+  if ((m = /^((?:19|20)\d{2})S([12])$/.exec(raw))) return { key: `${m[1]}-H${m[2]}`, label: `S${m[2]} ${m[1]}`, freq: "semiannual", year: +m[1] };
   if ((m = /^T\s*([1-4])\s*[-/ ]\s*((?:19|20)\d{2})$/i.exec(raw)) || (m = /^((?:19|20)\d{2})\s*[-/ ]?\s*T\s*([1-4])$/i.exec(raw))) {
     const [q, y] = /^T/i.test(raw) ? [+m[1], +m[2]] : [+m[2], +m[1]];
     return { key: `${y}-Q${q}`, label: `T${q} ${y}`, freq: "quarterly", year: y };
@@ -56,6 +63,6 @@ export function dominantFrequency(periods) {
   return Object.entries(c).sort((a, b) => b[1] - a[1])[0]?.[0] || null;
 }
 
-export const FREQ_LABELS = { annual: "Annuelle", quarterly: "Trimestrielle", monthly: "Mensuelle" };
+export const FREQ_LABELS = { annual: "Annuelle", semiannual: "Semestrielle", quarterly: "Trimestrielle", monthly: "Mensuelle" };
 
 export default { parsePeriod, dominantFrequency, FREQ_LABELS };
