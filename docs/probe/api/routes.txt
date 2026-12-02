@@ -1,0 +1,62 @@
+cfg:environmentInjector=i(ot)
+    chunk-PHBLNOBF.js: environmentInjector=i(ot)
+
+cfg:environmentInjector:this._environmentInjector})))}static \u0275fac=function(a){r
+    chunk-PHBLNOBF.js: environmentInjector:this._environmentInjector})))}static \u0275fac=function(a){return new(a||t)}
+
+api/v1
+    chunk-APQT6EWX.js: …viders:[]]}var Hd=new D("");function w0(){return[{provide:Hd,useFactory:gv},{provide:Sn,multi:!0,useExisting:Hd}]}var bv={production:!0,uri:"https://bds.hcp.ma/api/v1",errorMessages:{serverError:"Un probl\xE8me est survenu au niveau du serveur. Veuillez actualiser la page ou r\xE9essayer plus tard."}};var Sv=class e{constructor(t){this.http=t}subjectGroupURL=bv.uri+"/subject-gr…
+
+cfg:environment")&&this.records.set(de,Wn(void 0,this))
+    chunk-APQT6EWX.js: environment")&&this.records.set(de,Wn(void 0,this))
+
+cfg:environmentInjector||g.ngModuleRef}let c=s?t:new gn(Vt(t)),u=r||this.parentInjec
+    chunk-APQT6EWX.js: environmentInjector||g.ngModuleRef}let c=s?t:new gn(Vt(t)),u=r||this.parentInjector
+
+cfg:environment"])),o&&this.resolveInjectorInitializers()}resolveInjectorInitializer
+    chunk-APQT6EWX.js: environment"])),o&&this.resolveInjectorInitializers()}resolveInjectorInitializers(){this._r3Injector.resolveInjectorInitializers(),this.instance=this._r3Injector.get(this.ngModuleType)}get injector(){return this
+
+cfg:environment"]))
+    chunk-APQT6EWX.js: environment"]))
+
+cfg:environment",factory:()=>new e(E(de))})}return e})()
+    chunk-APQT6EWX.js: environment",factory:()=>new e(E(de))})}return e})()
+
+cfg:environmentInjector)}function Rm(e){let t=Vt(e)
+    chunk-APQT6EWX.js: environmentInjector)}function Rm(e){let t=Vt(e)
+
+cfg:environmentInjector:r}),this.changeDetector.markForCheck(),this.inputBinder?.bin
+    chunk-APQT6EWX.js: environmentInjector:r}),this.changeDetector.markForCheck(),this.inputBinder?.bindActivatedRouteToOutletComponent(this),this.activateEvents.emit(this.activated.instance)}static \u0275fac=function(r){return new(r|
+
+cfg:environmentInjector=p(de)
+    chunk-APQT6EWX.js: environmentInjector=p(de)
+
+cfg:environmentInjector,this.configLoader,this.rootComponentType,n.config,this.urlSe
+    chunk-APQT6EWX.js: environmentInjector,this.configLoader,this.rootComponentType,n.config,this.urlSerializer,this.paramsInheritanceStrategy),te(u=>{r.targetSnapshot=u.targetSnapshot,r.urlAfterRedirects=u.urlAfterRedirects,this.curr
+
+cfg:environmentInjector,s=>this.events.next(s)),te(s=>{if(r.guardsResult=s.guardsRes
+    chunk-APQT6EWX.js: environmentInjector,s=>this.events.next(s)),te(s=>{if(r.guardsResult=s.guardsResult,s.guardsResult&&typeof s.guardsResult!="boolean")throw xa(this.urlSerializer,s.guardsResult)
+
+cfg:environmentInjector),te({next:()=>c=!0,complete:()=>{c||this.cancelNavigationTra
+    chunk-APQT6EWX.js: environmentInjector),te({next:()=>c=!0,complete:()=>{c||this.cancelNavigationTransition(a,"",Te.NoDataFromResolver)}}))}),te(a=>{let c=new Ea(a.id,this.urlSerializer.serialize(a.extractedUrl),this.urlSerializer.
+
+cfg:environmentInjector,s.root,a.root)
+    chunk-APQT6EWX.js: environmentInjector,s.root,a.root)
+
+cfg:environmentInjector,()=>this.navigationErrorHandler?.(a))
+    chunk-APQT6EWX.js: environmentInjector,()=>this.navigationErrorHandler?.(a))
+
+cfg:environmentInjector:I,projectableNodes:h.projectableNodes||void 0}),e.attachView
+    chunk-U3X7YIIW.js: environmentInjector:I,projectableNodes:h.projectableNodes||void 0}),e.attachView(r.hostView),this.setDisposeFn(()=>{e.viewCount>0&&e.detachView(r.hostView),r.destroy()})}return this.outletElement.appendChild(thi
+
+cfg:apiUrl),rt(),sa(r.apiUrl),rt(5),sa((r.selectedIndicator==null?null:r.selectedInd
+    chunk-U3X7YIIW.js: apiUrl),rt(),sa(r.apiUrl),rt(5),sa((r.selectedIndicator==null?null:r.selectedIndicator.code)||"\u2014"),rt(),Et("disabled",!r.selectedIndicator||r.apiLoading),rt(),gi(" ",r.apiLoading?"Ex\xE9cution...":"Ex\
+
+cfg:apiUrl=""
+    chunk-U3X7YIIW.js: apiUrl=""
+
+cfg:apiUrl=rc.uri+"/indicators/"+(this.selectedIndicator?.code||"{code}"),this.loadi
+    chunk-U3X7YIIW.js: apiUrl=rc.uri+"/indicators/"+(this.selectedIndicator?.code||"{code}"),this.loadingService.show()}ngAfterViewInit(){setTimeout(()=>{this.loadingService.hide()},0)}openApiSidebar(){this.apiResponse=null,this.
+
+cfg:apiUrl=rc.uri+"/indicators/"+(this.selectedIndicator?.code||"{code}")}openSideba
+    chunk-U3X7YIIW.js: apiUrl=rc.uri+"/indicators/"+(this.selectedIndicator?.code||"{code}")}openSidebarApi(){this.openApiSidebar()}closeApiSidebar(){this.showApiSidebar=!1}executeApiCall(){this.selectedIndicator&&(this.apiLoadin
