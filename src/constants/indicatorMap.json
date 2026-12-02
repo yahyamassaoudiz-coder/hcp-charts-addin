@@ -162,7 +162,7 @@
       "filters": null,
       "sourceLabel": "Banque mondiale (WDI)",
       "worldbank": "SP.POP.TOTL",
-      "worldbankScale": 0.000001,
+      "worldbankScale": 1e-06,
       "datasetTitle": "SP.POP.TOTL — Population, total",
       "mapped": true,
       "locked": true,
@@ -486,7 +486,7 @@
       "filters": null,
       "sourceLabel": "Banque mondiale (WDI)",
       "worldbank": "AG.PRD.CREL.MT",
-      "worldbankScale": 0.00001,
+      "worldbankScale": 1e-05,
       "datasetTitle": "AG.PRD.CREL.MT — Cereal production (metric tons) → millions de quintaux",
       "mapped": true,
       "locked": true,
@@ -575,11 +575,254 @@
       "filters": null,
       "sourceLabel": "Banque mondiale (WDI)",
       "worldbank": "BX.KLT.DINV.CD.WD",
-      "worldbankScale": 1e-9,
+      "worldbankScale": 1e-09,
       "datasetTitle": "BX.KLT.DINV.CD.WD — Foreign direct investment, net inflows (BoP, current US$)",
       "mapped": true,
       "locked": true,
       "confidence": "manual"
+    },
+    "solde_commercial": {
+      "layout": "long",
+      "yearField": "Année",
+      "valueField": "Valeur",
+      "regionField": null,
+      "cityField": null,
+      "rowLabelField": null,
+      "rowMatch": null,
+      "filters": null,
+      "mapped": true,
+      "locked": true,
+      "confidence": "manual",
+      "sourceLabel": "HCP — data.gov.ma (calcul)",
+      "derived": {
+        "op": "formula",
+        "formula": "(p0 - p1) / 1000",
+        "parts": [
+          {
+            "datasetId": "data_i4266",
+            "filters": {
+              "Produits": "Total"
+            }
+          },
+          {
+            "datasetId": "data_i4270",
+            "filters": {
+              "Produits": "Total"
+            }
+          }
+        ]
+      },
+      "datasetTitle": "Calcul : (p0 - p1) / 1000"
+    },
+    "taux_couverture": {
+      "layout": "long",
+      "yearField": "Année",
+      "valueField": "Valeur",
+      "regionField": null,
+      "cityField": null,
+      "rowLabelField": null,
+      "rowMatch": null,
+      "filters": null,
+      "mapped": true,
+      "locked": true,
+      "confidence": "manual",
+      "sourceLabel": "HCP — data.gov.ma (calcul)",
+      "derived": {
+        "op": "formula",
+        "formula": "p0 / p1 * 100",
+        "parts": [
+          {
+            "datasetId": "data_i4266",
+            "filters": {
+              "Produits": "Total"
+            }
+          },
+          {
+            "datasetId": "data_i4270",
+            "filters": {
+              "Produits": "Total"
+            }
+          }
+        ]
+      },
+      "datasetTitle": "Calcul : p0 / p1 * 100"
+    },
+    "ouverture": {
+      "layout": "long",
+      "yearField": "Année",
+      "valueField": "Valeur",
+      "regionField": null,
+      "cityField": null,
+      "rowLabelField": null,
+      "rowMatch": null,
+      "filters": null,
+      "mapped": true,
+      "locked": true,
+      "confidence": "manual",
+      "sourceLabel": "HCP — data.gov.ma (calcul)",
+      "derived": {
+        "op": "formula",
+        "formula": "(p0 + p1) / p2 * 100",
+        "parts": [
+          {
+            "datasetId": "data_i4266",
+            "filters": {
+              "Produits": "Total"
+            }
+          },
+          {
+            "datasetId": "data_i4270",
+            "filters": {
+              "Produits": "Total"
+            }
+          },
+          {
+            "datasetId": "data_i4272",
+            "filters": {
+              "Opérations": "Produit intérieur brut"
+            }
+          }
+        ]
+      },
+      "datasetTitle": "Calcul : (p0 + p1) / p2 * 100"
+    },
+    "part_agriculture_pib": {
+      "layout": "long",
+      "yearField": "Année",
+      "valueField": "Valeur",
+      "regionField": null,
+      "cityField": null,
+      "rowLabelField": null,
+      "rowMatch": null,
+      "filters": null,
+      "mapped": true,
+      "locked": true,
+      "confidence": "manual",
+      "sourceLabel": "HCP — data.gov.ma (calcul)",
+      "derived": {
+        "op": "formula",
+        "formula": "p0 / p1 * 100",
+        "parts": [
+          {
+            "datasetId": "data_i4272",
+            "filters": {
+              "Opérations": "Activités primaires:Agriculture et sylviculture"
+            }
+          },
+          {
+            "datasetId": "data_i4272",
+            "filters": {
+              "Opérations": "Produit intérieur brut"
+            }
+          }
+        ]
+      },
+      "datasetTitle": "Calcul : p0 / p1 * 100"
+    },
+    "part_industrie_pib": {
+      "layout": "long",
+      "yearField": "Année",
+      "valueField": "Valeur",
+      "regionField": null,
+      "cityField": null,
+      "rowLabelField": null,
+      "rowMatch": null,
+      "filters": null,
+      "mapped": true,
+      "locked": true,
+      "confidence": "manual",
+      "sourceLabel": "HCP — data.gov.ma (calcul)",
+      "derived": {
+        "op": "formula",
+        "formula": "p0 / p1 * 100",
+        "parts": [
+          {
+            "datasetId": "data_i4272",
+            "filters": {
+              "Opérations": "Activités secondaires: Industries manufacturières (hors raffinage de pétrole)"
+            }
+          },
+          {
+            "datasetId": "data_i4272",
+            "filters": {
+              "Opérations": "Produit intérieur brut"
+            }
+          }
+        ]
+      },
+      "datasetTitle": "Calcul : p0 / p1 * 100"
+    },
+    "part_tertiaire_pib": {
+      "layout": "long",
+      "yearField": "Année",
+      "valueField": "Valeur",
+      "regionField": null,
+      "cityField": null,
+      "rowLabelField": null,
+      "rowMatch": null,
+      "filters": null,
+      "mapped": true,
+      "locked": true,
+      "confidence": "manual",
+      "sourceLabel": "HCP — data.gov.ma (calcul)",
+      "derived": {
+        "op": "formula",
+        "formula": "p0 / p1 * 100",
+        "parts": [
+          {
+            "datasetId": "data_i4272",
+            "filters": {
+              "Opérations": "Activités tertiaires"
+            }
+          },
+          {
+            "datasetId": "data_i4272",
+            "filters": {
+              "Opérations": "Produit intérieur brut"
+            }
+          }
+        ]
+      },
+      "datasetTitle": "Calcul : p0 / p1 * 100"
+    },
+    "productivite_travail": {
+      "layout": "long",
+      "yearField": "Année",
+      "valueField": "Valeur",
+      "regionField": null,
+      "cityField": null,
+      "rowLabelField": null,
+      "rowMatch": null,
+      "filters": null,
+      "mapped": true,
+      "locked": true,
+      "confidence": "manual",
+      "sourceLabel": "HCP — data.gov.ma (calcul)",
+      "derived": {
+        "op": "formula",
+        "formula": "p0 / (p1 + p2)",
+        "parts": [
+          {
+            "datasetId": "data_i4272",
+            "filters": {
+              "Opérations": "Produit intérieur brut"
+            }
+          },
+          {
+            "datasetId": "data_i2867",
+            "filters": {
+              "Sexe": "Total"
+            }
+          },
+          {
+            "datasetId": "data_i2866",
+            "filters": {
+              "Sexe": "Total"
+            }
+          }
+        ]
+      },
+      "datasetTitle": "Calcul : p0 / (p1 + p2)"
     }
   }
 }

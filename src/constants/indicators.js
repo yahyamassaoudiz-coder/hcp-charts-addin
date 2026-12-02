@@ -28,7 +28,8 @@ export const CATEGORIES = [
   { id: "education",    label: "Éducation",    icon: "🎓", color: "#6A1B9A" },
   { id: "sante",        label: "Santé",        icon: "🏥", color: "#00838F" },
   { id: "agriculture",  label: "Agriculture",  icon: "🌾", color: "#33691E" },
-  { id: "industrie",    label: "Industrie",    icon: "🏭", color: "#37474F" }
+  { id: "industrie",    label: "Industrie",    icon: "🏭", color: "#37474F" },
+  { id: "calcules",     label: "Indicateurs calculés", icon: "🧮", color: "#5D4037" }
 ];
 
 // ═══════════════════════════════════════════════════════
@@ -282,6 +283,55 @@ export const BASE_INDICATORS = [
     fieldName: "ide_recus", yearField: "annee", regionField: null,
     cityField: null, datastoreActive: false,
     availableYears: { min: 2000, max: 2024 }, availableRegions: "national"
+  },
+  {
+    id: "solde_commercial", label: "Solde commercial", category: "calcules",
+    unit: "Mrd MAD", description: "Exportations moins importations de biens et services (prix courants)",
+    datasetId: "", resourceId: "", resourceUrl: "", fieldName: "Valeur", yearField: "Année", regionField: null,
+    cityField: null, datastoreActive: false,
+    availableYears: { min: 2014, max: 2025 }, availableRegions: "national"
+  },
+  {
+    id: "taux_couverture", label: "Taux de couverture", category: "calcules",
+    unit: "%", description: "Exportations / importations × 100",
+    datasetId: "", resourceId: "", resourceUrl: "", fieldName: "Valeur", yearField: "Année", regionField: null,
+    cityField: null, datastoreActive: false,
+    availableYears: { min: 2014, max: 2025 }, availableRegions: "national"
+  },
+  {
+    id: "ouverture", label: "Degré d'ouverture", category: "calcules",
+    unit: "%", description: "(Exportations + importations) / PIB × 100",
+    datasetId: "", resourceId: "", resourceUrl: "", fieldName: "Valeur", yearField: "Année", regionField: null,
+    cityField: null, datastoreActive: false,
+    availableYears: { min: 2014, max: 2025 }, availableRegions: "national"
+  },
+  {
+    id: "part_agriculture_pib", label: "Part de l'agriculture dans le PIB", category: "calcules",
+    unit: "%", description: "Valeur ajoutée agriculture et sylviculture / PIB × 100 (prix courants)",
+    datasetId: "", resourceId: "", resourceUrl: "", fieldName: "Valeur", yearField: "Année", regionField: null,
+    cityField: null, datastoreActive: false,
+    availableYears: { min: 2014, max: 2025 }, availableRegions: "national"
+  },
+  {
+    id: "part_industrie_pib", label: "Part de l'industrie manufacturière dans le PIB", category: "calcules",
+    unit: "%", description: "Valeur ajoutée des industries manufacturières (hors raffinage) / PIB × 100",
+    datasetId: "", resourceId: "", resourceUrl: "", fieldName: "Valeur", yearField: "Année", regionField: null,
+    cityField: null, datastoreActive: false,
+    availableYears: { min: 2014, max: 2025 }, availableRegions: "national"
+  },
+  {
+    id: "part_tertiaire_pib", label: "Part des services dans le PIB", category: "calcules",
+    unit: "%", description: "Valeur ajoutée des activités tertiaires / PIB × 100",
+    datasetId: "", resourceId: "", resourceUrl: "", fieldName: "Valeur", yearField: "Année", regionField: null,
+    cityField: null, datastoreActive: false,
+    availableYears: { min: 2014, max: 2025 }, availableRegions: "national"
+  },
+  {
+    id: "productivite_travail", label: "Productivité apparente du travail", category: "calcules",
+    unit: "milliers MAD", description: "PIB à prix courants / nombre d'actifs occupés",
+    datasetId: "", resourceId: "", resourceUrl: "", fieldName: "Valeur", yearField: "Année", regionField: null,
+    cityField: null, datastoreActive: false,
+    availableYears: { min: 2014, max: 2025 }, availableRegions: "national"
   }
 ];
 

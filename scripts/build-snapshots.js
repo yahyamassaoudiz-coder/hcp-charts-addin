@@ -77,11 +77,21 @@ export function seriesFromCube(cube, filters = {}) {
   return out;
 }
 
-/** sum: every part present that year; ratio: parts[0] / parts[1]. */
-export function combineSeries(parts, op, scale = 1) {
+/**
+ * sum: every part present that year; ratio: parts[0] / parts[1];
+ * formula: arithmetic on p0, p1, … (e.g. "(p0 + p1) / p2"), written in indicatorMap.json.
+ */
+const FORMULA_RE = /^[\sp0-9.+\-*/()]+$/;
+export function combineSeries(parts, op, scale = 1, formula = null) {
+  let fn = null;
+  if (op === "formula") {
+    if (!formula || !FORMULA_RE.test(formula)) throw new Error(`formule invalide : ${formula}`);
+    fn = new Function("p", `"use strict"; return ${formula.replace(/p(\d+)/g, "p[$1]")};`);
+  }
   const years = [...parts[0].keys()].filter(y => parts.every(p => p.has(y))).sort((a, b) => a - b);
   return years.map(y => {
-    const v = op === "ratio" ? parts[0].get(y) / parts[1].get(y) : parts.reduce((s, p) => s + p.get(y), 0);
+    const vals = parts.map(p => p.get(y));
+    const v = fn ? fn(vals) : op === "ratio" ? vals[0] / vals[1] : vals.reduce((s, x) => s + x, 0);
     return { "Année": y, "Valeur": Math.round(v * scale * 1000) / 1000 };
   }).filter(r => Number.isFinite(r.Valeur));
 }
@@ -92,7 +102,7 @@ async function derivedRows(spec) {
     if (!fs.existsSync(f)) throw new Error(`jeu ${p.datasetId} absent du catalogue`);
     return seriesFromCube(JSON.parse(fs.readFileSync(f, "utf8")), p.filters);
   });
-  return combineSeries(parts, spec.op, spec.scale ?? 1);
+  return combineSeries(parts, spec.op, spec.scale ?? 1, spec.formula);
 }
 
 /** World Bank WDI, Morocco: api.worldbank.org (public, no key). */

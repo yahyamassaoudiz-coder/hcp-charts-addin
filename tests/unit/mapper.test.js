@@ -4,8 +4,9 @@ import { BASE_INDICATORS } from "../../src/constants/indicators.js";
 
 describe("map-indicators", () => {
   it("has keywords for all 29 curated KPIs", () => {
-    expect(BASE_INDICATORS).toHaveLength(29);
-    for (const ind of BASE_INDICATORS) expect(KPI_KEYWORDS[ind.id], ind.id).toBeTruthy();
+    const original = BASE_INDICATORS.filter(i => i.category !== "calcules");
+    expect(original).toHaveLength(29);
+    for (const ind of original) expect(KPI_KEYWORDS[ind.id], ind.id).toBeTruthy();
   });
   it("scores datasets by title/tags", () => {
     const d = { title: "Taux de chômage selon le milieu", name: "chomage", tags: [], notes: "", resources: [] };

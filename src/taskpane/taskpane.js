@@ -43,6 +43,7 @@ import STRINGS from "../constants/strings.js";
 import { escapeHtml, validateYearRange } from "../utils/sanitize.js";
 import { renderSvg } from "../services/SvgChart.js";
 import { mountCatalog } from "./catalog.js";
+import { CALCULATIONS, applyCalculation, lookback, relabel } from "../services/Calculations.js";
 
 // ═══════════════════════════════════════════════════════
 // STATE
@@ -61,7 +62,8 @@ const state = {
   capabilities: null,
   lastError: null,
   lastAction: null,
-  mode: "kpi"
+  mode: "kpi",
+  calc: "none"
 };
 
 // ═══════════════════════════════════════════════════════
@@ -110,6 +112,7 @@ async function init() {
   cacheDOMRefs();
   if (WEB_MODE) setupWebPanel();
   setupModeSwitch();
+  setupCalcSelect();
 
   try {
     state.capabilities = await OfficeService.initialize();
@@ -608,6 +611,13 @@ function showWebResult({ pptx, fileName, chartType, normalizedData, labelParams 
 const KPI_SECTIONS = ["filter-region", "filter-city", "filter-indicators", "filter-years"];
 let catalog = null;
 
+function setupCalcSelect() {
+  const sel = document.getElementById("select-calc");
+  if (!sel) return;
+  sel.innerHTML = CALCULATIONS.map(c => '<option value="' + c.id + '">' + escapeHtml(c.label) + '</option>').join("");
+  sel.addEventListener("change", () => { state.calc = sel.value; hideError(); });
+}
+
 function setupModeSwitch() {
   const kpiBtn = document.getElementById("mode-kpi");
   const catBtn = document.getElementById("mode-catalog");
@@ -661,7 +671,11 @@ async function handleCatalogChart() {
   showLoading();
   try {
     updateLoadingStep(2);
-    const { labels, series, allLabels, fileName } = catalog.chartInput();
+    const input = catalog.chartInput(lookback(state.calc, catalog.chartInput().freq));
+    const calc = applyCalculation(state.calc, input, { freq: input.freq, skip: input.skip });
+    const { labels, series } = calc;
+    const allLabels = relabel(input.allLabels, calc);
+    const fileName = input.fileName + (state.calc !== "none" ? "_" + state.calc : "");
     updateLoadingStep(4);
     const chartType = resolveChartType(labels, series);
     const labelParams = { allLabels };
@@ -670,6 +684,7 @@ async function handleCatalogChart() {
     if (WEB_MODE) {
       showWebResult({ pptx: base64Pptx, fileName, chartType, normalizedData: { labels, series }, labelParams });
       hideLoading();
+      if (calc.warnings.length) showNotes(calc.warnings);
       return;
     }
     const insertResult = await OfficeService.smartInsert(base64Pptx, { useTheme: true, fileName: fileName + ".pptx" });
@@ -871,10 +886,14 @@ async function handleInsertChart() {
     // Step 3: Normalize
     updateLoadingStep(3);
 
-    const normalizedData = DataNormalizer.normalizeMultiSeries(
+    const back = lookback(state.calc, "annual");
+    const normalizedRaw = DataNormalizer.normalizeMultiSeries(
       successfulResults.map(r => ({ indicator: r.indicator, result: r.result })),
-      filters
+      back && filters.startYear ? { ...filters, startYear: parseInt(filters.startYear, 10) - back } : filters
     );
+    const skip = back && filters.startYear ? normalizedRaw.labels.filter(l => parseInt(l, 10) < parseInt(filters.startYear, 10)).length : 0;
+    const calc = normalizedRaw.labels.length ? applyCalculation(state.calc, normalizedRaw, { freq: "annual", skip }) : { labels: [], series: [], warnings: [], prefix: "" };
+    const normalizedData = { ...normalizedRaw, labels: calc.labels, series: calc.series, warnings: [...normalizedRaw.warnings, ...calc.warnings] };
 
     const notes = [
       ...failedResults.map(r => r.error || ("« " + r.indicator.label + " » : aucune donnée")),
@@ -906,13 +925,14 @@ async function handleInsertChart() {
 
     const labelParams = {
       indicators: selectedIndicators.filter(ind =>
-        normalizedData.series.some(s => s.name === ind.label)
+        normalizedRaw.series.some(s => s.name === ind.label)
       ),
       region: state.selectedRegion,
       city: state.selectedCity,
       startYear: state.startYear,
       endYear: state.endYear
     };
+    if (calc.prefix) labelParams.allLabels = relabel(LabelBuilder.buildAllLabels(labelParams), calc);
 
     const base64Pptx = await ChartEngine.buildChart({
       chartType: chartType,

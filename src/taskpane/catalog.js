@@ -229,9 +229,12 @@ export function mountCatalog(host, { base, onChange }) {
   return {
     ready,
     /** Everything the chart pipeline needs. */
-    chartInput() {
-      const { labels, series } = seriesFromSelection(st.doc, st.picked, st.start, st.end);
-      return { labels, series, allLabels: labelsFor(st.doc, st.picked, st.start, st.end), fileName: fileNameFor(st.doc, st.start, st.end) };
+    /** @param {number} back  extra earlier periods to include (for growth rates) */
+    chartInput(back = 0) {
+      const from = Math.max(0, st.start - back);
+      const { labels, series } = seriesFromSelection(st.doc, st.picked, from, st.end);
+      return { labels, series, skip: st.start - from, freq: st.doc.freq,
+               allLabels: labelsFor(st.doc, st.picked, st.start, st.end), fileName: fileNameFor(st.doc, st.start, st.end) };
     }
   };
 }
