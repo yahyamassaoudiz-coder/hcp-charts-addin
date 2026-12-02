@@ -295,3 +295,10 @@ html[data-mode="web"] .app { position: sticky; top: 0; height: 100vh; background
 
 .catalog-dim__filter { margin-bottom: 6px; padding: 6px 10px; font-size: 12px; }
 .catalog-chip[hidden] { display: none; }
+
+/* keep catalog controls inside the side panel */
+#filter-catalog, .catalog-detail, .catalog-dim { min-width: 0; max-width: 100%; }
+.catalog-dim { overflow: hidden; }
+.catalog-dim__filter { width: 100%; box-sizing: border-box; }
+.catalog-period .filter-select { min-width: 0; width: 100%; }
+.catalog-dim__values { min-width: 0; }

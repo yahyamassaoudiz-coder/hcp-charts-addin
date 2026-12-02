@@ -65,12 +65,16 @@ function frame(box, labels, values, { includeZero, band, ySize = 11, xSize = 11 
     out += text(box.x - 8, y(t) + ySize * 0.35, fmt(t), { size: ySize, fill: MUTED, anchor: "end" });
   }
   out += line(box.x, box.y + box.h, box.x + box.w, box.y + box.h, AXIS, 1);
-  const every = Math.max(1, Math.ceil(labels.length / Math.max(2, Math.floor(box.w / 56))));
-  labels.forEach((l, i) => {
-    if (i % every !== 0 && i !== labels.length - 1) return;
-    if (i === labels.length - 1 && i % every !== 0 && every > 1 && (labels.length - 1) % every < every / 2) return;
-    out += text(x(i), box.y + box.h + xSize + 7, l, { size: xSize, fill: MUTED, anchor: "middle" });
-  });
+  // evenly spaced labels; the last one always shows and pushes out a neighbour that would touch it
+  const minGap = Math.max(...labels.map(l => String(l).length)) * xSize * 0.58 + 10;
+  const every = Math.max(1, Math.ceil(minGap / Math.max(1, band ? slot : (labels.length > 1 ? box.w / (labels.length - 1) : box.w))));
+  const shown = labels.map((_, i) => i).filter(i => i % every === 0);
+  const last = labels.length - 1;
+  if (shown.at(-1) !== last) {
+    while (shown.length && Math.abs(x(last) - x(shown.at(-1))) < minGap) shown.pop();
+    shown.push(last);
+  }
+  for (const i of shown) out += text(x(i), box.y + box.h + xSize + 7, labels[i], { size: xSize, fill: MUTED, anchor: "middle" });
   return { svg: out, x, y, slot, min, max };
 }
 
