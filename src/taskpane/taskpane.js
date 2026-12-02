@@ -42,6 +42,7 @@ import { INDICATOR_STATS, applySnapshotStatus } from "../constants/indicators.js
 import STRINGS from "../constants/strings.js";
 import { escapeHtml, validateYearRange } from "../utils/sanitize.js";
 import { renderSvg } from "../services/SvgChart.js";
+import { mountCatalog } from "./catalog.js";
 
 // ═══════════════════════════════════════════════════════
 // STATE
@@ -59,7 +60,8 @@ const state = {
   isLoading: false,
   capabilities: null,
   lastError: null,
-  lastAction: null
+  lastAction: null,
+  mode: "kpi"
 };
 
 // ═══════════════════════════════════════════════════════
@@ -107,6 +109,7 @@ async function init() {
   console.log("[HCP Charts] Initializing...");
   cacheDOMRefs();
   if (WEB_MODE) setupWebPanel();
+  setupModeSwitch();
 
   try {
     state.capabilities = await OfficeService.initialize();
@@ -580,7 +583,7 @@ function setupWebPanel() {
 }
 
 function showWebResult({ pptx, fileName, chartType, normalizedData, labelParams }) {
-  const allLabels = LabelBuilder.buildAllLabels(labelParams);
+  const allLabels = labelParams.allLabels || LabelBuilder.buildAllLabels(labelParams);
   const { svg, simplified } = renderSvg({ chartConfig: chartType, labels: normalizedData.labels, series: normalizedData.series, allLabels });
   web.last = { pptx, svg, fileName };
   document.getElementById("web-empty").hidden = true;
@@ -598,7 +601,94 @@ function showWebResult({ pptx, fileName, chartType, normalizedData, labelParams 
   if (window.matchMedia("(max-width: 859px)").matches) web.panel.scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
+// ═══════════════════════════════════════════════════════
+// MODE: curated KPIs ⇄ full HCP catalog
+// ═══════════════════════════════════════════════════════
+
+const KPI_SECTIONS = ["filter-region", "filter-city", "filter-indicators", "filter-years"];
+let catalog = null;
+
+function setupModeSwitch() {
+  const kpiBtn = document.getElementById("mode-kpi");
+  const catBtn = document.getElementById("mode-catalog");
+  if (!kpiBtn || !catBtn) return;
+  kpiBtn.addEventListener("click", () => setMode("kpi"));
+  catBtn.addEventListener("click", () => setMode("catalog"));
+}
+
+function setMode(mode) {
+  state.mode = mode;
+  document.getElementById("mode-kpi").setAttribute("aria-selected", String(mode === "kpi"));
+  document.getElementById("mode-catalog").setAttribute("aria-selected", String(mode === "catalog"));
+  for (const id of KPI_SECTIONS) { const el = document.getElementById(id); if (el) el.hidden = mode === "catalog"; }
+  const host = document.getElementById("filter-catalog");
+  host.hidden = mode !== "catalog";
+  if (mode === "catalog" && !catalog) {
+    catalog = mountCatalog(host, { base: DataService.getDataBase(), onChange: () => { updateInsertButton(); updateWelcomeScreen(); updateCatalogSuggestion(); } });
+  }
+  hideError();
+  updateInsertButton();
+  updateWelcomeScreen();
+  if (mode === "catalog") updateCatalogSuggestion(); else updateChartSuggestion();
+}
+
+function updateCatalogSuggestion() {
+  if (!catalog?.ready() || !DOM.suggestedChartName) return;
+  const { labels, series } = catalog.chartInput();
+  const s = suggestChartType({ indicatorCount: series.length, isSnapshot: labels.length === 1, units: series.map(x => x.unit) });
+  DOM.suggestedChartName.textContent = s.primary.label;
+}
+
+/** Chart type for given data: the user's pick, or the context-aware suggestion. */
+function resolveChartType(labels, series) {
+  const units = series.map(s => s.unit);
+  const shape = { seriesCount: series.length, pointCount: labels.length, units };
+  let chartType = (state.autoChartType || !state.selectedChartType)
+    ? suggestChartType({ indicatorCount: shape.seriesCount, isSnapshot: shape.pointCount === 1, units }).primary
+    : CHARTS_BY_ID[state.selectedChartType];
+  if (!chartType) chartType = CHARTS_BY_ID["column_clustered"];
+  const compat = checkCompatibility(chartType, shape);
+  if (!compat.ok) {
+    throw new Error("« " + chartType.label + " » nécessite " + compat.reason + ". Choisissez un autre type ou passez en automatique.");
+  }
+  return chartType;
+}
+
+async function handleCatalogChart() {
+  if (!catalog?.ready()) return;
+  state.lastAction = handleInsertChart;
+  hideError();
+  showLoading();
+  try {
+    updateLoadingStep(2);
+    const { labels, series, allLabels, fileName } = catalog.chartInput();
+    updateLoadingStep(4);
+    const chartType = resolveChartType(labels, series);
+    const labelParams = { allLabels };
+    const base64Pptx = await ChartEngine.buildChart({ chartType, labels, series, filterParams: labelParams });
+    updateLoadingStep(5);
+    if (WEB_MODE) {
+      showWebResult({ pptx: base64Pptx, fileName, chartType, normalizedData: { labels, series }, labelParams });
+      hideLoading();
+      return;
+    }
+    const insertResult = await OfficeService.smartInsert(base64Pptx, { useTheme: true, fileName: fileName + ".pptx" });
+    hideLoading();
+    showSuccessToast(insertResult.message);
+  } catch (error) {
+    console.error("[HCP Charts] Catalog chart error:", error);
+    hideLoading();
+    showError(error.message || STRINGS.errors.generic);
+  }
+}
+
 function updateInsertButton() {
+  if (state.mode === "catalog") {
+    DOM.btnInsert.disabled = !catalog?.ready();
+    const t = DOM.btnInsert.querySelector(".btn-primary__text");
+    if (t) t.textContent = WEB_MODE ? "Générer le graphique" : STRINGS.actions.insertChart;
+    return;
+  }
   const hasIndicators = state.selectedIndicators.size > 0;
   const yearsValid = validateYears();
   DOM.btnInsert.disabled = !(hasIndicators && yearsValid);
@@ -612,6 +702,7 @@ function updateInsertButton() {
 }
 
 function updateWelcomeScreen() {
+  if (state.mode === "catalog") { DOM.welcomeScreen.style.display = "none"; return; }
   DOM.welcomeScreen.style.display = state.selectedIndicators.size > 0 ? "none" : "block";
 }
 
@@ -726,6 +817,7 @@ function showSuccessToast(message) {
 // ═══════════════════════════════════════════════════════
 
 async function handleInsertChart() {
+  if (state.mode === "catalog") return handleCatalogChart();
   if (state.isLoading) return;
   if (state.selectedIndicators.size === 0) return;
 

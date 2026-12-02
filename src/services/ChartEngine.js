@@ -178,7 +178,7 @@ async function renderSlide(pptx, { chartType, labels, series, filterParams }) {
   if (!chartConfig) throw new Error(`Type de graphique inconnu: ${chartType}`);
 
   const slide = pptx.addSlide();
-  const allLabels = LabelBuilder.buildAllLabels(filterParams || {});
+  const allLabels = filterParams?.allLabels || LabelBuilder.buildAllLabels(filterParams || {});
   addHeader(slide, allLabels);
 
   let meta = {};

@@ -32,14 +32,21 @@ const OUT = path.join(ROOT, "public/data/catalog");
 const DEFAULT_RE = /^(total|ensemble|national|tous|toutes|ensemble national|maroc)\b/i;
 
 export const THEMES = [
-  ["Emploi et chômage", /ch[oô]m|emploi|activit[ée]|actifs|sous-emploi|travail/i],
   ["Prix", /indice des prix|indice du co[uû]t|\bipc\b|\bipp\b|inflation/i],
-  ["Comptes nationaux", /pib|produit int[ée]rieur|valeur.? ajout|revenu national|[ée]pargne|consommation finale|formation brut|comptes|d[ée]composition|variation de stocks|subventions sur|imp[oô]ts sur les produits/i],
   ["Commerce extérieur", /export|import|commerce ext/i],
+  ["Comptes nationaux", /pib|produit int[ée]rieur|valeur.? ajout|revenu national|[ée]pargne|consommation finale|consommations? interm[ée]diaires|formation brut|comptes|d[ée]composition|variation de stocks|subventions sur|imp[oô]ts sur les produits/i],
+  ["Emploi et chômage", /ch[oô]m|emploi|taux (net )?d.activit|population active|actifs|sous-emploi|travail/i],
   ["Population et ménages", /population|d[ée]mograph|m[ée]nage|naissance|d[ée]c[eè]s|recensement|rgph/i],
   ["Conjoncture et entreprises", /conjoncture|enqu[eê]te.*(entreprise|industrie)|production industrielle|opinion|confiance/i]
 ];
 export const themeOf = (title) => (THEMES.find(([, re]) => re.test(title)) || ["Autres"])[0];
+
+/** Search aliases: HCP titles spell out what users type as acronyms. */
+const ALIASES = [
+  [/produit int[ée]rieur brut/i, "pib"], [/consommation/i, "ipc inflation"], [/indice des prix [àa] la production/i, "ipp"],
+  [/formation brut/i, "fbcf investissement"], [/ch[oô]mage/i, "chomeurs"], [/valeur.? ajout/i, "va"]
+];
+export const keywordsOf = (title) => ALIASES.filter(([re]) => re.test(title)).map(([, k]) => k).join(" ");
 
 async function download(url) {
   const r = await fetch(url, { headers: { "User-Agent": UA }, redirect: "follow" });
@@ -62,7 +69,7 @@ export function parseMetadata(matrix) {
   const keys = { "definition": "definition", "periodicite": "periodicity", "unite": "unit", "source": "source", "l indicateur": "title" };
   for (const row of matrix) {
     if (!row || row[0] == null) continue;
-    const k = String(row[0]).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z ]/g, " ").replace(/\s+/g, " ").trim();
+    const k = String(row[0]).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z ]/g, " ").replace(/\s+/g, " ").trim();
     if (keys[k] && row[1] != null) meta[keys[k]] = String(row[1]).trim();
   }
   return meta;
@@ -126,7 +133,7 @@ async function main() {
       fs.writeFileSync(file, JSON.stringify(doc));
       const kb = Math.round(fs.statSync(file).size / 1024);
       entries.push({
-        id: ds.name, title: ds.title, theme: themeOf(ds.title), freq: cube.freq, unit: meta.unit || "",
+        id: ds.name, title: ds.title, theme: themeOf(ds.title), keywords: keywordsOf(ds.title), freq: cube.freq, unit: meta.unit || "",
         first: cube.periods[0]?.label, last: cube.periods.at(-1)?.label,
         dims: cube.dims.map(d => ({ name: d.name, count: d.values.length })),
         rows: cube.rows.length, kb, modified: ds.modified || null

@@ -50,6 +50,13 @@
     <!-- ═══════════════════════════════════════════ -->
     <div id="filters-panel" class="filters-panel">
 
+      <!-- Mode: curated KPIs or the full HCP catalog -->
+      <div class="mode-switch" role="tablist" aria-label="Source des données">
+        <button type="button" id="mode-kpi" class="mode-switch__btn" role="tab" aria-selected="true">Indicateurs clés</button>
+        <button type="button" id="mode-catalog" class="mode-switch__btn" role="tab" aria-selected="false">Catalogue complet</button>
+      </div>
+      <div class="filter-group filter-group--large" id="filter-catalog" hidden></div>
+
       <!-- Region Filter -->
       <div class="filter-group" id="filter-region">
         <label class="filter-label" for="select-region">

@@ -1,6 +1,7 @@
 import { describe, it, expect } from "vitest";
 import { parsePeriod, dominantFrequency } from "../../src/utils/periods.js";
-import { buildCube, parseMetadata, themeOf } from "../../scripts/build-catalog.js";
+import { buildCube, parseMetadata, themeOf, keywordsOf } from "../../scripts/build-catalog.js";
+import { seriesFromSelection, labelsFor, fold } from "../../src/taskpane/catalog.js";
 
 describe("periods", () => {
   it("parses annual, quarterly and French monthly headers into sortable keys", () => {
@@ -43,5 +44,32 @@ describe("catalog cube", () => {
     expect(themeOf("Indice des prix à la consommation")).toBe("Prix");
     expect(themeOf("Taux de chômage par région")).toBe("Emploi et chômage");
     expect(themeOf("Exportations à prix courants")).toBe("Commerce extérieur");
+    expect(themeOf("Produit intérieur brut par secteur d’activité à prix courants")).toBe("Comptes nationaux");
+    expect(themeOf("Taux d'activité selon les tranches d'âge")).toBe("Emploi et chômage");
+  });
+});
+
+describe("catalog selection", () => {
+  const doc = {
+    id: "data_i3287", title: "Taux de chômage par sexe et région (Annuelle)", meta: { unit: "%", source: "Enquête Emploi" }, freq: "annual",
+    periods: [{ key: "2023", label: "2023" }, { key: "2024", label: "2024" }, { key: "2025", label: "2025" }],
+    dims: [{ name: "Région", values: ["Ensemble", "Oriental"] }, { name: "Sexe", values: ["Total", "Féminin"] }],
+    rows: [{ d: [0, 0], v: [13, 13.3, 13] }, { d: [1, 0], v: [21, 21.5, 22.1] }, { d: [1, 1], v: [null, null, null] }]
+  };
+  it("one series per ticked combination, named by the dimensions that vary", () => {
+    const r = seriesFromSelection(doc, [new Set([0, 1]), new Set([0])], 1, 2);
+    expect(r.labels).toEqual(["2024", "2025"]);
+    expect(r.series.map(s => [s.name, s.data])).toEqual([["Ensemble", [13.3, 13]], ["Oriental", [21.5, 22.1]]]);
+    expect(seriesFromSelection(doc, [new Set([1]), new Set([1])], 0, 2).series).toHaveLength(0);   // empty row dropped
+  });
+  it("labels carry fixed dimensions, period, unit and source", () => {
+    const l = labelsFor(doc, [new Set([0, 1]), new Set([0])], 0, 2);
+    expect(l.title).toBe("Taux de chômage par sexe et région");
+    expect(l.subtitle).toBe("Sexe : Total · 2023 – 2025 · Unité : %");
+    expect(l.sourceNote).toBe("Source : HCP — data.gov.ma (Enquête Emploi)");
+  });
+  it("search is accent-insensitive and knows acronyms", () => {
+    expect(fold("Chômage, l’âge")).toBe("chomage l age");
+    expect(keywordsOf("Produit intérieur brut aux prix courants")).toContain("pib");
   });
 });
