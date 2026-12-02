@@ -23,9 +23,9 @@ jobs:
       - name: Probe
         continue-on-error: true
         run: |
-          node scripts/probe/bds-probe.js "${{ inputs.url || 'https://bds.hcp.ma/' }}" 2>&1 | tee docs-probe.log
-          mkdir -p docs/probe && mv docs-probe.log docs/probe/run.log
-          curl -sSIL --max-time 30 https://bds.hcp.ma/ > docs/probe/headers.txt 2>&1 || true
+          mkdir -p docs/probe
+          node scripts/probe/bds-api-probe.js 2>&1 | tee docs-probe-api.log
+          mv docs-probe-api.log docs/probe/api/run.log || true
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"
