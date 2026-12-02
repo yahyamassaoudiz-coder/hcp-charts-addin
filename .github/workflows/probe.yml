@@ -1,0 +1,35 @@
+# One-off mapping of HCP's statistical database (bds.hcp.ma).
+# Runs when a commit message contains [probe], or on demand.
+name: Probe HCP BDS
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      url: { description: "Start URL", default: "https://bds.hcp.ma/" }
+permissions:
+  contents: write
+jobs:
+  probe:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[probe]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm i --no-save playwright@1.48.2 && npx playwright install --with-deps chromium
+      - name: Probe
+        continue-on-error: true
+        run: |
+          node scripts/probe/bds-probe.js "${{ inputs.url || 'https://bds.hcp.ma/' }}" 2>&1 | tee docs-probe.log
+          mkdir -p docs/probe && mv docs-probe.log docs/probe/run.log
+          curl -sSIL --max-time 30 https://bds.hcp.ma/ > docs/probe/headers.txt 2>&1 || true
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898297+github-actions[bot]@users.noreply.github.com"
+          git add docs/probe
+          git commit -m "probe: bds.hcp.ma structure [skip ci]" || exit 0
+          git pull --rebase origin main && git push origin HEAD:main
