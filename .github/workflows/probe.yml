@@ -22,12 +22,7 @@ jobs:
       - run: npm i --no-save playwright@1.48.2 && npx playwright install --with-deps chromium
       - name: Probe
         continue-on-error: true
-        run: |
-          mkdir -p docs/probe/full
-          for c in I3287 I4166 I4248; do
-            curl -sS --max-time 60 -A "HCP-Charts probe" -H "Accept: application/json" "https://bds.hcp.ma/api/v1/indicators/$c" -o docs/probe/full/$c.json
-            ls -la docs/probe/full/$c.json
-          done
+        run: node scripts/probe/bds-failures.js I1597 I1598 I1599 I1600 I1601 I1602 I1603 I4386 I4485 I4343 I4344 I4521 I2790 I1428 I3161 I1431 I1438 I1429 I1430 I1432 I1669 I1692 I1687 I1685 I1684 I1686 I678 I677 IMT_TXCH_02 IMT20 IMT_TXACT_02 IMT_TXEMP_02
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"
