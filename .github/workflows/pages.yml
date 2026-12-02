@@ -92,7 +92,7 @@ jobs:
             echo "No data changes."
           else
             git commit -m "data: refresh from data.gov.ma [skip ci]"
-            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}"
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
 
