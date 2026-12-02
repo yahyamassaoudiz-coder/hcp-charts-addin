@@ -1,278 +1,8 @@
 {
- "generatedAt": "2026-12-02T22:46:51.514Z",
+ "generatedAt": "2026-12-02T22:52:02.858Z",
  "source": "bds.hcp.ma",
- "count": 595,
+ "count": 784,
  "datasets": [
-  {
-   "id": "data_i1444",
-   "title": "Exportations de biens et services aux prix constants (Annuelle Base 2007)",
-   "theme": "Commerce extérieur",
-   "keywords": "",
-   "freq": "annual",
-   "unit": "En millions de dhs",
-   "first": "2007",
-   "last": "2020",
-   "dims": [],
-   "rows": 1,
-   "kb": 1,
-   "modified": "2026-10-30T10:54:58.083039",
-   "stale": true
-  },
-  {
-   "id": "data_i1437",
-   "title": "Exportations de biens et services aux prix courants (Annuelle Base 2007)",
-   "theme": "Commerce extérieur",
-   "keywords": "",
-   "freq": "annual",
-   "unit": "MILLIONS DE DH",
-   "first": "2007",
-   "last": "2020",
-   "dims": [],
-   "rows": 1,
-   "kb": 1,
-   "modified": "2026-10-30T10:54:54.421742",
-   "stale": true
-  },
-  {
-   "id": "data_i1441",
-   "title": "Importations aux prix constants (Annuelle Base 2007)",
-   "theme": "Commerce extérieur",
-   "keywords": "",
-   "freq": "annual",
-   "unit": "En millions de dhs",
-   "first": "2007",
-   "last": "2020",
-   "dims": [],
-   "rows": 1,
-   "kb": 1,
-   "modified": "2026-10-30T10:54:56.722390",
-   "stale": true
-  },
-  {
-   "id": "data_i1434",
-   "title": "Importations aux prix courants (Annuelle Base 2007)",
-   "theme": "Commerce extérieur",
-   "keywords": "",
-   "freq": "annual",
-   "unit": "MILLIONS DE DH",
-   "first": "2007",
-   "last": "2020",
-   "dims": [],
-   "rows": 1,
-   "kb": 1,
-   "modified": "2026-10-30T10:54:53.347832",
-   "stale": true
-  },
-  {
-   "id": "data_i1442",
-   "title": "Consommation finale des ISBL aux prix constants (Annuelle Base 2007)",
-   "theme": "Comptes nationaux",
-   "keywords": "ipc inflation",
-   "freq": "annual",
-   "unit": "En millions dhs",
-   "first": "2007",
-   "last": "2020",
-   "dims": [],
-   "rows": 1,
-   "kb": 1,
-   "modified": "2026-10-30T10:54:57.117769",
-   "stale": true
-  },
-  {
-   "id": "data_i1435",
-   "title": "Consommation finale des ISBL aux prix courants (Annuelle Base 2007)",
-   "theme": "Comptes nationaux",
-   "keywords": "ipc inflation",
-   "freq": "annual",
-   "unit": "MILLIONS DE DH",
-   "first": "2007",
-   "last": "2020",
-   "dims": [],
-   "rows": 1,
-   "kb": 1,
-   "modified": "2026-10-30T10:54:53.788203",
-   "stale": true
-  },
-  {
-   "id": "data_i1440",
-   "title": "Dépenses de consommation finale des Administrations publiques aux prix constants (Annuelle Base 2007)",
-   "theme": "Comptes nationaux",
-   "keywords": "ipc inflation",
-   "freq": "annual",
-   "unit": "En millions dhs",
-   "first": "2007",
-   "last": "2020",
-   "dims": [],
-   "rows": 1,
-   "kb": 1,
-   "modified": "2026-10-30T10:54:56.372357",
-   "stale": true
-  },
-  {
-   "id": "data_i1433",
-   "title": "Dépenses de consommation finale des Administrations publiques aux prix courants (Annuelle Base 2007)",
-   "theme": "Comptes nationaux",
-   "keywords": "ipc inflation",
-   "freq": "annual",
-   "unit": "MILLIONS DE DH",
-   "first": "2007",
-   "last": "2020",
-   "dims": [],
-   "rows": 1,
-   "kb": 1,
-   "modified": "2026-10-30T10:54:52.967611",
-   "stale": true
-  },
-  {
-   "id": "data_i1439",
-   "title": "Dépenses de consommation finale des ménages aux prix constants (Annuelle Base 2007)",
-   "theme": "Comptes nationaux",
-   "keywords": "ipc inflation",
-   "freq": "annual",
-   "unit": "En millions de dhs",
-   "first": "2007",
-   "last": "2020",
-   "dims": [],
-   "rows": 1,
-   "kb": 1,
-   "modified": "2026-10-30T10:54:55.117277",
-   "stale": true
-  },
-  {
-   "id": "data_i1432",
-   "title": "Dépenses de consommation finale des ménages aux prix courants (Annuelle Base 2007)",
-   "theme": "Comptes nationaux",
-   "keywords": "ipc inflation",
-   "freq": "annual",
-   "unit": "MILLIONS DE DH",
-   "first": "2007",
-   "last": "2020",
-   "dims": [],
-   "rows": 1,
-   "kb": 1,
-   "modified": "2026-10-30T10:54:52.629004",
-   "stale": true
-  },
-  {
-   "id": "data_i1429",
-   "title": "Impôts sur les produits aux prix courants (Annuelle Base 2007)",
-   "theme": "Comptes nationaux",
-   "keywords": "",
-   "freq": "annual",
-   "unit": "MILLIONS DE DH",
-   "first": "2007",
-   "last": "2020",
-   "dims": [],
-   "rows": 1,
-   "kb": 1,
-   "modified": "2026-10-30T10:54:51.229165",
-   "stale": true
-  },
-  {
-   "id": "data_i1438",
-   "title": "Impôts sur les produits nets des subventions aux prix constants (Annuelle Base 2007)",
-   "theme": "Comptes nationaux",
-   "keywords": "",
-   "freq": "annual",
-   "unit": "En millions de dhs",
-   "first": "2007",
-   "last": "2020",
-   "dims": [],
-   "rows": 1,
-   "kb": 1,
-   "modified": "2026-10-30T10:54:54.774695",
-   "stale": true
-  },
-  {
-   "id": "data_i1431",
-   "title": "Impôts sur les produits nets des subventions aux prix courants (Annuelle Base 2007)",
-   "theme": "Comptes nationaux",
-   "keywords": "",
-   "freq": "annual",
-   "unit": "MILLIONS DE DH",
-   "first": "2007",
-   "last": "2020",
-   "dims": [],
-   "rows": 1,
-   "kb": 1,
-   "modified": "2026-10-30T10:54:52.261592",
-   "stale": true
-  },
-  {
-   "id": "data_i3161",
-   "title": "Produit intérieur brut aux prix constants (Annuelle Base 2007)",
-   "theme": "Comptes nationaux",
-   "keywords": "pib",
-   "freq": "annual",
-   "unit": "En millions dhs",
-   "first": "2007",
-   "last": "2020",
-   "dims": [],
-   "rows": 1,
-   "kb": 1,
-   "modified": "2026-10-30T10:55:05.676814",
-   "stale": true
-  },
-  {
-   "id": "data_i1428",
-   "title": "Produit intérieur brut aux prix courants (Annuelle Base 2007)",
-   "theme": "Comptes nationaux",
-   "keywords": "pib",
-   "freq": "annual",
-   "unit": "En millions dhs",
-   "first": "2007",
-   "last": "2020",
-   "dims": [],
-   "rows": 1,
-   "kb": 1,
-   "modified": "2026-10-30T10:54:50.756498",
-   "stale": true
-  },
-  {
-   "id": "data_i1430",
-   "title": "Subventions sur les produits aux prix courants (Annuelle Base 2007)",
-   "theme": "Comptes nationaux",
-   "keywords": "",
-   "freq": "annual",
-   "unit": "MILLIONS DE DH",
-   "first": "2007",
-   "last": "2020",
-   "dims": [],
-   "rows": 1,
-   "kb": 1,
-   "modified": "2026-10-30T10:54:51.631299",
-   "stale": true
-  },
-  {
-   "id": "data_i1443",
-   "title": "Variation de stocks aux prix consants (Annuelle Base 2007)",
-   "theme": "Comptes nationaux",
-   "keywords": "",
-   "freq": "annual",
-   "unit": "En millions de dhs",
-   "first": "2007",
-   "last": "2020",
-   "dims": [],
-   "rows": 1,
-   "kb": 1,
-   "modified": "2026-10-30T10:54:57.525141",
-   "stale": true
-  },
-  {
-   "id": "data_i1436",
-   "title": "Variation de stocks aux prix courants (Annuelle Base 2007)",
-   "theme": "Comptes nationaux",
-   "keywords": "",
-   "freq": "annual",
-   "unit": "MILLIONS DE DH",
-   "first": "2007",
-   "last": "2020",
-   "dims": [],
-   "rows": 1,
-   "kb": 1,
-   "modified": "2026-10-30T10:54:54.114708",
-   "stale": true
-  },
   {
    "id": "data_i4381",
    "code": "I4381",
@@ -294,6 +24,28 @@
    "rows": 3,
    "kb": 1,
    "modified": "2026-08-25T20:27:51.990Z"
+  },
+  {
+   "id": "data_i2916",
+   "code": "I2916",
+   "title": "Croissance annuelle de la consommation réelle par habitant",
+   "theme": "Conditions sociales",
+   "subject": " Conditions de vie, Pauvreté et Inégalités",
+   "subSubject": " Inégalités",
+   "keywords": "ipc inflation",
+   "freq": "multiyear",
+   "unit": "%",
+   "first": "2001-2007",
+   "last": "2001-2007",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 1,
+   "modified": "2002-12-15T07:30:00.000Z"
   },
   {
    "id": "data_i1530",
@@ -632,6 +384,23 @@
    "modified": "2015-12-15T07:30:00.000Z"
   },
   {
+   "id": "data_i3754",
+   "code": "I3754",
+   "title": "Part des ménages dont le logement est équipé d'un système d'évacuation amélioré (réseau public d'assainissement, fosse septique ou fosse simple)",
+   "theme": "Conditions sociales",
+   "subject": " Conditions de vie, Pauvreté et Inégalités",
+   "subSubject": "Conditions de vie, Pauvreté",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "%",
+   "first": "2015",
+   "last": "2021",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2022-12-15T07:30:00.000Z"
+  },
+  {
    "id": "data_i3755",
    "code": "I3755",
    "title": "Part des ménages dont le logement est raccordé au réseau public de distribution d'eau courante",
@@ -702,6 +471,23 @@
    "modified": "2026-08-25T20:31:30.861Z"
   },
   {
+   "id": "data_i4393",
+   "code": "I4393",
+   "title": "Proportion de la population urbaine vivant dans des quartiers de taudis, des implantations sauvages ou des logements inadéquats",
+   "theme": "Conditions sociales",
+   "subject": " Conditions de vie, Pauvreté et Inégalités",
+   "subSubject": "Conditions de vie, Pauvreté",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "%",
+   "first": "2014",
+   "last": "2023",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2024-12-15T07:30:00.000Z"
+  },
+  {
    "id": "data_i2923",
    "code": "I2923",
    "title": "Proportion de personnes vivant avec un revenu inférieur à 50% du revenu moyen national (dépense)",
@@ -766,6 +552,50 @@
    "rows": 3,
    "kb": 1,
    "modified": "2015-12-15T07:30:00.000Z"
+  },
+  {
+   "id": "data_i2925",
+   "code": "I2925",
+   "title": "Taux de croissance annuel de la consommation pour les 40% les plus pauvres",
+   "theme": "Conditions sociales",
+   "subject": " Conditions de vie, Pauvreté et Inégalités",
+   "subSubject": " Inégalités",
+   "keywords": "ipc inflation",
+   "freq": "multiyear",
+   "unit": "%",
+   "first": "2001-2007",
+   "last": "2001-2007",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 1,
+   "modified": "2002-12-15T07:30:00.000Z"
+  },
+  {
+   "id": "data_i2926",
+   "code": "I2926",
+   "title": "Taux de croissance annuel de la consommation pour les 60% les plus aisés",
+   "theme": "Conditions sociales",
+   "subject": " Conditions de vie, Pauvreté et Inégalités",
+   "subSubject": " Inégalités",
+   "keywords": "ipc inflation",
+   "freq": "multiyear",
+   "unit": "%",
+   "first": "2001-2007",
+   "last": "2001-2007",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 1,
+   "modified": "2002-12-15T07:30:00.000Z"
   },
   {
    "id": "data_i2934",
@@ -1016,6 +846,54 @@
    "modified": "2019-12-15T07:30:00.000Z"
   },
   {
+   "id": "data_i2797",
+   "code": "I2797",
+   "title": "Dépense annuelle moyenne par ménage ( DAMM)",
+   "theme": "Conditions sociales",
+   "subject": " Enquêtes auprès des Ménages",
+   "subSubject": "Conditions de vie",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "DH courant",
+   "first": "1959-1960",
+   "last": "2013-2014",
+   "dims": [
+    {
+     "name": "Milieu de résidence",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 1,
+   "modified": "2014-12-15T07:30:00.000Z"
+  },
+  {
+   "id": "data_i2828",
+   "code": "I2828",
+   "title": "Dépense annuelle moyenne par personne (DAMP)",
+   "theme": "Conditions sociales",
+   "subject": " Enquêtes auprès des Ménages",
+   "subSubject": "Conditions de vie",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "DH courant",
+   "first": "1959-1960",
+   "last": "2013-2014",
+   "dims": [
+    {
+     "name": "Région",
+     "count": 13
+    },
+    {
+     "name": "Milieu de résidence",
+     "count": 3
+    }
+   ],
+   "rows": 38,
+   "kb": 3,
+   "modified": "2014-12-15T07:30:00.000Z"
+  },
+  {
    "id": "data_i3775",
    "code": "I3775",
    "title": "Effectif des femmes, de 15 à 74 ans, violentées  au cours des 12 mois précédant l’enquête selon les contextes de violence",
@@ -1248,6 +1126,57 @@
    "modified": "2019-12-15T07:30:00.000Z"
   },
   {
+   "id": "data_i2810",
+   "code": "I2810",
+   "title": "Part de l'Emploi dans le secteur informel dans l'emploi non agricol global",
+   "theme": "Conditions sociales",
+   "subject": " Enquêtes auprès des Ménages",
+   "subSubject": "Secteur informel",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Pourcentage",
+   "first": "1999",
+   "last": "2014",
+   "dims": [],
+   "rows": 1,
+   "kb": 0,
+   "modified": "2015-12-15T07:30:00.000Z"
+  },
+  {
+   "id": "data_i2811",
+   "code": "I2811",
+   "title": "Part des femmes dans l'emploi  du secteur informel",
+   "theme": "Conditions sociales",
+   "subject": " Enquêtes auprès des Ménages",
+   "subSubject": "Secteur informel",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Pourcentage",
+   "first": "1999",
+   "last": "2014",
+   "dims": [],
+   "rows": 1,
+   "kb": 0,
+   "modified": "2015-12-15T07:30:00.000Z"
+  },
+  {
+   "id": "data_i2812",
+   "code": "I2812",
+   "title": "Part des UPI dirigées par des femmes",
+   "theme": "Conditions sociales",
+   "subject": " Enquêtes auprès des Ménages",
+   "subSubject": "Secteur informel",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Pourcentage",
+   "first": "1999",
+   "last": "2014",
+   "dims": [],
+   "rows": 1,
+   "kb": 0,
+   "modified": "2015-12-15T07:30:00.000Z"
+  },
+  {
    "id": "data_i2804",
    "code": "I2804",
    "title": "Personnes malades ou blessées ayant consulté un personnel médico-sanitaire",
@@ -1294,6 +1223,23 @@
    "rows": 50,
    "kb": 3,
    "modified": "2020-12-15T07:30:00.000Z"
+  },
+  {
+   "id": "data_i4232",
+   "code": "I4232",
+   "title": "Prévalence de l'émaciation chez les enfants de moins de 5ans",
+   "theme": "Conditions sociales",
+   "subject": " Enquêtes auprès des Ménages",
+   "subSubject": "Conditions de Santé",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Pourcentage",
+   "first": "2018",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 0,
+   "modified": "2021-12-15T07:30:00.000Z"
   },
   {
    "id": "data_i4234",
@@ -1520,6 +1466,126 @@
    "rows": 91,
    "kb": 3,
    "modified": "2020-12-15T07:30:00.000Z"
+  },
+  {
+   "id": "data_i2798",
+   "code": "I2798",
+   "title": "Temps moyen selon le groupe d'âge",
+   "theme": "Conditions sociales",
+   "subject": " Enquêtes auprès des Ménages",
+   "subSubject": "Enquete Nationale emploi du temps",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "En minutes/jour",
+   "first": "2011-2012",
+   "last": "2011-2012",
+   "dims": [
+    {
+     "name": "Sexe",
+     "count": 3
+    },
+    {
+     "name": "Groupes d'âge",
+     "count": 5
+    },
+    {
+     "name": "Type d'occupation",
+     "count": 13
+    }
+   ],
+   "rows": 195,
+   "kb": 5,
+   "modified": "2012-12-15T07:30:00.000Z"
+  },
+  {
+   "id": "data_i2799",
+   "code": "I2799",
+   "title": "Temps moyen selon le milieu",
+   "theme": "Conditions sociales",
+   "subject": " Enquêtes auprès des Ménages",
+   "subSubject": "Enquete Nationale emploi du temps",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "En minutes/jour",
+   "first": "2011-2012",
+   "last": "2011-2012",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Sexe",
+     "count": 3
+    },
+    {
+     "name": "Type d'occupation",
+     "count": 13
+    }
+   ],
+   "rows": 117,
+   "kb": 4,
+   "modified": "2012-12-15T07:30:00.000Z"
+  },
+  {
+   "id": "data_i2800",
+   "code": "I2800",
+   "title": "Temps moyen selon le niveau scolaire",
+   "theme": "Conditions sociales",
+   "subject": " Enquêtes auprès des Ménages",
+   "subSubject": "Enquete Nationale emploi du temps",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "En minutes/jour",
+   "first": "2011-2012",
+   "last": "2011-2012",
+   "dims": [
+    {
+     "name": "Sexe",
+     "count": 2
+    },
+    {
+     "name": "Niveau scolaire",
+     "count": 5
+    },
+    {
+     "name": "Type d'occupation",
+     "count": 13
+    }
+   ],
+   "rows": 130,
+   "kb": 4,
+   "modified": "2012-12-15T07:30:00.000Z"
+  },
+  {
+   "id": "data_i2841",
+   "code": "I2841",
+   "title": "Temps moyen selon le type d'activité",
+   "theme": "Conditions sociales",
+   "subject": " Enquêtes auprès des Ménages",
+   "subSubject": "Enquete Nationale emploi du temps",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "En minutes/jour",
+   "first": "2011-2012",
+   "last": "2011-2012",
+   "dims": [
+    {
+     "name": "Sexe",
+     "count": 3
+    },
+    {
+     "name": "Type d'activité",
+     "count": 3
+    },
+    {
+     "name": "Type d'occupation",
+     "count": 13
+    }
+   ],
+   "rows": 117,
+   "kb": 4,
+   "modified": "2012-12-15T07:30:00.000Z"
   },
   {
    "id": "data_i2815",
@@ -2773,9 +2839,35 @@
      "count": 9
     }
    ],
-   "rows": 198,
-   "kb": 61,
+   "rows": 204,
+   "kb": 62,
    "modified": "2026-04-13T15:18:54.692Z"
+  },
+  {
+   "id": "data_i1492",
+   "code": "I1492",
+   "title": "Effectif des détenus condamnés par groupes d'âges et sexe",
+   "theme": "Conditions sociales",
+   "subject": "Justice",
+   "subSubject": " Population pénale",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "2011",
+   "last": "2024",
+   "dims": [
+    {
+     "name": "Groupes d'âge (Justice)",
+     "count": 5
+    },
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 15,
+   "kb": 2,
+   "modified": "2026-04-01T11:18:33.161Z"
   },
   {
    "id": "data_i47",
@@ -3394,6 +3486,136 @@
    "modified": "2026-04-28T14:55:44.186Z"
   },
   {
+   "id": "data_i1087",
+   "code": "I1087",
+   "title": "Nombre d'avocats stagiaires",
+   "theme": "Conditions sociales",
+   "subject": "Justice",
+   "subSubject": "Corps des professions de la justice",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "2007",
+   "last": "2024",
+   "dims": [
+    {
+     "name": "Localisation Cours d'appel (G)",
+     "count": 18
+    },
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 54,
+   "kb": 4,
+   "modified": "2026-05-06T10:48:19.969Z"
+  },
+  {
+   "id": "data_i1086",
+   "code": "I1086",
+   "title": "Nombre d'avocats titulaires",
+   "theme": "Conditions sociales",
+   "subject": "Justice",
+   "subSubject": "Corps des professions de la justice",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "2006",
+   "last": "2024",
+   "dims": [
+    {
+     "name": "Localisation Cours d'appel (G)",
+     "count": 18
+    },
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 54,
+   "kb": 6,
+   "modified": "2026-04-10T14:56:27.546Z"
+  },
+  {
+   "id": "data_i44",
+   "code": "I44",
+   "title": "Nombre d'Experts",
+   "theme": "Conditions sociales",
+   "subject": "Justice",
+   "subSubject": "Corps des professions de la justice",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "2001",
+   "last": "2024",
+   "dims": [
+    {
+     "name": "Localisation Cours d'appel",
+     "count": 23
+    },
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 69,
+   "kb": 7,
+   "modified": "2026-04-03T15:00:59.933Z"
+  },
+  {
+   "id": "data_i48",
+   "code": "I48",
+   "title": "Nombre d'huissiers",
+   "theme": "Conditions sociales",
+   "subject": "Justice",
+   "subSubject": "Corps des professions de la justice",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "2006",
+   "last": "2024",
+   "dims": [
+    {
+     "name": "Localisation Cours d'appel",
+     "count": 23
+    },
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 69,
+   "kb": 6,
+   "modified": "2026-04-10T14:04:13.214Z"
+  },
+  {
+   "id": "data_i42",
+   "code": "I42",
+   "title": "Nombre d'Interprètes",
+   "theme": "Conditions sociales",
+   "subject": "Justice",
+   "subSubject": "Corps des professions de la justice",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "2001",
+   "last": "2024",
+   "dims": [
+    {
+     "name": "Localisation Cours d'appel",
+     "count": 23
+    },
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 69,
+   "kb": 6,
+   "modified": "2026-04-03T15:34:44.858Z"
+  },
+  {
    "id": "data_i1182",
    "code": "I1182",
    "title": "Nombre de bénéficiaires dans les centres d'observation",
@@ -3482,6 +3704,32 @@
    "modified": "2026-04-09T15:01:48.656Z"
   },
   {
+   "id": "data_i43",
+   "code": "I43",
+   "title": "Nombre de copistes",
+   "theme": "Conditions sociales",
+   "subject": "Justice",
+   "subSubject": "Corps des professions de la justice",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "2004",
+   "last": "2024",
+   "dims": [
+    {
+     "name": "Localisation Cours d'appel",
+     "count": 23
+    },
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 69,
+   "kb": 6,
+   "modified": "2026-04-10T14:36:12.891Z"
+  },
+  {
    "id": "data_i4215",
    "code": "I4215",
    "title": "Nombre de détenus condamnés  et contraints par corps par type d'infraction et sexe",
@@ -3508,6 +3756,32 @@
    "modified": "2026-04-02T15:44:01.369Z"
   },
   {
+   "id": "data_j1",
+   "code": "j1",
+   "title": "Nombre de détenus condamnés et contrains par corps selon l'origine géographique",
+   "theme": "Conditions sociales",
+   "subject": "Justice",
+   "subSubject": " Population pénale",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "1973",
+   "last": "2024",
+   "dims": [
+    {
+     "name": "sexe",
+     "count": 3
+    },
+    {
+     "name": "Catégorie d'agglomération (Justice)",
+     "count": 4
+    }
+   ],
+   "rows": 12,
+   "kb": 6,
+   "modified": "2026-04-06T15:13:40.427Z"
+  },
+  {
    "id": "data_i3673",
    "code": "I3673",
    "title": "Nombre de détenus condamnés et contraints par corps par durée de peine",
@@ -3529,8 +3803,8 @@
      "count": 3
     }
    ],
-   "rows": 24,
-   "kb": 8,
+   "rows": 39,
+   "kb": 12,
    "modified": "2026-04-09T14:43:05.949Z"
   },
   {
@@ -3633,8 +3907,8 @@
      "count": 3
     }
    ],
-   "rows": 18,
-   "kb": 7,
+   "rows": 24,
+   "kb": 8,
    "modified": "2026-05-13T16:21:08.482Z"
   },
   {
@@ -3808,6 +4082,32 @@
    "modified": "2026-05-07T15:02:54.990Z"
   },
   {
+   "id": "data_66",
+   "code": "66",
+   "title": "Nombre des détenus condamnés et contraints par corps pour infractions contre les lois spécifiques selon le type d'infractions et le sexe",
+   "theme": "Conditions sociales",
+   "subject": "Justice",
+   "subSubject": " Population pénale",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "2010",
+   "last": "2024",
+   "dims": [
+    {
+     "name": "type d'infractions contre les lois spécifiques",
+     "count": 11
+    },
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 33,
+   "kb": 4,
+   "modified": "2026-04-08T11:09:02.634Z"
+  },
+  {
    "id": "data_105",
    "code": "105",
    "title": "Nombre des détenus condamnés et contraints par corps selon la catégorie socio-professionnelle",
@@ -3829,8 +4129,8 @@
      "count": 15
     }
    ],
-   "rows": 6,
-   "kb": 4,
+   "rows": 45,
+   "kb": 14,
    "modified": "2026-05-05T15:01:27.619Z"
   },
   {
@@ -4220,6 +4520,23 @@
    "modified": "2026-04-07T10:51:34.477Z"
   },
   {
+   "id": "data_i435",
+   "code": "I435",
+   "title": "Nombre de décès maternels dans les formation sanitaires publiques",
+   "theme": "Conditions sociales",
+   "subject": "Santé",
+   "subSubject": "Production de la Santé",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-05-11T10:28:32.043Z"
+  },
+  {
    "id": "data_i234",
    "code": "I234",
    "title": "Nombre de dispensaires ruraux",
@@ -4244,6 +4561,32 @@
    "rows": 3,
    "kb": 3,
    "modified": "2026-04-07T10:37:38.238Z"
+  },
+  {
+   "id": "data_i5019",
+   "code": "I5019",
+   "title": "Nombre de femmes qui utilisent une méthode de contraception par région et province ( nouvelles acceptantes)",
+   "theme": "Conditions sociales",
+   "subject": "Santé",
+   "subSubject": "Production de la Santé",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "2015",
+   "last": "2024",
+   "dims": [
+    {
+     "name": "Région et province",
+     "count": 95
+    },
+    {
+     "name": "Méthodes  contraceptives",
+     "count": 4
+    }
+   ],
+   "rows": 380,
+   "kb": 22,
+   "modified": "2026-07-16T08:54:51.598Z"
   },
   {
    "id": "data_i439",
@@ -4392,6 +4735,23 @@
    "rows": 264,
    "kb": 13,
    "modified": "2026-03-25T11:36:53.920Z"
+  },
+  {
+   "id": "data_i436",
+   "code": "I436",
+   "title": "Nombre de morts-nés dans les formation sanitaires publiques",
+   "theme": "Conditions sociales",
+   "subject": "Santé",
+   "subSubject": "Production de la Santé",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-05-11T10:27:47.291Z"
   },
   {
    "id": "data_i266",
@@ -4790,6 +5150,23 @@
    "modified": "2015-12-15T07:30:00.000Z"
   },
   {
+   "id": "data_i2791",
+   "code": "I2791",
+   "title": "Dépenses du secteur associatif",
+   "theme": "Economie",
+   "subject": " Enquêtes auprès des entreprises et des Etablissements",
+   "subSubject": "Enquête nationale auprès des Institutions Sans But Lucratif (ISBL)",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "milliards de DH",
+   "first": "2007",
+   "last": "2007",
+   "dims": [],
+   "rows": 1,
+   "kb": 0,
+   "modified": "2008-12-15T07:30:00.000Z"
+  },
+  {
    "id": "data_i2795",
    "code": "I2795",
    "title": "Effectif d'emploi",
@@ -4882,6 +5259,23 @@
    "modified": "2015-12-15T07:30:00.000Z"
   },
   {
+   "id": "data_i2793",
+   "code": "I2793",
+   "title": "Ressources du secteur associatif",
+   "theme": "Economie",
+   "subject": " Enquêtes auprès des entreprises et des Etablissements",
+   "subSubject": "Enquête nationale auprès des Institutions Sans But Lucratif (ISBL)",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Irrégulière",
+   "first": "2007",
+   "last": "2007",
+   "dims": [],
+   "rows": 1,
+   "kb": 0,
+   "modified": "2008-12-15T07:30:00.000Z"
+  },
+  {
    "id": "data_i616",
    "code": "I616",
    "title": "Effectif des animaux de trait",
@@ -4952,6 +5346,160 @@
    "modified": "2026-11-06T21:53:37.277Z"
   },
   {
+   "id": "data_i465",
+   "code": "I465",
+   "title": "Evolution de la production  des agrumes",
+   "theme": "Economie",
+   "subject": "Agriculture",
+   "subSubject": "Productions Agricoles",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Tonnes",
+   "first": "1970-1971",
+   "last": "2023-2024",
+   "dims": [
+    {
+     "name": "Type d'agrume",
+     "count": 11
+    }
+   ],
+   "rows": 11,
+   "kb": 7,
+   "modified": "2026-11-03T12:39:47.882Z"
+  },
+  {
+   "id": "data_i4501",
+   "code": "I4501",
+   "title": "Evolution de la production  des cultures maraîchères de saison",
+   "theme": "Economie",
+   "subject": "Agriculture",
+   "subSubject": "Productions Agricoles",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Tonnes",
+   "first": "2013-2014",
+   "last": "2023-2024",
+   "dims": [
+    {
+     "name": "Maraîchage de saison",
+     "count": 32
+    }
+   ],
+   "rows": 32,
+   "kb": 4,
+   "modified": "2026-11-11T12:44:27.997Z"
+  },
+  {
+   "id": "data_i3824",
+   "code": "I3824",
+   "title": "Evolution de la production des principales céréales",
+   "theme": "Economie",
+   "subject": "Agriculture",
+   "subSubject": "Productions Agricoles",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Milliers de quintaux",
+   "first": "2015-2016",
+   "last": "2023-2024",
+   "dims": [
+    {
+     "name": "Type de céreale",
+     "count": 9
+    }
+   ],
+   "rows": 9,
+   "kb": 2,
+   "modified": "2026-11-02T16:32:46.184Z"
+  },
+  {
+   "id": "data_i4482",
+   "code": "I4482",
+   "title": "Evolution de la production fruitière",
+   "theme": "Economie",
+   "subject": "Agriculture",
+   "subSubject": "Productions Agricoles",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "En milliers de tonnes",
+   "first": "2013-2014",
+   "last": "2023-2024",
+   "dims": [
+    {
+     "name": "Type de Fruits",
+     "count": 25
+    }
+   ],
+   "rows": 25,
+   "kb": 3,
+   "modified": "2026-11-03T13:56:33.366Z"
+  },
+  {
+   "id": "data_i4481",
+   "code": "I4481",
+   "title": "Evolution de la superficie des agrumes",
+   "theme": "Economie",
+   "subject": "Agriculture",
+   "subSubject": "Superficies cultivées",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "En milliers d'hectares",
+   "first": "2013-2014",
+   "last": "2023-2024",
+   "dims": [
+    {
+     "name": "Type d'agrumes",
+     "count": 11
+    }
+   ],
+   "rows": 11,
+   "kb": 2,
+   "modified": "2026-11-04T22:42:40.893Z"
+  },
+  {
+   "id": "data_i4521",
+   "code": "I4521",
+   "title": "Evolution de la superficie des cultures maraîchères de saison",
+   "theme": "Economie",
+   "subject": "Agriculture",
+   "subSubject": "Superficies cultivées",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "hectare",
+   "first": "2013-2014",
+   "last": "2023-2024",
+   "dims": [
+    {
+     "name": "Maraîchage de saison",
+     "count": 32
+    }
+   ],
+   "rows": 32,
+   "kb": 4,
+   "modified": "2026-11-11T12:58:04.114Z"
+  },
+  {
+   "id": "data_i4483",
+   "code": "I4483",
+   "title": "Evolution de la superficie fruitière",
+   "theme": "Economie",
+   "subject": "Agriculture",
+   "subSubject": "Superficies cultivées",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "En  milliers d'hectares",
+   "first": "2013-2014",
+   "last": "2023-2024",
+   "dims": [
+    {
+     "name": "Type de fruits",
+     "count": 26
+    }
+   ],
+   "rows": 26,
+   "kb": 3,
+   "modified": "2026-11-03T15:30:42.944Z"
+  },
+  {
    "id": "data_i4347",
    "code": "I4347",
    "title": "Evolution des abattages contrôlés  (Poids de viande obtenue)",
@@ -5016,6 +5564,100 @@
    "rows": 3,
    "kb": 3,
    "modified": "2026-11-05T12:01:14.994Z"
+  },
+  {
+   "id": "data_i1243",
+   "code": "I1243",
+   "title": "Production de bois d'industrie",
+   "theme": "Economie",
+   "subject": "Agriculture",
+   "subSubject": "Forêt",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "1000 m3",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-03-05T11:58:38.020Z"
+  },
+  {
+   "id": "data_i1244",
+   "code": "I1244",
+   "title": "Production de bois d'œuvre",
+   "theme": "Economie",
+   "subject": "Agriculture",
+   "subSubject": "Forêt",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "1000 m3",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-11-06T22:07:29.393Z"
+  },
+  {
+   "id": "data_i1245",
+   "code": "I1245",
+   "title": "Production de bois de feu",
+   "theme": "Economie",
+   "subject": "Agriculture",
+   "subSubject": "Forêt",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "1000 Stères",
+   "first": "1973",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-03-04T13:00:32.843Z"
+  },
+  {
+   "id": "data_i4392",
+   "code": "I4392",
+   "title": "Production de cultures oléagineuses  par région et province (ou préfecture)",
+   "theme": "Economie",
+   "subject": "Agriculture",
+   "subSubject": "Productions Agricoles",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "En milliers de quintaux",
+   "first": "2014-2015",
+   "last": "2023-2024",
+   "dims": [
+    {
+     "name": "Régions et Provinces",
+     "count": 25
+    },
+    {
+     "name": "Type de oléagineuse",
+     "count": 4
+    }
+   ],
+   "rows": 100,
+   "kb": 7,
+   "modified": "2026-11-04T11:03:06.644Z"
+  },
+  {
+   "id": "data_i1242",
+   "code": "I1242",
+   "title": "Production de l'écorce à tanin",
+   "theme": "Economie",
+   "subject": "Agriculture",
+   "subSubject": "Forêt",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "En tonnes",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-11-30T13:01:40.105Z"
   },
   {
    "id": "data_i1247",
@@ -5084,6 +5726,161 @@
    "modified": "2026-03-05T11:02:51.957Z"
   },
   {
+   "id": "data_i4341",
+   "code": "I4341",
+   "title": "Production des principales céréales par région et province (ou préfecture)",
+   "theme": "Economie",
+   "subject": "Agriculture",
+   "subSubject": "Productions Agricoles",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "En milliers de quintaux",
+   "first": "2014-2015",
+   "last": "2023-2024",
+   "dims": [
+    {
+     "name": "Régions et provinces",
+     "count": 78
+    },
+    {
+     "name": "Type de céréale",
+     "count": 4
+    }
+   ],
+   "rows": 312,
+   "kb": 22,
+   "modified": "2026-11-02T16:05:17.340Z"
+  },
+  {
+   "id": "data_i4342",
+   "code": "I4342",
+   "title": "Production des principales légumineuses  par région et province (ou préfecture)",
+   "theme": "Economie",
+   "subject": "Agriculture",
+   "subSubject": "Productions Agricoles",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "En milliers de quintaux",
+   "first": "2014-2015",
+   "last": "2023-2024",
+   "dims": [
+    {
+     "name": "Régions et Provinces",
+     "count": 65
+    },
+    {
+     "name": "Type de Légumes",
+     "count": 4
+    }
+   ],
+   "rows": 260,
+   "kb": 13,
+   "modified": "2026-11-04T00:05:14.050Z"
+  },
+  {
+   "id": "data_i457",
+   "code": "I457",
+   "title": "Superficie agricole utile",
+   "theme": "Economie",
+   "subject": "Agriculture",
+   "subSubject": "Superficies cultivées",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIERS DE HA",
+   "first": "1978-1979",
+   "last": "2023-2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-11-20T14:06:26.270Z"
+  },
+  {
+   "id": "data_i460",
+   "code": "I460",
+   "title": "Superficie cultivée des cultures en sous-étages",
+   "theme": "Economie",
+   "subject": "Agriculture",
+   "subSubject": "Superficies cultivées",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIERS DE HA",
+   "first": "1970-1971",
+   "last": "2016-2017",
+   "dims": [],
+   "rows": 1,
+   "kb": 3,
+   "modified": "2026-11-04T23:40:54.690Z"
+  },
+  {
+   "id": "data_i480",
+   "code": "I480",
+   "title": "Superficie cultivée des cultures fourragères",
+   "theme": "Economie",
+   "subject": "Agriculture",
+   "subSubject": "Superficies cultivées",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIERS DE HA",
+   "first": "1970-1971",
+   "last": "2023-2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 3,
+   "modified": "2026-03-11T11:49:46.715Z"
+  },
+  {
+   "id": "data_i4343",
+   "code": "I4343",
+   "title": "Superficie cultivée des principales céréales par région et province (ou préfecture)",
+   "theme": "Economie",
+   "subject": "Agriculture",
+   "subSubject": "Superficies cultivées",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Milliers d'hectares",
+   "first": "2014-2015",
+   "last": "2023-2024",
+   "dims": [
+    {
+     "name": "Régions et provinces",
+     "count": 78
+    },
+    {
+     "name": "Type de céréale",
+     "count": 4
+    }
+   ],
+   "rows": 312,
+   "kb": 20,
+   "modified": "2026-11-17T14:06:37.882Z"
+  },
+  {
+   "id": "data_i4344",
+   "code": "I4344",
+   "title": "Superficie cultivée des principales légumineuses par région et province (ou préfecture)",
+   "theme": "Economie",
+   "subject": "Agriculture",
+   "subSubject": "Superficies cultivées",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "En milliers d'hectares",
+   "first": "2014-2015",
+   "last": "2023-2024",
+   "dims": [
+    {
+     "name": "Régions et Provinces",
+     "count": 67
+    },
+    {
+     "name": "Type de Légumes",
+     "count": 4
+    }
+   ],
+   "rows": 268,
+   "kb": 16,
+   "modified": "2026-11-18T14:59:57.354Z"
+  },
+  {
    "id": "data_i455",
    "code": "I455",
    "title": "Superficie des plantations denses",
@@ -5104,6 +5901,23 @@
    "rows": 6,
    "kb": 4,
    "modified": "2026-11-08T00:47:25.621Z"
+  },
+  {
+   "id": "data_i463",
+   "code": "I463",
+   "title": "Superficie laissée en jachère",
+   "theme": "Economie",
+   "subject": "Agriculture",
+   "subSubject": "Superficies cultivées",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIERS DE HA",
+   "first": "1970-1971",
+   "last": "2016-2017",
+   "dims": [],
+   "rows": 1,
+   "kb": 3,
+   "modified": "2018-12-15T07:30:00.000Z"
   },
   {
    "id": "data_i3963",
@@ -6972,6 +7786,42 @@
    "modified": "2026-03-30T09:18:03.281Z"
   },
   {
+   "id": "data_i1442",
+   "code": "I1442",
+   "title": "Consommation finale des ISBL aux prix constants (Annuelle Base 2007)",
+   "theme": "Economie",
+   "subject": "Comptes de la Nation",
+   "subSubject": "Comptes de la Nation (Annuelle Base 2007)",
+   "keywords": "ipc inflation",
+   "freq": "annual",
+   "unit": "En millions dhs",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2021-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i1435",
+   "code": "I1435",
+   "title": "Consommation finale des ISBL aux prix courants (Annuelle Base 2007)",
+   "theme": "Economie",
+   "subject": "Comptes de la Nation",
+   "subSubject": "Comptes de la Nation (Annuelle Base 2007)",
+   "keywords": "ipc inflation",
+   "freq": "annual",
+   "unit": "MILLIONS DE DH",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2021-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
    "id": "data_i4262",
    "code": "I4262",
    "title": "Consommations intermédiaires par secteurs d'activité à prix courants (Annuelle Base 2014)",
@@ -7060,6 +7910,42 @@
    "modified": "2026-10-15T09:48:20.116Z"
   },
   {
+   "id": "data_i1440",
+   "code": "I1440",
+   "title": "Dépenses de consommation finale des Administrations publiques aux prix constants (Annuelle Base 2007)",
+   "theme": "Economie",
+   "subject": "Comptes de la Nation",
+   "subSubject": "Comptes de la Nation (Annuelle Base 2007)",
+   "keywords": "ipc inflation",
+   "freq": "annual",
+   "unit": "En millions dhs",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2021-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i1433",
+   "code": "I1433",
+   "title": "Dépenses de consommation finale des Administrations publiques aux prix courants (Annuelle Base 2007)",
+   "theme": "Economie",
+   "subject": "Comptes de la Nation",
+   "subSubject": "Comptes de la Nation (Annuelle Base 2007)",
+   "keywords": "ipc inflation",
+   "freq": "annual",
+   "unit": "MILLIONS DE DH",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2021-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
    "id": "data_i4264",
    "code": "I4264",
    "title": "Dépenses de consommation finale des ménages à prix courants (Annuelle Base 2014)",
@@ -7080,6 +7966,42 @@
    "rows": 31,
    "kb": 5,
    "modified": "2026-06-22T10:34:40.542Z"
+  },
+  {
+   "id": "data_i1439",
+   "code": "I1439",
+   "title": "Dépenses de consommation finale des ménages aux prix constants (Annuelle Base 2007)",
+   "theme": "Economie",
+   "subject": "Comptes de la Nation",
+   "subSubject": "Comptes de la Nation (Annuelle Base 2007)",
+   "keywords": "ipc inflation",
+   "freq": "annual",
+   "unit": "En millions de dhs",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2021-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i1432",
+   "code": "I1432",
+   "title": "Dépenses de consommation finale des ménages aux prix courants (Annuelle Base 2007)",
+   "theme": "Economie",
+   "subject": "Comptes de la Nation",
+   "subSubject": "Comptes de la Nation (Annuelle Base 2007)",
+   "keywords": "ipc inflation",
+   "freq": "annual",
+   "unit": "MILLIONS DE DH",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2021-12-15T07:30:00.000Z",
+   "discontinued": true
   },
   {
    "id": "data_i4263",
@@ -7124,6 +8046,42 @@
    "rows": 30,
    "kb": 5,
    "modified": "2026-06-19T12:17:56.365Z"
+  },
+  {
+   "id": "data_i1444",
+   "code": "I1444",
+   "title": "Exportations de biens et services aux prix constants (Annuelle Base 2007)",
+   "theme": "Economie",
+   "subject": "Comptes de la Nation",
+   "subSubject": "Comptes de la Nation (Annuelle Base 2007)",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "En millions de dhs",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2021-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i1437",
+   "code": "I1437",
+   "title": "Exportations de biens et services aux prix courants (Annuelle Base 2007)",
+   "theme": "Economie",
+   "subject": "Comptes de la Nation",
+   "subSubject": "Comptes de la Nation (Annuelle Base 2007)",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIONS DE DH",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2021-12-15T07:30:00.000Z",
+   "discontinued": true
   },
   {
    "id": "data_i4265",
@@ -7260,6 +8218,42 @@
    "modified": "2026-06-19T12:13:08.075Z"
   },
   {
+   "id": "data_i1441",
+   "code": "I1441",
+   "title": "Importations aux prix constants (Annuelle Base 2007)",
+   "theme": "Economie",
+   "subject": "Comptes de la Nation",
+   "subSubject": "Comptes de la Nation (Annuelle Base 2007)",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "En millions de dhs",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2021-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i1434",
+   "code": "I1434",
+   "title": "Importations aux prix courants (Annuelle Base 2007)",
+   "theme": "Economie",
+   "subject": "Comptes de la Nation",
+   "subSubject": "Comptes de la Nation (Annuelle Base 2007)",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIONS DE DH",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2021-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
    "id": "data_i4269",
    "code": "I4269",
    "title": "Importations en volume aux prix de l’année précédente chaînés (Annuelle Base 2014)",
@@ -7282,6 +8276,60 @@
    "modified": "2026-06-19T12:14:23.884Z"
   },
   {
+   "id": "data_i1429",
+   "code": "I1429",
+   "title": "Impôts sur les produits aux prix courants (Annuelle Base 2007)",
+   "theme": "Economie",
+   "subject": "Comptes de la Nation",
+   "subSubject": "Comptes de la Nation (Annuelle Base 2007)",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIONS DE DH",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2021-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i1438",
+   "code": "I1438",
+   "title": "Impôts sur les produits nets des subventions aux prix constants (Annuelle Base 2007)",
+   "theme": "Economie",
+   "subject": "Comptes de la Nation",
+   "subSubject": "Comptes de la Nation (Annuelle Base 2007)",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "En millions de dhs",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2021-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i1431",
+   "code": "I1431",
+   "title": "Impôts sur les produits nets des subventions aux prix courants (Annuelle Base 2007)",
+   "theme": "Economie",
+   "subject": "Comptes de la Nation",
+   "subSubject": "Comptes de la Nation (Annuelle Base 2007)",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIONS DE DH",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2021-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
    "id": "data_i3211",
    "code": "I3211",
    "title": "Produit intérieur brut (approche par le revenu) (Annuelle Base 2007)",
@@ -7302,6 +8350,42 @@
    "rows": 5,
    "kb": 1,
    "modified": "2020-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i3161",
+   "code": "I3161",
+   "title": "Produit intérieur brut aux prix constants (Annuelle Base 2007)",
+   "theme": "Economie",
+   "subject": "Comptes de la Nation",
+   "subSubject": "Comptes de la Nation (Annuelle Base 2007)",
+   "keywords": "pib",
+   "freq": "annual",
+   "unit": "En millions dhs",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2021-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i1428",
+   "code": "I1428",
+   "title": "Produit intérieur brut aux prix courants (Annuelle Base 2007)",
+   "theme": "Economie",
+   "subject": "Comptes de la Nation",
+   "subSubject": "Comptes de la Nation (Annuelle Base 2007)",
+   "keywords": "pib",
+   "freq": "annual",
+   "unit": "En millions dhs",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2021-12-15T07:30:00.000Z",
    "discontinued": true
   },
   {
@@ -7369,6 +8453,24 @@
    "rows": 10,
    "kb": 6,
    "modified": "2026-10-15T09:43:41.645Z"
+  },
+  {
+   "id": "data_i1430",
+   "code": "I1430",
+   "title": "Subventions sur les produits aux prix courants (Annuelle Base 2007)",
+   "theme": "Economie",
+   "subject": "Comptes de la Nation",
+   "subSubject": "Comptes de la Nation (Annuelle Base 2007)",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIONS DE DH",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2021-12-15T07:30:00.000Z",
+   "discontinued": true
   },
   {
    "id": "data_i3162",
@@ -7549,6 +8651,42 @@
    "rows": 30,
    "kb": 5,
    "modified": "2026-06-19T11:54:46.801Z"
+  },
+  {
+   "id": "data_i1443",
+   "code": "I1443",
+   "title": "Variation de stocks aux prix consants (Annuelle Base 2007)",
+   "theme": "Economie",
+   "subject": "Comptes de la Nation",
+   "subSubject": "Comptes de la Nation (Annuelle Base 2007)",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "En millions de dhs",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2021-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i1436",
+   "code": "I1436",
+   "title": "Variation de stocks aux prix courants (Annuelle Base 2007)",
+   "theme": "Economie",
+   "subject": "Comptes de la Nation",
+   "subSubject": "Comptes de la Nation (Annuelle Base 2007)",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIONS DE DH",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2021-12-15T07:30:00.000Z",
+   "discontinued": true
   },
   {
    "id": "data_i3328",
@@ -7996,6 +9134,193 @@
    "modified": "2026-04-22T09:37:41.116Z"
   },
   {
+   "id": "data_i1504",
+   "code": "I1504",
+   "title": "Crédits à l'équipement",
+   "theme": "Economie",
+   "subject": "Monnaie et crédits",
+   "subSubject": "Activités Bancaires",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "POURCENTAGE",
+   "first": "2008",
+   "last": "2025",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-04-22T07:37:53.595Z"
+  },
+  {
+   "id": "data_i1506",
+   "code": "I1506",
+   "title": "Crédits à la consommation",
+   "theme": "Economie",
+   "subject": "Monnaie et crédits",
+   "subSubject": "Activités Bancaires",
+   "keywords": "ipc inflation",
+   "freq": "annual",
+   "unit": "POURCENTAGE",
+   "first": "2008",
+   "last": "2025",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-04-16T10:35:25.054Z"
+  },
+  {
+   "id": "data_i1503",
+   "code": "I1503",
+   "title": "Crédits de trésorerie",
+   "theme": "Economie",
+   "subject": "Monnaie et crédits",
+   "subSubject": "Activités Bancaires",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "POURCENTAGE",
+   "first": "2008",
+   "last": "2025",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-04-16T10:23:59.297Z"
+  },
+  {
+   "id": "data_i1505",
+   "code": "I1505",
+   "title": "Crédits immobiliers",
+   "theme": "Economie",
+   "subject": "Monnaie et crédits",
+   "subSubject": "Activités Bancaires",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "POURCENTAGE",
+   "first": "2008",
+   "last": "2025",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-04-22T07:32:21.183Z"
+  },
+  {
+   "id": "data_i1502",
+   "code": "I1502",
+   "title": "Taux d'intérêt annuels débiteurs",
+   "theme": "Economie",
+   "subject": "Monnaie et crédits",
+   "subSubject": "Activités Bancaires",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "POURCENTAGE",
+   "first": "2008",
+   "last": "2025",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-04-16T10:19:15.836Z"
+  },
+  {
+   "id": "data_i1498",
+   "code": "I1498",
+   "title": "Taux des bons du trésor à 13 semaines",
+   "theme": "Economie",
+   "subject": "Monnaie et crédits",
+   "subSubject": "Activités Bancaires",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "POURCENTAGE",
+   "first": "2005",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-04-16T09:14:23.311Z"
+  },
+  {
+   "id": "data_i1501",
+   "code": "I1501",
+   "title": "Taux des bons du trésor à 2 ans",
+   "theme": "Economie",
+   "subject": "Monnaie et crédits",
+   "subSubject": "Activités Bancaires",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "POURCENTAGE",
+   "first": "2005",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-04-16T09:50:09.871Z"
+  },
+  {
+   "id": "data_i1499",
+   "code": "I1499",
+   "title": "Taux des bons du trésor à 26 semaines",
+   "theme": "Economie",
+   "subject": "Monnaie et crédits",
+   "subSubject": "Activités Bancaires",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "POURCENTAGE",
+   "first": "2005",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-04-22T08:06:04.643Z"
+  },
+  {
+   "id": "data_i1500",
+   "code": "I1500",
+   "title": "Taux des bons du trésor à 52 semaines",
+   "theme": "Economie",
+   "subject": "Monnaie et crédits",
+   "subSubject": "Activités Bancaires",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "POURCENTAGE",
+   "first": "2005",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-04-16T09:18:29.224Z"
+  },
+  {
+   "id": "data_i1496",
+   "code": "I1496",
+   "title": "Taux des comptes sur carnets auprès des banques",
+   "theme": "Economie",
+   "subject": "Monnaie et crédits",
+   "subSubject": "Activités Bancaires",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "POURCENTAGE",
+   "first": "2005",
+   "last": "2025",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-04-22T08:58:55.741Z"
+  },
+  {
+   "id": "data_i1495",
+   "code": "I1495",
+   "title": "taux interbancaire",
+   "theme": "Economie",
+   "subject": "Monnaie et crédits",
+   "subSubject": "Activités Bancaires",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "POURCENTAGE",
+   "first": "2005",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-04-22T07:45:13.152Z"
+  },
+  {
    "id": "data_i1888",
    "code": "I1888",
    "title": "Volume des échanges par secteur d'activité économique",
@@ -8318,8 +9643,8 @@
      "count": 34
     }
    ],
-   "rows": 314,
-   "kb": 67,
+   "rows": 341,
+   "kb": 74,
    "modified": "2026-04-28T10:35:58.254Z"
   },
   {
@@ -8344,8 +9669,8 @@
      "count": 33
     }
    ],
-   "rows": 331,
-   "kb": 88,
+   "rows": 355,
+   "kb": 94,
    "modified": "2026-05-07T09:09:03.734Z"
   },
   {
@@ -8392,8 +9717,8 @@
      "count": 3
     }
    ],
-   "rows": 37,
-   "kb": 14,
+   "rows": 46,
+   "kb": 16,
    "modified": "2026-04-06T12:42:33.151Z"
   },
   {
@@ -8440,6 +9765,40 @@
    "kb": 7,
    "modified": "2021-12-15T07:30:00.000Z",
    "discontinued": true
+  },
+  {
+   "id": "data_i207",
+   "code": "I207",
+   "title": "Nombre de places de cinéma",
+   "theme": "Education & culture",
+   "subject": "Culture et loisirs",
+   "subSubject": "Activités Cinématographiques",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-03-25T12:33:50.497Z"
+  },
+  {
+   "id": "data_i206",
+   "code": "I206",
+   "title": "Nombre de salles de cinéma",
+   "theme": "Education & culture",
+   "subject": "Culture et loisirs",
+   "subSubject": "Activités Cinématographiques",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-03-25T12:30:44.305Z"
   },
   {
    "id": "data_i1821",
@@ -8566,6 +9925,40 @@
    "rows": 9,
    "kb": 2,
    "modified": "2023-12-15T07:30:00.000Z"
+  },
+  {
+   "id": "data_i3224",
+   "code": "I3224",
+   "title": "Effectif des établissements du secondaire collégial privé",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Enseignement secondaire collégial et qualifiant privé",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "nombre",
+   "first": "2015",
+   "last": "2025",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-04-13T12:48:32.554Z"
+  },
+  {
+   "id": "data_i3225",
+   "code": "I3225",
+   "title": "Effectif des établissements du secondaire qualifiant privé",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Enseignement secondaire collégial et qualifiant privé",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "nombre",
+   "first": "2015",
+   "last": "2025",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-04-13T12:49:48.443Z"
   },
   {
    "id": "data_i286",
@@ -8791,6 +10184,40 @@
    "modified": "2026-03-19T11:59:51.434Z"
   },
   {
+   "id": "data_i964_n",
+   "code": "I964_N",
+   "title": "Elèves du secondaire collégial public par niveau et âge",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Enseignement secondaire collégial public",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "2013-2014",
+   "last": "2024-2025",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 1
+    },
+    {
+     "name": "Niveaux secondaire collégial",
+     "count": 4
+    },
+    {
+     "name": "Sexe",
+     "count": 1
+    },
+    {
+     "name": "Age (enseignement)",
+     "count": 9
+    }
+   ],
+   "rows": 36,
+   "kb": 5,
+   "modified": "2026-04-22T14:24:05.005Z"
+  },
+  {
    "id": "data_i4188",
    "code": "I4188",
    "title": "Etablissements de préscolaire traditionnel (non structuré)",
@@ -8895,6 +10322,227 @@
    "modified": "2021-12-15T07:30:00.000Z"
   },
   {
+   "id": "data_i3806",
+   "code": "I3806",
+   "title": "Nombre d'élèves de l'enseignement préscolaire privé et public par régions et provinces",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Enseignement préscolaire",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "2016-2017",
+   "last": "2024-2025",
+   "dims": [
+    {
+     "name": "Sexe",
+     "count": 3
+    },
+    {
+     "name": "Région et provinces",
+     "count": 88
+    }
+   ],
+   "rows": 264,
+   "kb": 19,
+   "modified": "2026-03-25T15:05:10.755Z"
+  },
+  {
+   "id": "data_i3807",
+   "code": "I3807",
+   "title": "Nombre d'élèves de l'enseignement préscolaire traditionnel par région et province",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Enseignement préscolaire",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "2016-2017",
+   "last": "2024-2025",
+   "dims": [
+    {
+     "name": "Sexe",
+     "count": 3
+    },
+    {
+     "name": "Région et provinces",
+     "count": 88
+    }
+   ],
+   "rows": 264,
+   "kb": 18,
+   "modified": "2026-03-25T14:50:22.224Z"
+  },
+  {
+   "id": "data_i889",
+   "code": "I889",
+   "title": "Nombre d'élèves de l'enseignement primaire privé",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": " Enseignement primaire privé",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1970",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Niveau de scolarisation primaire",
+     "count": 7
+    },
+    {
+     "name": "Sexe",
+     "count": 2
+    }
+   ],
+   "rows": 14,
+   "kb": 7,
+   "modified": "2026-04-10T12:40:23.963Z"
+  },
+  {
+   "id": "data_i3796",
+   "code": "I3796",
+   "title": "Nombre d'élèves de l'enseignement primaire privé par régions et provinces",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": " Enseignement primaire privé",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "2016-2017",
+   "last": "2024-2025",
+   "dims": [
+    {
+     "name": "Sexe",
+     "count": 3
+    },
+    {
+     "name": "Région et provinces",
+     "count": 88
+    }
+   ],
+   "rows": 264,
+   "kb": 19,
+   "modified": "2026-04-10T13:22:54.730Z"
+  },
+  {
+   "id": "data_i297",
+   "code": "I297",
+   "title": "Nombre d'élèves de l'enseignement primaire public",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Enseignement primaire public",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1970",
+   "last": "2013",
+   "dims": [
+    {
+     "name": "Milieu de résidence",
+     "count": 3
+    },
+    {
+     "name": "Niveau de scolarisation primaire",
+     "count": 7
+    },
+    {
+     "name": "Sexe",
+     "count": 2
+    },
+    {
+     "name": "Age (enseignement)",
+     "count": 12
+    }
+   ],
+   "rows": 128,
+   "kb": 38,
+   "modified": "2014-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i913",
+   "code": "I913",
+   "title": "Nombre d'élèves de l'enseignement secondaire collégial privé",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Enseignement secondaire collégial et qualifiant privé",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1970",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Niveaux secondaire collégial",
+     "count": 4
+    },
+    {
+     "name": "Sexe",
+     "count": 2
+    }
+   ],
+   "rows": 8,
+   "kb": 5,
+   "modified": "2026-04-13T10:45:26.201Z"
+  },
+  {
+   "id": "data_i1761",
+   "code": "I1761",
+   "title": "Nombre d’élèves doublant dans l'enseignement primaire public",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Enseignement primaire public",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1970",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Niveau de scolarisation primaire",
+     "count": 7
+    },
+    {
+     "name": "Sexe",
+     "count": 2
+    }
+   ],
+   "rows": 14,
+   "kb": 7,
+   "modified": "2026-04-01T13:29:05.230Z"
+  },
+  {
+   "id": "data_i1764",
+   "code": "I1764",
+   "title": "Nombre d’élèves doublant du secondaire collégial public",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Enseignement secondaire collégial public",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1973",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Milieu de résidence",
+     "count": 3
+    },
+    {
+     "name": "Niveaux secondaire collégial",
+     "count": 4
+    },
+    {
+     "name": "Sexe",
+     "count": 2
+    }
+   ],
+   "rows": 24,
+   "kb": 10,
+   "modified": "2026-04-08T12:21:39.483Z"
+  },
+  {
    "id": "data_i394",
    "code": "I394",
    "title": "Nombre d'élèves doublants de l'enseignement secondaire collégial privé",
@@ -8937,6 +10585,124 @@
    "rows": 2,
    "kb": 2,
    "modified": "2026-04-15T09:13:55.528Z"
+  },
+  {
+   "id": "data_i964",
+   "code": "I964",
+   "title": "Nombre d'élèves du secondaire collégial",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Enseignement secondaire collégial public",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1970",
+   "last": "2021",
+   "dims": [
+    {
+     "name": "Milieu de résidence",
+     "count": 3
+    },
+    {
+     "name": "Niveaux secondaire collégial",
+     "count": 4
+    },
+    {
+     "name": "Sexe",
+     "count": 2
+    },
+    {
+     "name": "Age (enseignement)",
+     "count": 13
+    }
+   ],
+   "rows": 98,
+   "kb": 33,
+   "modified": "2022-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i891",
+   "code": "I891",
+   "title": "Nombre d'établissements de l'enseignement primaire privé",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": " Enseignement primaire privé",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "2009",
+   "last": "2025",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-04-10T11:47:29.604Z"
+  },
+  {
+   "id": "data_i3802",
+   "code": "I3802",
+   "title": "Nombre d'établissements de l'enseignement primaire privé par région et province",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": " Enseignement primaire privé",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "2016-2017",
+   "last": "2024-2025",
+   "dims": [
+    {
+     "name": "Région et provinces",
+     "count": 88
+    }
+   ],
+   "rows": 88,
+   "kb": 6,
+   "modified": "2026-04-10T13:10:52.045Z"
+  },
+  {
+   "id": "data_i3800",
+   "code": "I3800",
+   "title": "Nombre d'établissements de l'enseignement secondaire collégial privé par régions et provinces",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Enseignement secondaire collégial et qualifiant privé",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "2016-2017",
+   "last": "2024-2025",
+   "dims": [
+    {
+     "name": "Région et provinces",
+     "count": 88
+    }
+   ],
+   "rows": 88,
+   "kb": 6,
+   "modified": "2026-04-13T13:38:01.395Z"
+  },
+  {
+   "id": "data_i3804",
+   "code": "I3804",
+   "title": "Nombre d'établissements de l'enseignement secondaire qualifiant privé par régions et provinces",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Enseignement secondaire collégial et qualifiant privé",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "2016-2017",
+   "last": "2024-2025",
+   "dims": [
+    {
+     "name": "Région et provinces",
+     "count": 88
+    }
+   ],
+   "rows": 88,
+   "kb": 6,
+   "modified": "2026-04-13T13:26:40.104Z"
   },
   {
    "id": "data_i4190",
@@ -9191,6 +10957,57 @@
    "modified": "2026-03-19T13:24:04.741Z"
   },
   {
+   "id": "data_i892",
+   "code": "I892",
+   "title": "Nombre de classes de l'enseignement primaire privé",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": " Enseignement primaire privé",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1970",
+   "last": "2025",
+   "dims": [],
+   "rows": 1,
+   "kb": 3,
+   "modified": "2026-04-10T11:45:19.699Z"
+  },
+  {
+   "id": "data_i895",
+   "code": "I895",
+   "title": "Nombre de classes de l'enseignement secondaire collégial privé",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Enseignement secondaire collégial et qualifiant privé",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1981",
+   "last": "2025",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-04-13T12:45:45.467Z"
+  },
+  {
+   "id": "data_i896",
+   "code": "I896",
+   "title": "Nombre de classes de l'enseignement secondaire qualifiant privé",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Enseignement secondaire collégial et qualifiant privé",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1981",
+   "last": "2025",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-04-13T12:40:02.539Z"
+  },
+  {
    "id": "data_i1766",
    "code": "I1766",
    "title": "Nombre de classes de l'enseignement secondaire qualifiant public",
@@ -9335,6 +11152,36 @@
    "modified": "2024-12-15T07:30:00.000Z"
   },
   {
+   "id": "data_i1781",
+   "code": "I1781",
+   "title": "Nombre de formateurs dans les centres de formation professionnelle du secteur public",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Formation professionnelle",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1990",
+   "last": "2022",
+   "dims": [
+    {
+     "name": "Catégorie du formateur",
+     "count": 3
+    },
+    {
+     "name": "Sexe",
+     "count": 2
+    },
+    {
+     "name": "Disponibilité du Formateur",
+     "count": 3
+    }
+   ],
+   "rows": 8,
+   "kb": 3,
+   "modified": "2023-12-15T07:30:00.000Z"
+  },
+  {
    "id": "data_i1782",
    "code": "I1782",
    "title": "Nombre de lauréats des centres de formation professionnelle du secteur public",
@@ -9425,6 +11272,40 @@
    "rows": 3,
    "kb": 1,
    "modified": "2026-03-24T13:50:16.347Z"
+  },
+  {
+   "id": "data_i898",
+   "code": "I898",
+   "title": "Nombre de salles de l'enseignement secondaire qualifiant privé",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Enseignement secondaire collégial et qualifiant privé",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "2005",
+   "last": "2025",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-04-13T12:35:37.374Z"
+  },
+  {
+   "id": "data_i893",
+   "code": "I893",
+   "title": "Nombre de salles utilisées de l'enseignement primaire privé",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": " Enseignement primaire privé",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "2005",
+   "last": "2025",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-04-10T11:43:03.596Z"
   },
   {
    "id": "data_i1398",
@@ -9537,6 +11418,32 @@
    "modified": "2026-03-30T11:29:42.491Z"
   },
   {
+   "id": "data_i4284",
+   "code": "I4284",
+   "title": "Nombre de stagiaires dans les centres de formation professionnelle du secteur public",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Formation professionnelle",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "2011-2012",
+   "last": "2022-2023",
+   "dims": [
+    {
+     "name": "Niveau de formation professionnelle",
+     "count": 5
+    },
+    {
+     "name": "Sexe",
+     "count": 2
+    }
+   ],
+   "rows": 10,
+   "kb": 2,
+   "modified": "2023-12-15T07:30:00.000Z"
+  },
+  {
    "id": "data_i3210",
    "code": "I3210",
    "title": "Nombre des éleves dans l'enseignement primaire public",
@@ -9563,6 +11470,226 @@
    "modified": "2026-03-31T14:05:02.322Z"
   },
   {
+   "id": "data_i3797",
+   "code": "I3797",
+   "title": "Nombre élèves de l'enseignement primaire public par régions et provinces",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Enseignement primaire public",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "2016-2017",
+   "last": "2024-2025",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 2
+    },
+    {
+     "name": "Sexe",
+     "count": 2
+    },
+    {
+     "name": "Région et provinces",
+     "count": 88
+    }
+   ],
+   "rows": 352,
+   "kb": 27,
+   "modified": "2026-04-01T11:04:36.957Z"
+  },
+  {
+   "id": "data_i3794",
+   "code": "I3794",
+   "title": "Nombre élèves de l'enseignement secondaire collégial privé par régions et provinces",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Enseignement secondaire collégial et qualifiant privé",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "2016-2017",
+   "last": "2024-2025",
+   "dims": [
+    {
+     "name": "Sexe",
+     "count": 3
+    },
+    {
+     "name": "Région et provinces",
+     "count": 88
+    }
+   ],
+   "rows": 264,
+   "kb": 17,
+   "modified": "2026-04-13T14:36:12.340Z"
+  },
+  {
+   "id": "data_i3795",
+   "code": "I3795",
+   "title": "Nombre élèves de l'enseignement secondaire collégial public par régions et provinces",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Enseignement secondaire collégial public",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "2016-2017",
+   "last": "2024-2025",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 2
+    },
+    {
+     "name": "Sexe",
+     "count": 2
+    },
+    {
+     "name": "Région et provinces",
+     "count": 88
+    }
+   ],
+   "rows": 352,
+   "kb": 26,
+   "modified": "2026-04-02T14:28:50.081Z"
+  },
+  {
+   "id": "data_i3798",
+   "code": "I3798",
+   "title": "Nombre élèves de l'enseignement secondaire qualifiant privé par régions et provinces",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Enseignement secondaire collégial et qualifiant privé",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "2016-2017",
+   "last": "2024-2025",
+   "dims": [
+    {
+     "name": "Sexe",
+     "count": 3
+    },
+    {
+     "name": "Région et provinces",
+     "count": 88
+    }
+   ],
+   "rows": 264,
+   "kb": 16,
+   "modified": "2026-04-13T14:20:55.313Z"
+  },
+  {
+   "id": "data_i3799",
+   "code": "I3799",
+   "title": "Nombre élèves de l'enseignement secondaire qualifiant public par régions et provinces",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Enseignement secondaire qualifiant public",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "2016-2017",
+   "last": "2024-2025",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 2
+    },
+    {
+     "name": "Sexe",
+     "count": 2
+    },
+    {
+     "name": "Région et provinces",
+     "count": 88
+    }
+   ],
+   "rows": 352,
+   "kb": 25,
+   "modified": "2026-04-09T15:23:17.117Z"
+  },
+  {
+   "id": "data_i3803",
+   "code": "I3803",
+   "title": "Nombre établissements de l'enseignement primaire public par régions et provinces",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Enseignement primaire public",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "2016-2017",
+   "last": "2024-2025",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Région et provinces",
+     "count": 88
+    }
+   ],
+   "rows": 264,
+   "kb": 15,
+   "modified": "2026-04-01T11:46:47.533Z"
+  },
+  {
+   "id": "data_i3801",
+   "code": "I3801",
+   "title": "Nombre établissements de l'enseignement secondaire collégial public par régions et provinces",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Enseignement secondaire collégial public",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "2016-2017",
+   "last": "2024-2025",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Région et provinces",
+     "count": 88
+    }
+   ],
+   "rows": 264,
+   "kb": 14,
+   "modified": "2026-04-06T15:12:04.039Z"
+  },
+  {
+   "id": "data_i3805",
+   "code": "I3805",
+   "title": "Nombre établissements de l'enseignement secondaire qualifiant public par régions et provinces",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Enseignement secondaire qualifiant public",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "2016-2017",
+   "last": "2024-2025",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Région et provinces",
+     "count": 88
+    }
+   ],
+   "rows": 264,
+   "kb": 13,
+   "modified": "2026-04-09T15:03:59.709Z"
+  },
+  {
    "id": "data_i287",
    "code": "I287",
    "title": "Personnel administratif de l'enseignement primaire public",
@@ -9583,6 +11710,28 @@
    "rows": 2,
    "kb": 3,
    "modified": "2026-04-02T10:32:26.947Z"
+  },
+  {
+   "id": "data_i890",
+   "code": "I890",
+   "title": "Personnel enseignant de l'enseignement primaire privé",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": " Enseignement primaire privé",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "2004-2005",
+   "last": "2024-2025",
+   "dims": [
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 2,
+   "modified": "2026-04-10T11:53:09.198Z"
   },
   {
    "id": "data_i1762",
@@ -9611,6 +11760,36 @@
    "modified": "2026-03-27T09:05:47.732Z"
   },
   {
+   "id": "data_i3826",
+   "code": "I3826",
+   "title": "Personnel enseignant de l'enseignement primaire public par régions et provinces",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Enseignement primaire public",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "2016-2017",
+   "last": "2024-2025",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 2
+    },
+    {
+     "name": "Sexe",
+     "count": 2
+    },
+    {
+     "name": "Région et provinces",
+     "count": 88
+    }
+   ],
+   "rows": 352,
+   "kb": 23,
+   "modified": "2026-04-01T12:41:44.902Z"
+  },
+  {
    "id": "data_i1402",
    "code": "I1402",
    "title": "Personnel enseignant de l'enseignement secondaire collégial public",
@@ -9635,6 +11814,36 @@
    "rows": 9,
    "kb": 2,
    "modified": "2026-04-08T12:43:01.763Z"
+  },
+  {
+   "id": "data_i3825",
+   "code": "I3825",
+   "title": "Personnel enseignant de l'enseignement secondaire collégial public par régions et provinces",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Enseignement secondaire collégial public",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "2016-2017",
+   "last": "2024-2025",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 2
+    },
+    {
+     "name": "Sexe",
+     "count": 2
+    },
+    {
+     "name": "Région et provinces",
+     "count": 88
+    }
+   ],
+   "rows": 352,
+   "kb": 22,
+   "modified": "2026-04-06T13:26:54.948Z"
   },
   {
    "id": "data_i912",
@@ -9711,6 +11920,36 @@
    "modified": "2026-04-09T10:39:15.665Z"
   },
   {
+   "id": "data_i3827",
+   "code": "I3827",
+   "title": "Personnel enseignant de l'enseignement secondaire qualifiant public par régions et provinces",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Enseignement secondaire qualifiant public",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Nombre",
+   "first": "2016-2017",
+   "last": "2024-2025",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 2
+    },
+    {
+     "name": "Sexe",
+     "count": 2
+    },
+    {
+     "name": "Région et provinces",
+     "count": 88
+    }
+   ],
+   "rows": 352,
+   "kb": 21,
+   "modified": "2026-04-09T15:49:27.446Z"
+  },
+  {
    "id": "data_i3227",
    "code": "I3227",
    "title": "Personnel enseignant du secondaire collégial privé",
@@ -9731,6 +11970,32 @@
    "rows": 3,
    "kb": 2,
    "modified": "2026-04-13T12:54:39.261Z"
+  },
+  {
+   "id": "data_i4193",
+   "code": "I4193",
+   "title": "Taux d'achèvement avec redoublement par cycle",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Scolarisation",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "%",
+   "first": "2010-2011",
+   "last": "2024-2025",
+   "dims": [
+    {
+     "name": "Sexe",
+     "count": 3
+    },
+    {
+     "name": "Niveau Scolaire",
+     "count": 3
+    }
+   ],
+   "rows": 9,
+   "kb": 2,
+   "modified": "2026-04-15T12:25:40.799Z"
   },
   {
    "id": "data_i3522",
@@ -9759,100 +12024,56 @@
    "modified": "2026-08-30T15:50:21.961Z"
   },
   {
-   "id": "data_imt20",
-   "title": "Taux d'activité par sexe et région",
-   "theme": "Emploi et chômage",
+   "id": "data_i4194",
+   "code": "I4194",
+   "title": "Taux de transition du collégial au qualifiant",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Scolarisation",
    "keywords": "",
    "freq": "annual",
    "unit": "%",
-   "first": "2017",
-   "last": "2024",
+   "first": "2010-2011",
+   "last": "2024-2025",
    "dims": [
     {
-     "name": "Région",
-     "count": 11
+     "name": "Milieu",
+     "count": 3
     },
     {
      "name": "Sexe",
      "count": 3
     }
    ],
-   "rows": 33,
-   "kb": 3,
-   "modified": "2026-10-30T10:55:42.070023",
-   "stale": true
+   "rows": 9,
+   "kb": 2,
+   "modified": "2026-04-15T13:56:29.703Z"
   },
   {
-   "id": "data_imt_txact_02",
-   "title": "Taux d'activité selon les Provinces/Préfectures et le Milieu",
-   "theme": "Emploi et chômage",
+   "id": "data_i4187",
+   "code": "I4187",
+   "title": "Taux de transition du primaire au collégial",
+   "theme": "Education & culture",
+   "subject": "Enseignement",
+   "subSubject": "Scolarisation",
    "keywords": "",
    "freq": "annual",
-   "unit": "POURCENTAGE",
-   "first": "2017",
-   "last": "2025",
+   "unit": "%",
+   "first": "2009-2010",
+   "last": "2024-2025",
    "dims": [
     {
      "name": "Milieu",
      "count": 3
     },
     {
-     "name": "Provinces/Préfectures",
-     "count": 74
-    }
-   ],
-   "rows": 212,
-   "kb": 15,
-   "modified": "2026-10-30T10:55:39.154028",
-   "stale": true
-  },
-  {
-   "id": "data_imt_txemp_02",
-   "title": "Taux d'emploi selon les Provinces/Préfectures et le Milieu",
-   "theme": "Emploi et chômage",
-   "keywords": "",
-   "freq": "annual",
-   "unit": "POURCENTAGE",
-   "first": "2017",
-   "last": "2025",
-   "dims": [
-    {
-     "name": "Milieu",
+     "name": "Sexe",
      "count": 3
-    },
-    {
-     "name": "Provinces/Préfectures",
-     "count": 74
     }
    ],
-   "rows": 212,
-   "kb": 15,
-   "modified": "2026-10-30T10:55:41.052805",
-   "stale": true
-  },
-  {
-   "id": "data_imt_txch_02",
-   "title": "Taux de chômage selon les Provinces/Préfectures et le Milieu",
-   "theme": "Emploi et chômage",
-   "keywords": "chomeurs",
-   "freq": "annual",
-   "unit": "POURCENTAGE",
-   "first": "2017",
-   "last": "2025",
-   "dims": [
-    {
-     "name": "Milieu",
-     "count": 3
-    },
-    {
-     "name": "Provinces/Préfectures",
-     "count": 71
-    }
-   ],
-   "rows": 179,
-   "kb": 12,
-   "modified": "2026-10-30T10:55:39.653580",
-   "stale": true
+   "rows": 9,
+   "kb": 2,
+   "modified": "2026-04-15T14:33:55.546Z"
   },
   {
    "id": "data_i4421",
@@ -9995,6 +12216,23 @@
    "modified": "2026-03-26T10:50:45.392Z"
   },
   {
+   "id": "data_i1687",
+   "code": "I1687",
+   "title": "Consommation de produits pétroliers",
+   "theme": "Environnement & Energie",
+   "subject": "Energie",
+   "subSubject": "Produits pétroliers",
+   "keywords": "ipc inflation",
+   "freq": "annual",
+   "unit": "TONNE",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-04-22T10:04:31.313Z"
+  },
+  {
    "id": "data_i1688",
    "code": "I1688",
    "title": "Consommation de produits pétroliers énergétiques",
@@ -10015,6 +12253,74 @@
    "rows": 11,
    "kb": 6,
    "modified": "2026-04-22T10:03:14.185Z"
+  },
+  {
+   "id": "data_i1686",
+   "code": "I1686",
+   "title": "Consommation de produits pétroliers non énergétiques",
+   "theme": "Environnement & Energie",
+   "subject": "Energie",
+   "subSubject": "Produits pétroliers",
+   "keywords": "ipc inflation",
+   "freq": "annual",
+   "unit": "TONNE",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-04-22T10:46:26.851Z"
+  },
+  {
+   "id": "data_i1685",
+   "code": "I1685",
+   "title": "Consommation des bitumes",
+   "theme": "Environnement & Energie",
+   "subject": "Energie",
+   "subSubject": "Produits pétroliers",
+   "keywords": "ipc inflation",
+   "freq": "annual",
+   "unit": "TONNE",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-03-25T11:09:08.157Z"
+  },
+  {
+   "id": "data_i1684",
+   "code": "I1684",
+   "title": "Consommation des huiles et graisses",
+   "theme": "Environnement & Energie",
+   "subject": "Energie",
+   "subSubject": "Produits pétroliers",
+   "keywords": "ipc inflation",
+   "freq": "annual",
+   "unit": "TONNE",
+   "first": "1996",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-03-25T11:11:23.287Z"
+  },
+  {
+   "id": "data_i1692",
+   "code": "I1692",
+   "title": "Exportation des produits pétroliers",
+   "theme": "Environnement & Energie",
+   "subject": "Energie",
+   "subSubject": "Produits pétroliers",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "TONNE",
+   "first": "1974",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-04-22T09:38:31.920Z"
   },
   {
    "id": "data_i4422",
@@ -10061,6 +12367,74 @@
    "modified": "2026-04-14T10:03:25.930Z"
   },
   {
+   "id": "data_i1682",
+   "code": "I1682",
+   "title": "Longueur des lignes de transport d'électricité à haute tension",
+   "theme": "Environnement & Energie",
+   "subject": "Energie",
+   "subSubject": "Electricité",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "KM",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-04-15T09:21:16.091Z"
+  },
+  {
+   "id": "data_i1672",
+   "code": "I1672",
+   "title": "Production concessionnelle",
+   "theme": "Environnement & Energie",
+   "subject": "Energie",
+   "subSubject": "Electricité",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIONS DE K.W.H.",
+   "first": "2000",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-03-26T10:28:17.808Z"
+  },
+  {
+   "id": "data_i1670",
+   "code": "I1670",
+   "title": "Production des apports des tiers",
+   "theme": "Environnement & Energie",
+   "subject": "Energie",
+   "subSubject": "Electricité",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIONS DE K.W.H.",
+   "first": "2000",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-04-15T09:33:54.180Z"
+  },
+  {
+   "id": "data_i1669",
+   "code": "I1669",
+   "title": "Production du parc éolien de L'O.N.E.",
+   "theme": "Environnement & Energie",
+   "subject": "Energie",
+   "subSubject": "Electricité",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIONS DE K.W.H.",
+   "first": "2000",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-03-16T12:12:13.134Z"
+  },
+  {
    "id": "data_i1666",
    "code": "I1666",
    "title": "Production nette thermique de L'O.N.E",
@@ -10081,6 +12455,23 @@
    "rows": 15,
    "kb": 6,
    "modified": "2026-04-15T09:43:15.738Z"
+  },
+  {
+   "id": "data_i1671",
+   "code": "I1671",
+   "title": "Production total de l'O.N.E.",
+   "theme": "Environnement & Energie",
+   "subject": "Energie",
+   "subSubject": "Electricité",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIONS DE K.W.H.",
+   "first": "2000",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-04-15T09:32:36.153Z"
   },
   {
    "id": "data_i1661",
@@ -10127,6 +12518,40 @@
    "modified": "2026-03-24T10:26:01.187Z"
   },
   {
+   "id": "data_i1662",
+   "code": "I1662",
+   "title": "Puissance totale installée au maroc",
+   "theme": "Environnement & Energie",
+   "subject": "Energie",
+   "subSubject": "Electricité",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIONS DE WATTS",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-03-18T12:49:30.987Z"
+  },
+  {
+   "id": "data_i1681",
+   "code": "I1681",
+   "title": "Voltage Haute et moyenne tension",
+   "theme": "Environnement & Energie",
+   "subject": "Energie",
+   "subSubject": "Electricité",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIONS DE K.W.H.",
+   "first": "1999",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-03-09T12:11:03.949Z"
+  },
+  {
    "id": "data_i4210",
    "code": "I4210",
    "title": "Volume de reserve",
@@ -10147,6 +12572,23 @@
    "rows": 16,
    "kb": 5,
    "modified": "2026-03-25T11:37:21.980Z"
+  },
+  {
+   "id": "data_i1390",
+   "code": "I1390",
+   "title": "Absorption de gaz à effets de serre",
+   "theme": "Environnement & Energie",
+   "subject": "Environnement",
+   "subSubject": "Pollution de l'air ",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Gg",
+   "first": "2004",
+   "last": "2022",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-04-22T15:08:04.657Z"
   },
   {
    "id": "data_i1361",
@@ -10241,6 +12683,32 @@
    "modified": "2022-12-15T07:30:00.000Z"
   },
   {
+   "id": "data_i1363",
+   "code": "I1363",
+   "title": "Activité de l'ONEP Ventes par région",
+   "theme": "Environnement & Energie",
+   "subject": "Environnement",
+   "subSubject": "Utilisation et qualité des eaux ",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIERS DE METRE CUBE",
+   "first": "1982",
+   "last": "2013",
+   "dims": [
+    {
+     "name": "Client de l'ONEP",
+     "count": 2
+    },
+    {
+     "name": "Régions",
+     "count": 17
+    }
+   ],
+   "rows": 34,
+   "kb": 7,
+   "modified": "2014-12-15T07:30:00.000Z"
+  },
+  {
    "id": "data_i533",
    "code": "I533",
    "title": "Activité de l'ONEP: Nombre d'abonnés consommateurs par provinces ou préfectures",
@@ -10331,6 +12799,32 @@
    "rows": 100,
    "kb": 10,
    "modified": "2014-12-15T07:30:00.000Z"
+  },
+  {
+   "id": "data_i579",
+   "code": "I579",
+   "title": "ACTIVITES DES REGIES DE DISTRIBUTION D'EAU",
+   "theme": "Environnement & Energie",
+   "subject": "Environnement",
+   "subSubject": "Utilisation et qualité des eaux ",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIERS DE METRE CUBE",
+   "first": "2004",
+   "last": "2005",
+   "dims": [
+    {
+     "name": "Type d'activités de ONEP",
+     "count": 2
+    },
+    {
+     "name": "Régions",
+     "count": 13
+    }
+   ],
+   "rows": 24,
+   "kb": 1,
+   "modified": "2006-12-15T07:30:00.000Z"
   },
   {
    "id": "data_i1745",
@@ -10451,6 +12945,32 @@
    "modified": "2026-09-25T15:11:55.707Z"
   },
   {
+   "id": "data_i1741",
+   "code": "I1741",
+   "title": "Biodiversité faunistique (sauf Vertébrés terrestres)",
+   "theme": "Environnement & Energie",
+   "subject": "Environnement",
+   "subSubject": "Biodiversité",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1997",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Type Faune",
+     "count": 4
+    },
+    {
+     "name": "Espéces ménacées et endémiques",
+     "count": 3
+    }
+   ],
+   "rows": 12,
+   "kb": 2,
+   "modified": "2026-09-25T15:21:11.175Z"
+  },
+  {
    "id": "data_i3668",
    "code": "I3668",
    "title": "Consommation d'eau par secteur",
@@ -10515,6 +13035,23 @@
    "rows": 5,
    "kb": 2,
    "modified": "2024-12-15T07:30:00.000Z"
+  },
+  {
+   "id": "data_i1389",
+   "code": "I1389",
+   "title": "Emissions brutes de gaz à effets de serre",
+   "theme": "Environnement & Energie",
+   "subject": "Environnement",
+   "subSubject": "Pollution de l'air ",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Gg",
+   "first": "1994",
+   "last": "2022",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-06-03T13:51:12.408Z"
   },
   {
    "id": "data_i1391",
@@ -11061,6 +13598,32 @@
    "modified": "2020-12-15T07:30:00.000Z"
   },
   {
+   "id": "data_i555",
+   "code": "I555",
+   "title": "Rejets gazeux",
+   "theme": "Environnement & Energie",
+   "subject": "Environnement",
+   "subSubject": "Pollution de l'air ",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIERS DE TONNES",
+   "first": "1996",
+   "last": "2018",
+   "dims": [
+    {
+     "name": "Source de pollution",
+     "count": 3
+    },
+    {
+     "name": "Gaz rejetés à effet de serre",
+     "count": 3
+    }
+   ],
+   "rows": 9,
+   "kb": 1,
+   "modified": "2026-06-09T10:10:14.451Z"
+  },
+  {
    "id": "data_i503",
    "code": "I503",
    "title": "REJETS LIQUIDES PAR BASSIN VERSANT",
@@ -11081,6 +13644,23 @@
    "rows": 12,
    "kb": 1,
    "modified": "2014-12-15T07:30:00.000Z"
+  },
+  {
+   "id": "data_i1738",
+   "code": "I1738",
+   "title": "Renouvellement de la superficie reboisée définitivement",
+   "theme": "Environnement & Energie",
+   "subject": "Environnement",
+   "subSubject": "Sol et Forêts",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "KM2",
+   "first": "2000",
+   "last": "2018",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2019-12-15T07:30:00.000Z"
   },
   {
    "id": "data_i1739",
@@ -11125,6 +13705,57 @@
    "rows": 5,
    "kb": 2,
    "modified": "2026-04-17T10:18:26.142Z"
+  },
+  {
+   "id": "data_i1381",
+   "code": "I1381",
+   "title": "Ressources en eau-Évapotranspiration",
+   "theme": "Environnement & Energie",
+   "subject": "Environnement",
+   "subSubject": "Utilisation et qualité des eaux ",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIONS DE METRE CUBE",
+   "first": "1995",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-04-17T10:15:22.817Z"
+  },
+  {
+   "id": "data_i1382",
+   "code": "I1382",
+   "title": "Ressources en eau-Précipitation",
+   "theme": "Environnement & Energie",
+   "subject": "Environnement",
+   "subSubject": "Utilisation et qualité des eaux ",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIONS DE METRE CUBE",
+   "first": "1995",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-04-17T10:19:15.183Z"
+  },
+  {
+   "id": "data_i1736",
+   "code": "I1736",
+   "title": "Superficie forestière totale",
+   "theme": "Environnement & Energie",
+   "subject": "Environnement",
+   "subSubject": "Sol et Forêts",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "KM2",
+   "first": "1998",
+   "last": "2025",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-09-23T11:48:17.948Z"
   },
   {
    "id": "data_i1740",
@@ -11411,6 +14042,58 @@
    "modified": "2026-04-08T14:10:56.631Z"
   },
   {
+   "id": "data_imt20",
+   "code": "IMT20",
+   "title": "Taux d'activité par sexe et région",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Activité",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "%",
+   "first": "2017",
+   "last": "2024",
+   "dims": [
+    {
+     "name": "Région",
+     "count": 11
+    },
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 33,
+   "kb": 3,
+   "modified": "2026-08-27T10:26:27.417Z"
+  },
+  {
+   "id": "data_imt_txact_02",
+   "code": "IMT_TXACT_02",
+   "title": "Taux d'activité selon les Provinces/Préfectures et le Milieu",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Activité",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "POURCENTAGE",
+   "first": "2017",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Provinces/Préfectures",
+     "count": 74
+    },
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 212,
+   "kb": 15,
+   "modified": "2026-07-09T14:36:53.446Z"
+  },
+  {
    "id": "data_i4241",
    "code": "I4241",
    "title": "Taux d'activité selon les tranches d'âge et le Milieu",
@@ -11589,6 +14272,32 @@
    "modified": "2026-03-25T09:46:46.404Z"
   },
   {
+   "id": "data_imt_txemp_02",
+   "code": "IMT_TXEMP_02",
+   "title": "Taux d'emploi selon les Provinces/Préfectures et le Milieu",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Emploi",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "POURCENTAGE",
+   "first": "2017",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Provinces/Préfectures",
+     "count": 74
+    },
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 212,
+   "kb": 15,
+   "modified": "2026-07-10T10:59:51.892Z"
+  },
+  {
    "id": "data_i3287",
    "code": "I3287",
    "title": "Taux de chômage par sexe et région",
@@ -11755,6 +14464,32 @@
    "rows": 21,
    "kb": 2,
    "modified": "2026-04-09T10:53:24.831Z"
+  },
+  {
+   "id": "data_imt_txch_02",
+   "code": "IMT_TXCH_02",
+   "title": "Taux de chômage selon les Provinces/Préfectures et le Milieu",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Chômage",
+   "keywords": "chomeurs",
+   "freq": "annual",
+   "unit": "POURCENTAGE",
+   "first": "2017",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Provinces/Préfectures",
+     "count": 71
+    },
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 179,
+   "kb": 12,
+   "modified": "2026-07-09T15:02:54.359Z"
   },
   {
    "id": "data_i4249",
@@ -12126,6 +14861,29 @@
    "modified": "2026-04-28T08:28:35.716Z"
   },
   {
+   "id": "data_i4485",
+   "code": "I4485",
+   "title": "Les taux de natalité",
+   "theme": "Population & Démographie",
+   "subject": "Population,démographie",
+   "subSubject": "Démographie",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "en ‰",
+   "first": "2014-2015",
+   "last": "2022-2023",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 1,
+   "modified": "2023-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
    "id": "data_i2840",
    "code": "I2840",
    "title": "Ménages selon la disponibilité des équipements de base",
@@ -12293,6 +15051,28 @@
    ],
    "rows": 171,
    "kb": 37,
+   "modified": "2025-12-15T07:30:00.000Z"
+  },
+  {
+   "id": "data_i1597",
+   "code": "I1597",
+   "title": "Population additionnelle moyenne  : 1960 - 2050",
+   "theme": "Population & Démographie",
+   "subject": "Population,démographie",
+   "subSubject": "Projections",
+   "keywords": "",
+   "freq": "multiyear",
+   "unit": "En milliers",
+   "first": "1960-1970",
+   "last": "2040-2050",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 1,
    "modified": "2025-12-15T07:30:00.000Z"
   },
   {
@@ -12671,6 +15451,50 @@
    "modified": "2026-04-24T11:20:36.593Z"
   },
   {
+   "id": "data_i1600",
+   "code": "I1600",
+   "title": "Taux brut de mortalité",
+   "theme": "Population & Démographie",
+   "subject": "Population,démographie",
+   "subSubject": "Projections",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Pour mille",
+   "first": "2014-2015",
+   "last": "2049-2050",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 2,
+   "modified": "2025-12-15T07:30:00.000Z"
+  },
+  {
+   "id": "data_i1599",
+   "code": "I1599",
+   "title": "Taux brut de natalité",
+   "theme": "Population & Démographie",
+   "subject": "Population,démographie",
+   "subSubject": "Projections",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Pour mille",
+   "first": "2014-2015",
+   "last": "2049-2050",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 2,
+   "modified": "2025-12-15T07:30:00.000Z"
+  },
+  {
    "id": "data_i1589",
    "code": "I1589",
    "title": "Taux d'accroissement (en %)",
@@ -12690,6 +15514,72 @@
    ],
    "rows": 3,
    "kb": 4,
+   "modified": "2025-12-15T07:30:00.000Z"
+  },
+  {
+   "id": "data_i1598",
+   "code": "I1598",
+   "title": "Taux d'accroissement de la population du Maroc  milieu de résidence : 1960-2050",
+   "theme": "Population & Démographie",
+   "subject": "Population,démographie",
+   "subSubject": "Projections",
+   "keywords": "",
+   "freq": "multiyear",
+   "unit": "En milliers",
+   "first": "1960-1970",
+   "last": "2040-2050",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 1,
+   "modified": "2025-12-15T07:30:00.000Z"
+  },
+  {
+   "id": "data_i1603",
+   "code": "I1603",
+   "title": "Taux d’accroissement global",
+   "theme": "Population & Démographie",
+   "subject": "Population,démographie",
+   "subSubject": "Projections",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Pour mille",
+   "first": "2014-2015",
+   "last": "2049-2050",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 2,
+   "modified": "2025-12-15T07:30:00.000Z"
+  },
+  {
+   "id": "data_i1602",
+   "code": "I1602",
+   "title": "Taux d’accroissement naturel",
+   "theme": "Population & Démographie",
+   "subject": "Population,démographie",
+   "subSubject": "Projections",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Pour mille",
+   "first": "2014-2015",
+   "last": "2049-2050",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 2,
    "modified": "2025-12-15T07:30:00.000Z"
   },
   {
@@ -12717,6 +15607,23 @@
    "rows": 9,
    "kb": 1,
    "modified": "2026-04-28T11:11:48.955Z"
+  },
+  {
+   "id": "data_i2790",
+   "code": "I2790",
+   "title": "Taux d'urbanisation",
+   "theme": "Population & Démographie",
+   "subject": "Population,démographie",
+   "subSubject": "Population",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "%",
+   "first": "1994",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 0,
+   "modified": "2026-04-28T07:51:59.435Z"
   },
   {
    "id": "data_i2838",
@@ -12789,6 +15696,29 @@
    "modified": "2026-04-28T07:58:21.934Z"
   },
   {
+   "id": "data_i4386",
+   "code": "I4386",
+   "title": "Taux de mortalité",
+   "theme": "Population & Démographie",
+   "subject": "Population,démographie",
+   "subSubject": "Démographie",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "en ‰",
+   "first": "2014-2015",
+   "last": "2022-2023",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 1,
+   "modified": "2023-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
    "id": "data_i2788",
    "code": "I2788",
    "title": "Taux de prévalence contraceptive",
@@ -12837,6 +15767,28 @@
    "modified": "2026-04-29T08:13:17.235Z"
   },
   {
+   "id": "data_i1601",
+   "code": "I1601",
+   "title": "Taux net de migration",
+   "theme": "Population & Démographie",
+   "subject": "Population,démographie",
+   "subSubject": "Projections",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Pour mille",
+   "first": "2014-2015",
+   "last": "2049-2050",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 2,
+   "modified": "2025-12-15T07:30:00.000Z"
+  },
+  {
    "id": "data_i2816",
    "code": "I2816",
    "title": "Typologie des ménages marocains par milieu de résidence",
@@ -12861,6 +15813,24 @@
    "rows": 9,
    "kb": 1,
    "modified": "2026-04-03T09:56:53.155Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i722",
+   "code": "I722",
+   "title": "Communications radio- téléphoniques maritimes",
+   "theme": "Transport & T.I.C",
+   "subject": "Postes",
+   "subSubject": "Téléphonie",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MN (MINUTES)",
+   "first": "1970",
+   "last": "1980",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "1981-12-15T07:30:00.000Z",
    "discontinued": true
   },
   {
@@ -12931,6 +15901,24 @@
    "modified": "2026-04-07T11:07:07.634Z"
   },
   {
+   "id": "data_i719",
+   "code": "I719",
+   "title": "Nombre d'installations téléphoniques",
+   "theme": "Transport & T.I.C",
+   "subject": "Postes",
+   "subSubject": "Téléphonie",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1970",
+   "last": "2009",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2010-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
    "id": "data_i706",
    "code": "I706",
    "title": "Nombre de colis postaux",
@@ -12981,6 +15969,42 @@
    "discontinued": true
   },
   {
+   "id": "data_i712",
+   "code": "I712",
+   "title": "Nombre de communications téléphoniques enregistrées au compteur",
+   "theme": "Transport & T.I.C",
+   "subject": "Postes",
+   "subSubject": "Téléphonie",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIONS",
+   "first": "1970",
+   "last": "2009",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2010-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i713",
+   "code": "I713",
+   "title": "Nombre de communications téléphoniques inter- urbaines",
+   "theme": "Transport & T.I.C",
+   "subject": "Postes",
+   "subSubject": "Téléphonie",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIERS",
+   "first": "1970",
+   "last": "1989",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "1990-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
    "id": "data_i707",
    "code": "I707",
    "title": "Nombre de paquets de poste et imprimés",
@@ -13005,6 +16029,24 @@
    "rows": 6,
    "kb": 2,
    "modified": "1996-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i720",
+   "code": "I720",
+   "title": "Nombre de résiliations téléphoniques",
+   "theme": "Transport & T.I.C",
+   "subject": "Postes",
+   "subSubject": "Téléphonie",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1970",
+   "last": "2009",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2010-12-15T07:30:00.000Z",
    "discontinued": true
   },
   {
@@ -13118,6 +16160,23 @@
    "modified": "2026-04-01T12:28:42.949Z"
   },
   {
+   "id": "data_i1321",
+   "code": "I1321",
+   "title": "Nombre d'abonnées au téléphonie fixe",
+   "theme": "Transport & T.I.C",
+   "subject": "T.I.C",
+   "subSubject": "Téléphonie",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1997",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-04-01T12:21:11.607Z"
+  },
+  {
    "id": "data_i675",
    "code": "I675",
    "title": "Nombre d'abonnées au téléphonie mobile",
@@ -13140,6 +16199,59 @@
    "modified": "2026-04-01T12:33:21.699Z"
   },
   {
+   "id": "data_i679",
+   "code": "I679",
+   "title": "Nombre d'abonnés à l'Internet",
+   "theme": "Transport & T.I.C",
+   "subject": "T.I.C",
+   "subSubject": "Internet",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1997",
+   "last": "2025",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-04-13T11:32:29.356Z"
+  },
+  {
+   "id": "data_i676",
+   "code": "I676",
+   "title": "Nombre d'abonnés aux réseaux de transmission de données RNIS",
+   "theme": "Transport & T.I.C",
+   "subject": "T.I.C",
+   "subSubject": "Téléphonie",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1997",
+   "last": "2013",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2014-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i677",
+   "code": "I677",
+   "title": "Nombre d'abonnés aux réseaux de transmission de données X.25",
+   "theme": "Transport & T.I.C",
+   "subject": "T.I.C",
+   "subSubject": "Internet",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1997",
+   "last": "2013",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2014-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
    "id": "data_i673",
    "code": "I673",
    "title": "Nombre de lignes téléphoniques pour cent habitants",
@@ -13160,6 +16272,23 @@
    "rows": 3,
    "kb": 2,
    "modified": "2026-04-01T12:35:48.463Z"
+  },
+  {
+   "id": "data_i678",
+   "code": "I678",
+   "title": "Nombre estimé des utilisateurs de l'Internet",
+   "theme": "Transport & T.I.C",
+   "subject": "T.I.C",
+   "subSubject": "Internet",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1997",
+   "last": "2025",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-04-13T11:36:47.307Z"
   },
   {
    "id": "data_i4384",
@@ -13208,6 +16337,114 @@
    "rows": 18,
    "kb": 3,
    "modified": "2026-03-30T16:02:49.601Z"
+  },
+  {
+   "id": "data_i826",
+   "code": "I826",
+   "title": "Capacité de chargement des véhicules autorisés pour déménagements",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport routier",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "TONNE",
+   "first": "1972",
+   "last": "1995",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "1996-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i815",
+   "code": "I815",
+   "title": "Capacité de chargement des véhicules autorisés pour le transport public de marchandises dans les villes",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport routier",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "TONNE",
+   "first": "1972",
+   "last": "1995",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "1996-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i814",
+   "code": "I814",
+   "title": "Capacité de chargement des véhicules destinés pour le transport public de marchandises",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport routier",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "TONNE",
+   "first": "1972",
+   "last": "1995",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "1996-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i828",
+   "code": "I828",
+   "title": "Capacité de chargement des véhicules destinés pour le transport public de marchandises pour toutes les directions",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport routier",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "TONNE",
+   "first": "1972",
+   "last": "1995",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "1996-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i754",
+   "code": "I754",
+   "title": "Coefficient d'exploitation des avions de la flotte de Royal Air Maroc",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport aérien",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "TAUX",
+   "first": "1970",
+   "last": "2013",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2014-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i753",
+   "code": "I753",
+   "title": "Coefficient d'occupation des sièges de la flotte de Royal Air Maroc",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport aérien",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "TAUX",
+   "first": "1970",
+   "last": "2013",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2014-12-15T07:30:00.000Z",
+   "discontinued": true
   },
   {
    "id": "data_i778",
@@ -13300,6 +16537,24 @@
    "modified": "2026-03-30T12:38:35.500Z"
   },
   {
+   "id": "data_i791",
+   "code": "I791",
+   "title": "Longueur des quais dans les ports marocains",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport maritime",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "KM",
+   "first": "1970",
+   "last": "1981",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "1982-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
    "id": "data_i1725",
    "code": "I1725",
    "title": "Longueur des routes revêtues",
@@ -13370,6 +16625,202 @@
    "modified": "2026-06-10T11:43:50.387Z"
   },
   {
+   "id": "data_i824",
+   "code": "I824",
+   "title": "Nombre d'accidents survenus en agglomération",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport routier",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-03-25T14:00:58.119Z"
+  },
+  {
+   "id": "data_i810",
+   "code": "I810",
+   "title": "Nombre d'accidents survenus sur les routes (hors agglomération)",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport routier",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-03-25T14:42:06.041Z"
+  },
+  {
+   "id": "data_i822",
+   "code": "I822",
+   "title": "Nombre d'entreprises propriétaires de cars destinés pour le transport public de voyageurs",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport routier",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1972",
+   "last": "1995",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "1996-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i830",
+   "code": "I830",
+   "title": "Nombre d'entreprises propriétaires de véhicules destinés pour le transport public de marchandises",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport routier",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1972",
+   "last": "1995",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "1996-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i743",
+   "code": "I743",
+   "title": "Nombre d'heures de vol réalisées par la flotte de Royal Air Maroc",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport aérien",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1971",
+   "last": "2013",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2014-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i816",
+   "code": "I816",
+   "title": "Nombre de camions chargés",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport routier",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIERS",
+   "first": "1970",
+   "last": "1981",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "1982-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i812",
+   "code": "I812",
+   "title": "Nombre de cars en service destinés pour le transport public de voyageurs",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport routier",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1970",
+   "last": "1995",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "1996-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i792",
+   "code": "I792",
+   "title": "Nombre de grues dans les ports marocains",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport maritime",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1970",
+   "last": "1981",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "1982-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i744",
+   "code": "I744",
+   "title": "Nombre de kilomètres parcourus par la flotte de Royal Air Maroc",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport aérien",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIERS DE KM",
+   "first": "1970",
+   "last": "2013",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2014-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i745",
+   "code": "I745",
+   "title": "Nombre de passagers transportés par la flotte de Royal Air Maroc",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport aérien",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1970",
+   "last": "2013",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2014-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i804",
+   "code": "I804",
+   "title": "Nombre de permis de conduire ayant été retirés pour sanction",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport routier",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1977",
+   "last": "2013",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2014-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
    "id": "data_i803",
    "code": "I803",
    "title": "Nombre de permis de conduire délivrés",
@@ -13390,6 +16841,24 @@
    "rows": 3,
    "kb": 3,
    "modified": "2026-03-25T15:41:09.968Z"
+  },
+  {
+   "id": "data_i813",
+   "code": "I813",
+   "title": "Nombre de places offertes dans les cars destinés pour le transport public de voyageurs",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport routier",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1970",
+   "last": "1995",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "1996-12-15T07:30:00.000Z",
+   "discontinued": true
   },
   {
    "id": "data_i801",
@@ -13415,6 +16884,78 @@
    "discontinued": true
   },
   {
+   "id": "data_i820",
+   "code": "I820",
+   "title": "Nombre de véhicules autorisés pour déménagements",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport routier",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1972",
+   "last": "1995",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "1996-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i827",
+   "code": "I827",
+   "title": "Nombre de véhicules autorisés pour le transport public de marchandises dans les villes",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport routier",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1972",
+   "last": "1995",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "1996-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i831",
+   "code": "I831",
+   "title": "Nombre de véhicules destinés pour le transport public de marchandises",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport routier",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1972",
+   "last": "1995",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "1996-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i829",
+   "code": "I829",
+   "title": "Nombre de véhicules destinés pour le transport public de marchandises pour toutes les directions",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport routier",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1972",
+   "last": "1995",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "1996-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
    "id": "data_i1721",
    "code": "I1721",
    "title": "Nombre de véhicules utilitaires montés localement",
@@ -13436,6 +16977,74 @@
    "kb": 4,
    "modified": "2014-12-15T07:30:00.000Z",
    "discontinued": true
+  },
+  {
+   "id": "data_i821",
+   "code": "I821",
+   "title": "Nombre de victimes blessées dans des accidents survenus en agglomération",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport routier",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-03-25T14:19:30.877Z"
+  },
+  {
+   "id": "data_i806",
+   "code": "I806",
+   "title": "Nombre de victimes blessées dans des accidents survenus sur les routes (hors agglomération)",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport routier",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-03-25T15:03:07.668Z"
+  },
+  {
+   "id": "data_i811",
+   "code": "I811",
+   "title": "Nombre de victimes tuées dans des accidents survenus en agglomération",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport routier",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-03-25T14:22:57.746Z"
+  },
+  {
+   "id": "data_i805",
+   "code": "I805",
+   "title": "Nombre de victimes tuées dans des accidents survenus sur les routes (hors agglomération)",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport routier",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-03-25T15:07:56.311Z"
   },
   {
    "id": "data_i1722",
@@ -13553,6 +17162,40 @@
    "modified": "2026-04-22T13:27:15.071Z"
   },
   {
+   "id": "data_i772",
+   "code": "I772",
+   "title": "Nombre de voyageurs transportés par l'ONCF",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport ferroviaire",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIERS",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-03-30T14:34:30.853Z"
+  },
+  {
+   "id": "data_i774",
+   "code": "I774",
+   "title": "Nombre de wagons couverts chargés par l'ONCF",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport ferroviaire",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIERS",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-03-30T14:31:25.085Z"
+  },
+  {
    "id": "data_i775",
    "code": "I775",
    "title": "Nombre du parc ferroviaire de l'ONCF",
@@ -13573,6 +17216,111 @@
    "rows": 4,
    "kb": 3,
    "modified": "2026-03-27T15:17:13.640Z"
+  },
+  {
+   "id": "data_i823",
+   "code": "I823",
+   "title": "Nombre total de victimes des accidents survenus en agglomération",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport routier",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-03-25T14:16:13.874Z"
+  },
+  {
+   "id": "data_i808",
+   "code": "I808",
+   "title": "Nombre total de victimes des accidents survenus sur les routes (hors agglomération)",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport routier",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-03-25T14:54:36.618Z"
+  },
+  {
+   "id": "data_i825",
+   "code": "I825",
+   "title": "Nombre total des accidents survenus",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport routier",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-03-25T13:57:51.754Z"
+  },
+  {
+   "id": "data_i809",
+   "code": "I809",
+   "title": "Nombre total des véhicules utilitaires montés localement",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport routier",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1971",
+   "last": "2013",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2014-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i807",
+   "code": "I807",
+   "title": "Nombre total des voitures de tourisme montées localement",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport routier",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "1971",
+   "last": "2013",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2014-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i750",
+   "code": "I750",
+   "title": "Passagers-kilomètres réalisés par la flotte de Royal Air Maroc",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport aérien",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIERS",
+   "first": "1970",
+   "last": "2013",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2014-12-15T07:30:00.000Z",
+   "discontinued": true
   },
   {
    "id": "data_i790",
@@ -13619,6 +17367,24 @@
    "modified": "2026-04-22T14:10:46.824Z"
   },
   {
+   "id": "data_i787",
+   "code": "I787",
+   "title": "Recettes des phosphates transportés par l'ONCF",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport ferroviaire",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIONS DE DH",
+   "first": "1973",
+   "last": "1981",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "1982-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
    "id": "data_i4209",
    "code": "I4209",
    "title": "Réseau Routier Total",
@@ -13639,6 +17405,111 @@
    "rows": 5,
    "kb": 1,
    "modified": "2026-03-25T11:15:22.834Z"
+  },
+  {
+   "id": "data_i748",
+   "code": "I748",
+   "title": "Sièges-kilomètres offertes par la flotte de Royal Air Maroc",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport aérien",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIERS",
+   "first": "1970",
+   "last": "2013",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2014-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i747",
+   "code": "I747",
+   "title": "Tonnage de courrier et de poste transporté par la flotte de Royal Air Maroc",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport aérien",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "TONNE",
+   "first": "1970",
+   "last": "2013",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2014-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i746",
+   "code": "I746",
+   "title": "Tonnage de frêt et de bagages transporté par la flotte de Royal Air Maroc",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport aérien",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "TONNE",
+   "first": "1970",
+   "last": "2013",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2014-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i1704",
+   "code": "I1704",
+   "title": "Tonnage des marchandises transportées par ONCF",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport ferroviaire",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIERS DE TONNES",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-03-30T14:04:22.318Z"
+  },
+  {
+   "id": "data_i786",
+   "code": "I786",
+   "title": "Tonnage des phosphates transportés par l'ONCF",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport ferroviaire",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIERS DE TONNES",
+   "first": "1973",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-03-30T14:26:01.238Z"
+  },
+  {
+   "id": "data_i1706",
+   "code": "I1706",
+   "title": "Tonnage des services réalisés par ONCF",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport ferroviaire",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIERS DE TONNES",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-03-30T14:00:58.173Z"
   },
   {
    "id": "data_i738",
@@ -13665,6 +17536,92 @@
    "rows": 16,
    "kb": 3,
    "modified": "2026-06-02T15:46:43.925Z"
+  },
+  {
+   "id": "data_i785",
+   "code": "I785",
+   "title": "Tonnes- kilomètres   transportés par l'ONCF",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport ferroviaire",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIONS DE TONNES-KM",
+   "first": "1973",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-03-30T13:51:57.605Z"
+  },
+  {
+   "id": "data_i752",
+   "code": "I752",
+   "title": "Tonnes- kilomètres réalisés par la flotte de Royal Air Maroc",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport aérien",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIERS DE TONNES-KM",
+   "first": "1970",
+   "last": "2013",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2014-12-15T07:30:00.000Z",
+   "discontinued": true
+  },
+  {
+   "id": "data_i1707",
+   "code": "I1707",
+   "title": "Tonnes-kilomètres des services réalisés par ONCF",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport ferroviaire",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIONS DE TONNES-KM",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-03-30T14:21:37.997Z"
+  },
+  {
+   "id": "data_i1708",
+   "code": "I1708",
+   "title": "Tonnes-kilometres,de marchandises, réalisées par ONCF",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport ferroviaire",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIONS DE TONNES-KM",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-03-30T14:09:59.017Z"
+  },
+  {
+   "id": "data_i773",
+   "code": "I773",
+   "title": "Voyageurs-Kilomètres de l'ONCF",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport ferroviaire",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIONS",
+   "first": "1970",
+   "last": "2024",
+   "dims": [],
+   "rows": 1,
+   "kb": 2,
+   "modified": "2026-03-30T13:49:14.399Z"
   }
  ]
 }
