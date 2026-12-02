@@ -48,9 +48,18 @@ const ALIASES = [
 ];
 export const keywordsOf = (title) => ALIASES.filter(([re]) => re.test(title)).map(([, k]) => k).join(" ");
 
-async function download(url) {
-  const r = await fetch(url, { headers: { "User-Agent": UA }, redirect: "follow" });
-  if (!r.ok) throw new Error(`download ${r.status}`);
+async function download(url, attempt = 1) {
+  let r;
+  try {
+    r = await fetch(url, { headers: { "User-Agent": UA }, redirect: "follow" });
+  } catch (e) {
+    if (attempt < 3) { await new Promise(ok => setTimeout(ok, 2000 * attempt)); return download(url, attempt + 1); }
+    throw new Error(`réseau : ${e.message}`);
+  }
+  if (!r.ok) {
+    if (attempt < 3 && r.status >= 500) { await new Promise(ok => setTimeout(ok, 2000 * attempt)); return download(url, attempt + 1); }
+    throw new Error(`download ${r.status}`);
+  }
   const buf = Buffer.from(await r.arrayBuffer());
   if (buf.length > MAX_BYTES) throw new Error("file > 25 MB");
   return buf;
@@ -153,6 +162,12 @@ async function main() {
 
   entries.sort((a, b) => a.theme.localeCompare(b.theme, "fr") || a.title.localeCompare(b.title, "fr"));
   fs.writeFileSync(indexPath, JSON.stringify({ generatedAt: new Date().toISOString(), count: entries.length, datasets: entries }, null, 1) + "\n");
+  // problems, kept in the repo (the Actions summary needs a login to read)
+  fs.writeFileSync(path.join(ROOT, "docs/CATALOG_REPORT.md"), [
+    `# Catalogue HCP — ${entries.length}/${catalog.length} jeux`, "", `Généré le ${new Date().toISOString()}`, "",
+    "| | Jeu de données | Période | Détail |", "|---|---|---|---|",
+    ...report.map(r => `| ${r.map(c => String(c).replace(/\|/g, "/")).join(" | ")} |`), ""
+  ].join("\n"));
   const ok = entries.filter(e => !e.stale).length;
   console.log(`\n  catalogue : ${entries.length}/${catalog.length} jeux (${ok} actualisés)`);
 

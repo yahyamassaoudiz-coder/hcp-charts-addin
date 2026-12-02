@@ -85,7 +85,7 @@ export function mountCatalog(host, { base, onChange }) {
   function renderList() {
     const q = fold(st.query);
     const items = (st.index?.datasets || []).filter(d => !q || q.split(" ").every(w =>
-      fold(d.title + " " + d.theme + " " + (d.keywords || "") + " " + d.dims.map(x => x.name).join(" ")).includes(w)));
+      fold(d.title + " " + (d.keywords || "") + " " + d.dims.map(x => x.name).join(" ")).includes(w)));
     host.querySelector("#catalog-count").textContent = String(st.index?.datasets.length || 0);
     if (st.error) { list.innerHTML = '<div class="indicator-no-results" style="display:block">' + escapeHtml(st.error) + '</div>'; return; }
     if (!st.index) { list.innerHTML = '<div class="indicator-no-results" style="display:block">Chargement du catalogue…</div>'; return; }
@@ -120,7 +120,9 @@ export function mountCatalog(host, { base, onChange }) {
       html += '<div class="catalog-dim"><div class="catalog-dim__head"><span>' + escapeHtml(dim.name) + '</span>' +
         '<span class="catalog-dim__count" data-dim-count="' + di + '">' + n + "/" + dim.values.length + '</span>' +
         (dim.values.length > 1 ? '<button type="button" class="btn-text" data-dim-all="' + di + '">' + (n === dim.values.length ? "Aucun" : "Tous") + '</button>' : "") +
-        '</div><div class="catalog-dim__values">';
+        '</div>' +
+        (dim.values.length > 15 ? '<input type="search" class="filter-search__input catalog-dim__filter" data-dim-filter="' + di + '" placeholder="Filtrer ' + escapeHtml(dim.name.toLowerCase()) + '…" aria-label="Filtrer ' + escapeHtml(dim.name) + '"/>' : '') +
+        '<div class="catalog-dim__values" data-dim-values="' + di + '">';
       dim.values.forEach((v, vi) => {
         const id = `cat-${di}-${vi}`;
         html += '<label class="catalog-chip" for="' + id + '"><input type="checkbox" id="' + id + '" data-dim="' + di + '" data-val="' + vi + '"' +
@@ -181,6 +183,13 @@ export function mountCatalog(host, { base, onChange }) {
 
   list.addEventListener("click", (e) => { const b = e.target.closest(".catalog-item"); if (b) select(b.dataset.id); });
   search.addEventListener("input", () => { st.query = search.value.trim(); renderList(); });
+  detail.addEventListener("input", (e) => {
+    const f = e.target.closest("[data-dim-filter]"); if (!f) return;
+    const q = fold(f.value);
+    detail.querySelectorAll(`[data-dim-values="${f.dataset.dimFilter}"] .catalog-chip`).forEach(chip => {
+      chip.hidden = !!q && !fold(chip.textContent).includes(q) && !chip.querySelector("input").checked;
+    });
+  });
   detail.addEventListener("change", (e) => {
     const t = e.target;
     if (t.matches("input[data-dim]")) {

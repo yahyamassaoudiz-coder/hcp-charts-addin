@@ -292,3 +292,6 @@ html[data-mode="web"] .app { position: sticky; top: 0; height: 100vh; background
 .catalog-period { display: grid; grid-template-columns: 1fr auto 1fr; gap: 6px; align-items: center; }
 .catalog-status { font-size: 12px; color: var(--color-success); }
 .catalog-status--warn { color: var(--color-text-secondary); }
+
+.catalog-dim__filter { margin-bottom: 6px; padding: 6px 10px; font-size: 12px; }
+.catalog-chip[hidden] { display: none; }
