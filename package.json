@@ -17,10 +17,11 @@
     "map-indicators": "node scripts/map-indicators.js",
     "deploy:prep": "node scripts/replace-prod-urls.js",
     "snapshots": "node scripts/build-snapshots.js",
-    "data:refresh": "node scripts/map-indicators.js && node scripts/build-snapshots.js",
+    "data:refresh": "node scripts/map-indicators.js && node scripts/build-snapshots.js && node scripts/build-catalog.js",
     "build:pages": "node scripts/make-web-html.js && VITE_DATA_SOURCE=static vite build",
     "inspect": "node scripts/inspect-datasets.js",
-    "build:test-html": "node scripts/build-test-html.js"
+    "build:test-html": "node scripts/build-test-html.js",
+    "catalog": "node scripts/build-catalog.js"
   },
   "dependencies": {
     "pptxgenjs": "^3.12.0",
