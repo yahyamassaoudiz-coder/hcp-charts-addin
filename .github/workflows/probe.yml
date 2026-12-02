@@ -23,9 +23,11 @@ jobs:
       - name: Probe
         continue-on-error: true
         run: |
-          mkdir -p docs/probe
-          node scripts/probe/bds-data-probe.js I3287 2>&1 | tee docs-probe-data.log
-          mv docs-probe-data.log docs/probe/data/run.log || true
+          mkdir -p docs/probe/full
+          for c in I3287 I4166 I4248; do
+            curl -sS --max-time 60 -A "HCP-Charts probe" -H "Accept: application/json" "https://bds.hcp.ma/api/v1/indicators/$c" -o docs/probe/full/$c.json
+            ls -la docs/probe/full/$c.json
+          done
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"
