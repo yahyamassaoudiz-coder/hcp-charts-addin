@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T16:28:09.596Z",
- "count": 81,
+ "generatedAt": "2026-12-02T16:34:56.767Z",
+ "count": 82,
  "datasets": [
   {
    "id": "data_i4266",
@@ -1513,6 +1513,25 @@
    "rows": 2744,
    "kb": 1714,
    "modified": "2026-10-30T10:55:18.603635"
+  },
+  {
+   "id": "data_i4167",
+   "title": "Indice des prix à la production  (Mensuel) Base 100 2018",
+   "theme": "Prix",
+   "keywords": "ipp",
+   "freq": "monthly",
+   "unit": "Indice",
+   "first": "janv. 2019",
+   "last": "juil. 2026",
+   "dims": [
+    {
+     "name": "Secteurs",
+     "count": 4
+    }
+   ],
+   "rows": 4,
+   "kb": 6,
+   "modified": "2026-10-30T10:55:19.190842"
   },
   {
    "id": "data_i3670",
