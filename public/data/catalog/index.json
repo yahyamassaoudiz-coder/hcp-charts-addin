@@ -1,0 +1,1579 @@
+{
+ "generatedAt": "2026-12-02T16:28:09.596Z",
+ "count": 81,
+ "datasets": [
+  {
+   "id": "data_i4266",
+   "title": "Exportations à prix courants (Annuelle Base 2014)",
+   "theme": "Commerce extérieur",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "En millions de dhs",
+   "first": "2014",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Produits",
+     "count": 30
+    }
+   ],
+   "rows": 30,
+   "kb": 5,
+   "modified": "2026-10-30T10:55:29.367800"
+  },
+  {
+   "id": "data_i1444",
+   "title": "Exportations de biens et services aux prix constants (Annuelle Base 2007)",
+   "theme": "Commerce extérieur",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "En millions de dhs",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-10-30T10:54:58.083039"
+  },
+  {
+   "id": "data_i1437",
+   "title": "Exportations de biens et services aux prix courants (Annuelle Base 2007)",
+   "theme": "Commerce extérieur",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIONS DE DH",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-10-30T10:54:54.421742"
+  },
+  {
+   "id": "data_i4265",
+   "title": "Exportations en volume aux prix de l’année précédente chaînés (Annuelle Base 2014)",
+   "theme": "Commerce extérieur",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "En millions de dhs",
+   "first": "2014",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Produits",
+     "count": 30
+    }
+   ],
+   "rows": 30,
+   "kb": 5,
+   "modified": "2026-10-30T10:55:28.243258"
+  },
+  {
+   "id": "data_i4270",
+   "title": "Importations à prix courants (Annuelle Base 2014)",
+   "theme": "Commerce extérieur",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "En millions de dhs",
+   "first": "2014",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Produits",
+     "count": 30
+    }
+   ],
+   "rows": 30,
+   "kb": 5,
+   "modified": "2026-10-30T10:55:32.862074"
+  },
+  {
+   "id": "data_i1441",
+   "title": "Importations aux prix constants (Annuelle Base 2007)",
+   "theme": "Commerce extérieur",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "En millions de dhs",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-10-30T10:54:56.722390"
+  },
+  {
+   "id": "data_i1434",
+   "title": "Importations aux prix courants (Annuelle Base 2007)",
+   "theme": "Commerce extérieur",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIONS DE DH",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-10-30T10:54:53.347832"
+  },
+  {
+   "id": "data_i4269",
+   "title": "Importations en volume aux prix de l’année précédente chaînés (Annuelle Base 2014)",
+   "theme": "Commerce extérieur",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "En millions de dhs",
+   "first": "2014",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Produits",
+     "count": 30
+    }
+   ],
+   "rows": 30,
+   "kb": 5,
+   "modified": "2026-10-30T10:55:31.530775"
+  },
+  {
+   "id": "data_i1442",
+   "title": "Consommation finale des ISBL aux prix constants (Annuelle Base 2007)",
+   "theme": "Comptes nationaux",
+   "keywords": "ipc inflation",
+   "freq": "annual",
+   "unit": "En millions dhs",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-10-30T10:54:57.117769"
+  },
+  {
+   "id": "data_i1435",
+   "title": "Consommation finale des ISBL aux prix courants (Annuelle Base 2007)",
+   "theme": "Comptes nationaux",
+   "keywords": "ipc inflation",
+   "freq": "annual",
+   "unit": "MILLIONS DE DH",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-10-30T10:54:53.788203"
+  },
+  {
+   "id": "data_i4262",
+   "title": "Consommations intermédiaires par secteurs d'activité à prix courants (Annuelle Base 2014)",
+   "theme": "Comptes nationaux",
+   "keywords": "ipc inflation",
+   "freq": "annual",
+   "unit": "En millions de dhs",
+   "first": "2014",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Secteurs d’activité",
+     "count": 30
+    }
+   ],
+   "rows": 30,
+   "kb": 5,
+   "modified": "2026-10-30T10:55:26.502883"
+  },
+  {
+   "id": "data_i4261",
+   "title": "Consommations intermédiaires par secteurs d'activité en volume aux prix de l’année précédente chaînés (Annuelle Base 2014)",
+   "theme": "Comptes nationaux",
+   "keywords": "ipc inflation",
+   "freq": "annual",
+   "unit": "En millions de dhs",
+   "first": "2014",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Secteurs d’activité",
+     "count": 30
+    }
+   ],
+   "rows": 30,
+   "kb": 5,
+   "modified": "2026-10-30T10:55:26.096267"
+  },
+  {
+   "id": "data_i4276",
+   "title": "Décomposition du PIB (CVS) aux prix de l'année precedente chainés (Trimestrielle Base 2014)",
+   "theme": "Comptes nationaux",
+   "keywords": "",
+   "freq": "quarterly",
+   "unit": "En millions de dhs",
+   "first": "T1 2014",
+   "last": "T2 2026",
+   "dims": [
+    {
+     "name": "Décomposition du PIB",
+     "count": 7
+    }
+   ],
+   "rows": 7,
+   "kb": 5,
+   "modified": "2026-10-30T10:55:36.213898"
+  },
+  {
+   "id": "data_i4275",
+   "title": "Décomposition du PIB aux prix courants (Trimestrielle Base 2014)",
+   "theme": "Comptes nationaux",
+   "keywords": "",
+   "freq": "quarterly",
+   "unit": "En millions de dhs",
+   "first": "T1 2014",
+   "last": "T2 2026",
+   "dims": [
+    {
+     "name": "Décomposition du PIB",
+     "count": 9
+    }
+   ],
+   "rows": 9,
+   "kb": 6,
+   "modified": "2026-10-30T10:55:35.731860"
+  },
+  {
+   "id": "data_i1440",
+   "title": "Dépenses de consommation finale des Administrations publiques aux prix constants (Annuelle Base 2007)",
+   "theme": "Comptes nationaux",
+   "keywords": "ipc inflation",
+   "freq": "annual",
+   "unit": "En millions dhs",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-10-30T10:54:56.372357"
+  },
+  {
+   "id": "data_i1433",
+   "title": "Dépenses de consommation finale des Administrations publiques aux prix courants (Annuelle Base 2007)",
+   "theme": "Comptes nationaux",
+   "keywords": "ipc inflation",
+   "freq": "annual",
+   "unit": "MILLIONS DE DH",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-10-30T10:54:52.967611"
+  },
+  {
+   "id": "data_i4264",
+   "title": "Dépenses de consommation finale des ménages à prix courants (Annuelle Base 2014)",
+   "theme": "Comptes nationaux",
+   "keywords": "ipc inflation",
+   "freq": "annual",
+   "unit": "En millions de dhs",
+   "first": "2014",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Produits",
+     "count": 31
+    }
+   ],
+   "rows": 31,
+   "kb": 5,
+   "modified": "2026-10-30T10:55:27.386069"
+  },
+  {
+   "id": "data_i1439",
+   "title": "Dépenses de consommation finale des ménages aux prix constants (Annuelle Base 2007)",
+   "theme": "Comptes nationaux",
+   "keywords": "ipc inflation",
+   "freq": "annual",
+   "unit": "En millions de dhs",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-10-30T10:54:55.117277"
+  },
+  {
+   "id": "data_i1432",
+   "title": "Dépenses de consommation finale des ménages aux prix courants (Annuelle Base 2007)",
+   "theme": "Comptes nationaux",
+   "keywords": "ipc inflation",
+   "freq": "annual",
+   "unit": "MILLIONS DE DH",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-10-30T10:54:52.629004"
+  },
+  {
+   "id": "data_i4263",
+   "title": "Dépenses de consommation finale des ménages en volume aux prix de l’année précédente chaînés (Annuelle Base 2014)",
+   "theme": "Comptes nationaux",
+   "keywords": "ipc inflation",
+   "freq": "annual",
+   "unit": "En millions de dhs",
+   "first": "2014",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Produits",
+     "count": 31
+    }
+   ],
+   "rows": 31,
+   "kb": 5,
+   "modified": "2026-10-30T10:55:26.928133"
+  },
+  {
+   "id": "data_i1449",
+   "title": "Formation brut du capital fixe aux prix constants (Annuelle Base 2007)",
+   "theme": "Comptes nationaux",
+   "keywords": "fbcf investissement",
+   "freq": "annual",
+   "unit": "En millions de dhs",
+   "first": "2007",
+   "last": "2020",
+   "dims": [
+    {
+     "name": "Groupes de produits",
+     "count": 5
+    }
+   ],
+   "rows": 5,
+   "kb": 2,
+   "modified": "2026-10-30T10:54:58.886166"
+  },
+  {
+   "id": "data_i1448",
+   "title": "Formation brut du capital fixe aux prix courants (Annuelle Base 2007)",
+   "theme": "Comptes nationaux",
+   "keywords": "fbcf investissement",
+   "freq": "annual",
+   "unit": "MILLIONS DE DH",
+   "first": "2007",
+   "last": "2020",
+   "dims": [
+    {
+     "name": "Groupes de produits",
+     "count": 5
+    }
+   ],
+   "rows": 5,
+   "kb": 2,
+   "modified": "2026-10-30T10:54:58.462251"
+  },
+  {
+   "id": "data_i4268",
+   "title": "Formation brute de capital fixe par produit à prix courants (Annuelle Base 2014)",
+   "theme": "Comptes nationaux",
+   "keywords": "fbcf investissement",
+   "freq": "annual",
+   "unit": "En millions de dhs",
+   "first": "2014",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Produits",
+     "count": 5
+    }
+   ],
+   "rows": 5,
+   "kb": 2,
+   "modified": "2026-10-30T10:55:30.233019"
+  },
+  {
+   "id": "data_i4267",
+   "title": "Formation brute de capital fixe par produit en volume aux prix de l’année précédente chaînés (Annuelle Base 2014)",
+   "theme": "Comptes nationaux",
+   "keywords": "fbcf investissement",
+   "freq": "annual",
+   "unit": "En millions de dhs",
+   "first": "2014",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Produits",
+     "count": 5
+    }
+   ],
+   "rows": 5,
+   "kb": 2,
+   "modified": "2026-10-30T10:55:29.780018"
+  },
+  {
+   "id": "data_i1429",
+   "title": "Impôts sur les produits aux prix courants (Annuelle Base 2007)",
+   "theme": "Comptes nationaux",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIONS DE DH",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-10-30T10:54:51.229165"
+  },
+  {
+   "id": "data_i1438",
+   "title": "Impôts sur les produits nets des subventions aux prix constants (Annuelle Base 2007)",
+   "theme": "Comptes nationaux",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "En millions de dhs",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-10-30T10:54:54.774695"
+  },
+  {
+   "id": "data_i1431",
+   "title": "Impôts sur les produits nets des subventions aux prix courants (Annuelle Base 2007)",
+   "theme": "Comptes nationaux",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIONS DE DH",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-10-30T10:54:52.261592"
+  },
+  {
+   "id": "data_i3211",
+   "title": "Produit intérieur brut (approche par le revenu) (Annuelle Base 2007)",
+   "theme": "Comptes nationaux",
+   "keywords": "pib",
+   "freq": "annual",
+   "unit": "Millions de dhs",
+   "first": "2007",
+   "last": "2019",
+   "dims": [
+    {
+     "name": "Composante de revenu",
+     "count": 5
+    }
+   ],
+   "rows": 5,
+   "kb": 2,
+   "modified": "2026-10-30T10:55:08.048647"
+  },
+  {
+   "id": "data_i3161",
+   "title": "Produit intérieur brut aux prix constants (Annuelle Base 2007)",
+   "theme": "Comptes nationaux",
+   "keywords": "pib",
+   "freq": "annual",
+   "unit": "En millions dhs",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-10-30T10:55:05.676814"
+  },
+  {
+   "id": "data_i1428",
+   "title": "Produit intérieur brut aux prix courants (Annuelle Base 2007)",
+   "theme": "Comptes nationaux",
+   "keywords": "pib",
+   "freq": "annual",
+   "unit": "En millions dhs",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-10-30T10:54:50.756498"
+  },
+  {
+   "id": "data_i4272",
+   "title": "Produit intérieur brut par secteur d’activité à prix courants (Annuelle Base 2014)",
+   "theme": "Comptes nationaux",
+   "keywords": "pib",
+   "freq": "annual",
+   "unit": "En millions de dhs",
+   "first": "2014",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Opérations",
+     "count": 19
+    }
+   ],
+   "rows": 19,
+   "kb": 4,
+   "modified": "2026-10-30T10:55:34.182832"
+  },
+  {
+   "id": "data_i4271",
+   "title": "Produit intérieur brut par secteur d’activité en volume aux prix de l’année précédente chaînés (Annuelle Base 2014)",
+   "theme": "Comptes nationaux",
+   "keywords": "pib",
+   "freq": "annual",
+   "unit": "En millions de dhs",
+   "first": "2014",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Opérations",
+     "count": 19
+    }
+   ],
+   "rows": 19,
+   "kb": 4,
+   "modified": "2026-10-30T10:55:33.323387"
+  },
+  {
+   "id": "data_i4277",
+   "title": "Revenu national brut disponible et épargne nationale brute (Trimestrielle Base 2014)",
+   "theme": "Comptes nationaux",
+   "keywords": "",
+   "freq": "quarterly",
+   "unit": "En millions de dhs",
+   "first": "T1 2014",
+   "last": "T2 2026",
+   "dims": [
+    {
+     "name": "Opérations",
+     "count": 10
+    }
+   ],
+   "rows": 10,
+   "kb": 6,
+   "modified": "2026-10-30T10:55:36.837494"
+  },
+  {
+   "id": "data_i1430",
+   "title": "Subventions sur les produits aux prix courants (Annuelle Base 2007)",
+   "theme": "Comptes nationaux",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIONS DE DH",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-10-30T10:54:51.631299"
+  },
+  {
+   "id": "data_i3162",
+   "title": "Valeur ajoutée aux prix constants (Annuelle Base 2007)",
+   "theme": "Comptes nationaux",
+   "keywords": "va",
+   "freq": "annual",
+   "unit": "En millions de dhs",
+   "first": "2007",
+   "last": "2020",
+   "dims": [
+    {
+     "name": "Branches d'activités",
+     "count": 22
+    }
+   ],
+   "rows": 22,
+   "kb": 4,
+   "modified": "2026-10-30T10:55:06.155040"
+  },
+  {
+   "id": "data_i3142",
+   "title": "Valeur Ajoutée aux prix courants (Annuelle Base 2007)",
+   "theme": "Comptes nationaux",
+   "keywords": "va",
+   "freq": "annual",
+   "unit": "En millions de dhs",
+   "first": "2007",
+   "last": "2020",
+   "dims": [
+    {
+     "name": "Branches d'activités",
+     "count": 22
+    }
+   ],
+   "rows": 22,
+   "kb": 4,
+   "modified": "2026-10-30T10:55:05.263953"
+  },
+  {
+   "id": "data_i4278",
+   "title": "Valeurs ajoutées (cvs) aux prix courants base 2014 par branche d'activité (Trimestrielle Base 2014)",
+   "theme": "Comptes nationaux",
+   "keywords": "va",
+   "freq": "quarterly",
+   "unit": "En millions de dhs",
+   "first": "T1 2014",
+   "last": "T2 2026",
+   "dims": [
+    {
+     "name": "Branches d'activité",
+     "count": 33
+    }
+   ],
+   "rows": 33,
+   "kb": 14,
+   "modified": "2026-10-30T10:55:37.282919"
+  },
+  {
+   "id": "data_i3181",
+   "title": "Valeurs ajoutées (cvs) aux prix courants par branche d'activité (Trimestrielle Base 2007)",
+   "theme": "Comptes nationaux",
+   "keywords": "va",
+   "freq": "quarterly",
+   "unit": "En millions de dhs",
+   "first": "T1 2007",
+   "last": "T4 2021",
+   "dims": [
+    {
+     "name": "Branche d'activité",
+     "count": 17
+    }
+   ],
+   "rows": 17,
+   "kb": 10,
+   "modified": "2026-10-30T10:55:06.867033"
+  },
+  {
+   "id": "data_i3182",
+   "title": "Valeurs ajoutées (cvs) aux prix de l'année précédente chainés  par branche d'activité (Trimestrielle Base 2007)",
+   "theme": "Comptes nationaux",
+   "keywords": "va",
+   "freq": "quarterly",
+   "unit": "En millions de dhs",
+   "first": "T1 2007",
+   "last": "T4 2021",
+   "dims": [
+    {
+     "name": "Branche d'activité",
+     "count": 17
+    }
+   ],
+   "rows": 17,
+   "kb": 10,
+   "modified": "2026-10-30T10:55:07.506897"
+  },
+  {
+   "id": "data_i4279",
+   "title": "Valeurs ajoutées (cvs) aux prix de l'année précédente chainés (base 2014 ) par branche d'activité (Trimestrielle Base 2014)",
+   "theme": "Comptes nationaux",
+   "keywords": "va",
+   "freq": "quarterly",
+   "unit": "En millions de dhs",
+   "first": "T1 2014",
+   "last": "T2 2026",
+   "dims": [
+    {
+     "name": "Branches d'activité",
+     "count": 32
+    }
+   ],
+   "rows": 32,
+   "kb": 14,
+   "modified": "2026-10-30T10:55:38.096022"
+  },
+  {
+   "id": "data_i4273",
+   "title": "Valeurs ajoutées à prix courants (Annuelle Base 2014)",
+   "theme": "Comptes nationaux",
+   "keywords": "va",
+   "freq": "annual",
+   "unit": "En millions de dhs",
+   "first": "2014",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Secteurs d’activité",
+     "count": 30
+    }
+   ],
+   "rows": 30,
+   "kb": 5,
+   "modified": "2026-10-30T10:55:34.751129"
+  },
+  {
+   "id": "data_i4274",
+   "title": "Valeurs ajoutées en volume aux prix de l’année précédente chaînés (Annuelle Base 2014)",
+   "theme": "Comptes nationaux",
+   "keywords": "va",
+   "freq": "annual",
+   "unit": "En millions de dhs",
+   "first": "2014",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Secteurs d’activité",
+     "count": 30
+    }
+   ],
+   "rows": 30,
+   "kb": 5,
+   "modified": "2026-10-30T10:55:35.197699"
+  },
+  {
+   "id": "data_i1443",
+   "title": "Variation de stocks aux prix consants (Annuelle Base 2007)",
+   "theme": "Comptes nationaux",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "En millions de dhs",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-10-30T10:54:57.525141"
+  },
+  {
+   "id": "data_i1436",
+   "title": "Variation de stocks aux prix courants (Annuelle Base 2007)",
+   "theme": "Comptes nationaux",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "MILLIONS DE DH",
+   "first": "2007",
+   "last": "2020",
+   "dims": [],
+   "rows": 1,
+   "kb": 1,
+   "modified": "2026-10-30T10:54:54.114708"
+  },
+  {
+   "id": "data_i2866",
+   "title": "Actifs occupés de 15 ans et plus occupant des emplois non rémunérés",
+   "theme": "Emploi et chômage",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "milliers",
+   "first": "2011",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 1,
+   "modified": "2026-10-30T10:55:03.670926"
+  },
+  {
+   "id": "data_i4242",
+   "title": "Durée de chômage par milieu (Trimestriel)",
+   "theme": "Emploi et chômage",
+   "keywords": "chomeurs",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2006",
+   "last": "T4 2025",
+   "dims": [
+    {
+     "name": "Durée de chômage",
+     "count": 2
+    },
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 6,
+   "kb": 6,
+   "modified": "2026-10-30T10:55:20.058915"
+  },
+  {
+   "id": "data_i2867",
+   "title": "Effectif des actifs occupés ayant un emploi rémunéré",
+   "theme": "Emploi et chômage",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "milliers",
+   "first": "2011",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 1,
+   "modified": "2026-10-30T10:55:04.073394"
+  },
+  {
+   "id": "data_i2868",
+   "title": "Effectif des chômeurs",
+   "theme": "Emploi et chômage",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "milliers",
+   "first": "2011",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 9,
+   "kb": 2,
+   "modified": "2026-10-30T10:55:04.471646"
+  },
+  {
+   "id": "data_i4003",
+   "title": "La population active occupée selon le sexe et la profession",
+   "theme": "Emploi et chômage",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "POURCENTAGE",
+   "first": "2018",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Sexe",
+     "count": 3
+    },
+    {
+     "name": "Profession",
+     "count": 10
+    }
+   ],
+   "rows": 30,
+   "kb": 4,
+   "modified": "2026-10-30T10:55:12.370348"
+  },
+  {
+   "id": "data_i45",
+   "title": "Part de la population active en chômage",
+   "theme": "Emploi et chômage",
+   "keywords": "chomeurs",
+   "freq": "annual",
+   "unit": "POURCENTAGE",
+   "first": "1996",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Milieu de résidence",
+     "count": 3
+    },
+    {
+     "name": "Sexe",
+     "count": 3
+    },
+    {
+     "name": "Durée de chômage",
+     "count": 4
+    }
+   ],
+   "rows": 36,
+   "kb": 8,
+   "modified": "2026-10-30T10:55:38.645057"
+  },
+  {
+   "id": "data_i2861",
+   "title": "Répartition des actifs occupés de 15 ans et plus",
+   "theme": "Emploi et chômage",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "%",
+   "first": "2011",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Branche d'activité économique",
+     "count": 4
+    }
+   ],
+   "rows": 4,
+   "kb": 2,
+   "modified": "2026-10-30T10:55:01.168500"
+  },
+  {
+   "id": "data_i2862",
+   "title": "Répartition des actifs occupés par régularité dans l'emploi",
+   "theme": "Emploi et chômage",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "%",
+   "first": "2011",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "La régularité dans l'emploi",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 1,
+   "modified": "2026-10-30T10:55:01.664150"
+  },
+  {
+   "id": "data_i2863",
+   "title": "Structure des actifs occupés",
+   "theme": "Emploi et chômage",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "%",
+   "first": "2011",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "niveau du diplôme",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 1,
+   "modified": "2026-10-30T10:55:02.226583"
+  },
+  {
+   "id": "data_i2864",
+   "title": "Structure des actifs occupés selon le status professionnel",
+   "theme": "Emploi et chômage",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "%",
+   "first": "2011",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "statut professionnel",
+     "count": 5
+    }
+   ],
+   "rows": 5,
+   "kb": 2,
+   "modified": "2026-10-30T10:55:02.669654"
+  },
+  {
+   "id": "data_imt20",
+   "title": "Taux d'activité par sexe et région",
+   "theme": "Emploi et chômage",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "%",
+   "first": "2017",
+   "last": "2024",
+   "dims": [
+    {
+     "name": "Région",
+     "count": 11
+    },
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 33,
+   "kb": 3,
+   "modified": "2026-10-30T10:55:42.070023"
+  },
+  {
+   "id": "data_imt_txact_02",
+   "title": "Taux d'activité selon les Provinces/Préfectures et le Milieu",
+   "theme": "Emploi et chômage",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "POURCENTAGE",
+   "first": "2017",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Provinces/Préfectures",
+     "count": 74
+    }
+   ],
+   "rows": 212,
+   "kb": 15,
+   "modified": "2026-10-30T10:55:39.154028"
+  },
+  {
+   "id": "data_i4241",
+   "title": "Taux d'activité selon les tranches d'âge et le Milieu",
+   "theme": "Emploi et chômage",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "%",
+   "first": "1999",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Tranches d'âge",
+     "count": 5
+    },
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 15,
+   "kb": 4,
+   "modified": "2026-10-30T10:55:19.596846"
+  },
+  {
+   "id": "data_i4250",
+   "title": "Taux d'activité selon les tranches d'âge et le Milieu (Trimestriel)",
+   "theme": "Emploi et chômage",
+   "keywords": "",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2006",
+   "last": "T4 2025",
+   "dims": [
+    {
+     "name": "Tranches d'âge",
+     "count": 5
+    },
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 15,
+   "kb": 10,
+   "modified": "2026-10-30T10:55:24.352342"
+  },
+  {
+   "id": "data_i4251",
+   "title": "Taux d'activité selon les tranches d'âge et le Sexe",
+   "theme": "Emploi et chômage",
+   "keywords": "",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2006",
+   "last": "T4 2025",
+   "dims": [
+    {
+     "name": "Tranches d'âge",
+     "count": 5
+    },
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 15,
+   "kb": 10,
+   "modified": "2026-10-30T10:55:24.750634"
+  },
+  {
+   "id": "data_i4246",
+   "title": "Taux d'activité selon les tranches d'âge et sexe R_3228",
+   "theme": "Emploi et chômage",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "%",
+   "first": "1999",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Tranches d'âge",
+     "count": 5
+    },
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 15,
+   "kb": 4,
+   "modified": "2026-10-30T10:55:21.973628"
+  },
+  {
+   "id": "data_i1465",
+   "title": "Taux d'emploi des 15 ans et plus",
+   "theme": "Emploi et chômage",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "POURCENTAGE",
+   "first": "2012",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Milieu de résidence",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 1,
+   "modified": "2026-10-30T10:54:59.967477"
+  },
+  {
+   "id": "data_i4243",
+   "title": "Taux d'emploi par branche d'activité de la population active occupée (Trimestriel)",
+   "theme": "Emploi et chômage",
+   "keywords": "",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2006",
+   "last": "T4 2025",
+   "dims": [
+    {
+     "name": "Branches",
+     "count": 3
+    },
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 9,
+   "kb": 7,
+   "modified": "2026-10-30T10:55:20.476618"
+  },
+  {
+   "id": "data_i4244",
+   "title": "Taux d'emploi par secteur (Trimestriel)",
+   "theme": "Emploi et chômage",
+   "keywords": "",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2006",
+   "last": "T4 2025",
+   "dims": [
+    {
+     "name": "Secteur",
+     "count": 2
+    },
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 6,
+   "kb": 6,
+   "modified": "2026-10-30T10:55:21.208590"
+  },
+  {
+   "id": "data_imt_txemp_02",
+   "title": "Taux d'emploi selon les Provinces/Préfectures et le Milieu",
+   "theme": "Emploi et chômage",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "POURCENTAGE",
+   "first": "2017",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Provinces/Préfectures",
+     "count": 74
+    }
+   ],
+   "rows": 212,
+   "kb": 15,
+   "modified": "2026-10-30T10:55:41.052805"
+  },
+  {
+   "id": "data_i3287",
+   "title": "Taux de chômage par sexe et région",
+   "theme": "Emploi et chômage",
+   "keywords": "chomeurs",
+   "freq": "annual",
+   "unit": "%",
+   "first": "2015",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Région",
+     "count": 11
+    },
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 99,
+   "kb": 8,
+   "modified": "2026-10-30T10:55:08.538419"
+  },
+  {
+   "id": "data_i4247",
+   "title": "Taux de chômage selon le diplôme et le milieu (Trimestriel)",
+   "theme": "Emploi et chômage",
+   "keywords": "chomeurs",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2006",
+   "last": "T4 2025",
+   "dims": [
+    {
+     "name": "Type Diplôme",
+     "count": 4
+    },
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 12,
+   "kb": 8,
+   "modified": "2026-10-30T10:55:22.610035"
+  },
+  {
+   "id": "data_i4248",
+   "title": "Taux de chômage selon le diplôme et le sexe (Trimestriel)",
+   "theme": "Emploi et chômage",
+   "keywords": "chomeurs",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2006",
+   "last": "T4 2025",
+   "dims": [
+    {
+     "name": "Type diplôme",
+     "count": 4
+    },
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 12,
+   "kb": 8,
+   "modified": "2026-10-30T10:55:23.287583"
+  },
+  {
+   "id": "data_i4001",
+   "title": "Taux de chômage selon le Milieu, le sexe et le groupe d'âges",
+   "theme": "Emploi et chômage",
+   "keywords": "chomeurs",
+   "freq": "annual",
+   "unit": "POURCENTAGE",
+   "first": "2014",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Mileu",
+     "count": 3
+    },
+    {
+     "name": "Age",
+     "count": 5
+    },
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 45,
+   "kb": 5,
+   "modified": "2026-10-30T10:55:11.102158"
+  },
+  {
+   "id": "data_i1462",
+   "title": "Taux de chômage selon le Milieu, le sexe et les régions",
+   "theme": "Emploi et chômage",
+   "keywords": "chomeurs",
+   "freq": "annual",
+   "unit": "POURCENTAGE",
+   "first": "1977",
+   "last": "2014",
+   "dims": [
+    {
+     "name": "Milieu de résidence",
+     "count": 3
+    },
+    {
+     "name": "Sexe",
+     "count": 3
+    },
+    {
+     "name": "Régions",
+     "count": 15
+    }
+   ],
+   "rows": 135,
+   "kb": 28,
+   "modified": "2026-10-30T10:54:59.451352"
+  },
+  {
+   "id": "data_i4002",
+   "title": "Taux de chômage selon le Milieu, les diplômes",
+   "theme": "Emploi et chômage",
+   "keywords": "chomeurs",
+   "freq": "annual",
+   "unit": "POURCENTAGE",
+   "first": "2020",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Diplômes",
+     "count": 7
+    }
+   ],
+   "rows": 21,
+   "kb": 2,
+   "modified": "2026-10-30T10:55:11.735899"
+  },
+  {
+   "id": "data_imt_txch_02",
+   "title": "Taux de chômage selon les Provinces/Préfectures et le Milieu",
+   "theme": "Emploi et chômage",
+   "keywords": "chomeurs",
+   "freq": "annual",
+   "unit": "POURCENTAGE",
+   "first": "2017",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Provinces/Préfectures",
+     "count": 71
+    }
+   ],
+   "rows": 179,
+   "kb": 12,
+   "modified": "2026-10-30T10:55:39.653580"
+  },
+  {
+   "id": "data_i4249",
+   "title": "Taux de chômage selon les tranches d'âge et le milieu (Trimestriel)",
+   "theme": "Emploi et chômage",
+   "keywords": "chomeurs",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2006",
+   "last": "T4 2025",
+   "dims": [
+    {
+     "name": "Tranches d'âge",
+     "count": 5
+    },
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 15,
+   "kb": 9,
+   "modified": "2026-10-30T10:55:23.837569"
+  },
+  {
+   "id": "data_i4252",
+   "title": "Taux de chômage selon les tranches d'âge et le sexe (Trimestriel)",
+   "theme": "Emploi et chômage",
+   "keywords": "chomeurs",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2006",
+   "last": "T4 2025",
+   "dims": [
+    {
+     "name": "Tranches d'âge",
+     "count": 5
+    },
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 15,
+   "kb": 9,
+   "modified": "2026-10-30T10:55:25.252602"
+  },
+  {
+   "id": "data_i2865",
+   "title": "Taux de couverture des travailleurs salariés de 15 ans et plus par une assurance maladie liée à leur emploi",
+   "theme": "Emploi et chômage",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "%",
+   "first": "2011",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 1,
+   "modified": "2026-10-30T10:55:03.142016"
+  },
+  {
+   "id": "data_i40",
+   "title": "Taux net d'activité",
+   "theme": "Emploi et chômage",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "POURCENTAGE",
+   "first": "1977",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Milieu de résidence",
+     "count": 3
+    },
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 9,
+   "kb": 4,
+   "modified": "2026-10-30T10:55:10.681909"
+  },
+  {
+   "id": "data_i4245",
+   "title": "Type de chômage (Trimestriel)",
+   "theme": "Emploi et chômage",
+   "keywords": "chomeurs",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2006",
+   "last": "T4 2025",
+   "dims": [
+    {
+     "name": "Type de chômage",
+     "count": 2
+    },
+    {
+     "name": "Milieu",
+     "count": 2
+    }
+   ],
+   "rows": 4,
+   "kb": 5,
+   "modified": "2026-10-30T10:55:21.589168"
+  },
+  {
+   "id": "data_i3981",
+   "title": "Indice des prix à la consommation (Base 100 2017)",
+   "theme": "Prix",
+   "keywords": "ipc inflation",
+   "freq": "annual",
+   "unit": "Indice",
+   "first": "2017",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Villes",
+     "count": 19
+    },
+    {
+     "name": "Divisions et groupes de produits",
+     "count": 148
+    }
+   ],
+   "rows": 2744,
+   "kb": 187,
+   "modified": "2026-10-30T10:55:09.916900"
+  },
+  {
+   "id": "data_i4166",
+   "title": "Indice des prix à la consommation (Mensuel) (Base 100 2017)",
+   "theme": "Prix",
+   "keywords": "ipc inflation",
+   "freq": "monthly",
+   "unit": "Indice",
+   "first": "janv. 2017",
+   "last": "août 2026",
+   "dims": [
+    {
+     "name": "Villes",
+     "count": 19
+    },
+    {
+     "name": "Divisions et groupes de produits",
+     "count": 148
+    }
+   ],
+   "rows": 2744,
+   "kb": 1714,
+   "modified": "2026-10-30T10:55:18.603635"
+  },
+  {
+   "id": "data_i3670",
+   "title": "Indice des prix à la production (Base 100 2010)",
+   "theme": "Prix",
+   "keywords": "ipp",
+   "freq": "monthly",
+   "unit": "Indice",
+   "first": "janv. 2011",
+   "last": "déc. 2020",
+   "dims": [
+    {
+     "name": "Secteurs",
+     "count": 4
+    }
+   ],
+   "rows": 4,
+   "kb": 7,
+   "modified": "2026-10-30T10:55:09.093104"
+  },
+  {
+   "id": "data_i1418",
+   "title": "Indice des prix à la production industrielle, énergétique et minière (IPP) (Base 100 :  2010)",
+   "theme": "Prix",
+   "keywords": "ipp",
+   "freq": "annual",
+   "unit": "INDICE",
+   "first": "1998",
+   "last": "2021",
+   "dims": [
+    {
+     "name": "Activités économiques",
+     "count": 30
+    }
+   ],
+   "rows": 30,
+   "kb": 6,
+   "modified": "2026-10-30T10:54:50.273336"
+  },
+  {
+   "id": "data_i2148",
+   "title": "Indice du cout de la vie (Base 100: 1972-73) (210 articles)",
+   "theme": "Prix",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "Indice",
+   "first": "1974",
+   "last": "1993",
+   "dims": [
+    {
+     "name": "Ville",
+     "count": 9
+    },
+    {
+     "name": "Groupes",
+     "count": 6
+    }
+   ],
+   "rows": 54,
+   "kb": 10,
+   "modified": "2026-10-30T10:55:00.735128"
+  }
+ ]
+}
