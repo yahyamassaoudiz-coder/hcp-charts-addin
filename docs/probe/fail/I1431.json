@@ -1,0 +1,110 @@
+{
+ "status": 200,
+ "keys": [
+  "iid",
+  "code",
+  "label",
+  "metaData",
+  "periods",
+  "dimensions",
+  "isShutOff",
+  "shutOffComment",
+  "updatingDate",
+  "data"
+ ],
+ "label": "Impôts sur les produits nets des subventions aux prix courants (Annuelle Base 2007)",
+ "metaData": {
+  "unit": "MILLIONS DE DH",
+  "frequency": "AS",
+  "source": " HAUT COMMISSARIAT AU PLAN (DIRECTION DE LA COMPTABILITE NATIONALE ) ",
+  "definitionFr": "ND",
+  "footNotesFr": "comptes nationaux base 2007",
+  "methodOfCalculationFr": null
+ },
+ "isShutOff": true,
+ "shutOffComment": "La mise à jour de cet indicateur est arrêtée en raison du changement de l’année de base.",
+ "periods": [
+  "2020",
+  "2019",
+  "2018",
+  "2017",
+  "2016",
+  "2015",
+  "2014",
+  "2013",
+  "2012",
+  "2011",
+  "2010",
+  "2009",
+  "2008",
+  "2007"
+ ],
+ "dataType": "object",
+ "dataCount": 14,
+ "dataSample": [
+  [
+   "2007",
+   {
+    "value": "70911",
+    "footNote": null
+   }
+  ],
+  [
+   "2008",
+   {
+    "value": "72049",
+    "footNote": null
+   }
+  ],
+  [
+   "2009",
+   {
+    "value": "84031",
+    "footNote": null
+   }
+  ],
+  [
+   "2010",
+   {
+    "value": "81312",
+    "footNote": null
+   }
+  ],
+  [
+   "2011",
+   {
+    "value": "64768",
+    "footNote": null
+   }
+  ],
+  [
+   "2012",
+   {
+    "value": "66068",
+    "footNote": null
+   }
+  ],
+  [
+   "2013",
+   {
+    "value": "79510",
+    "footNote": null
+   }
+  ],
+  [
+   "2014",
+   {
+    "value": "94668",
+    "footNote": null
+   }
+  ]
+ ],
+ "dimensions": [],
+ "other": {
+  "iid": "34",
+  "code": "\"I1431\"",
+  "isShutOff": "true",
+  "shutOffComment": "\"La mise à jour de cet indicateur est arrêtée en raison du changement de l’année de base.\"",
+  "updatingDate": "1639553400000"
+ }
+}

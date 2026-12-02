@@ -1,0 +1,151 @@
+{
+ "status": 200,
+ "keys": [
+  "iid",
+  "code",
+  "label",
+  "metaData",
+  "periods",
+  "dimensions",
+  "isShutOff",
+  "shutOffComment",
+  "updatingDate",
+  "data"
+ ],
+ "label": "Consommation des bitumes",
+ "metaData": {
+  "unit": "TONNE",
+  "frequency": "AS",
+  "source": " MINISTERE DE L'ENERGIE  DES MINES ET DU DEVELOPPEMENT DURABLE ",
+  "definitionFr": "ND",
+  "footNotesFr": null,
+  "methodOfCalculationFr": null
+ },
+ "isShutOff": false,
+ "shutOffComment": null,
+ "periods": [
+  "2024",
+  "2023",
+  "2022",
+  "2021",
+  "2020",
+  "2019",
+  "2018",
+  "2017",
+  "2016",
+  "2015",
+  "2014",
+  "2013",
+  "2012",
+  "2011",
+  "2010",
+  "2009",
+  "2008",
+  "2007",
+  "2006",
+  "2005",
+  "2004",
+  "2003",
+  "2002",
+  "2001",
+  "2000",
+  "1999",
+  "1998",
+  "1997",
+  "1996",
+  "1995",
+  "1994",
+  "1993",
+  "1992",
+  "1991",
+  "1990",
+  "1989",
+  "1988",
+  "1987",
+  "1986",
+  "1985",
+  "1984",
+  "1983",
+  "1982",
+  "1981",
+  "1980",
+  "1979",
+  "1978",
+  "1977",
+  "1976",
+  "1975",
+  "1974",
+  "1973",
+  "1972",
+  "1971",
+  "1970"
+ ],
+ "dataType": "object",
+ "dataCount": 55,
+ "dataSample": [
+  [
+   "1970",
+   {
+    "value": "49087",
+    "footNote": null
+   }
+  ],
+  [
+   "1971",
+   {
+    "value": "47803",
+    "footNote": null
+   }
+  ],
+  [
+   "1972",
+   {
+    "value": "61442",
+    "footNote": null
+   }
+  ],
+  [
+   "1973",
+   {
+    "value": "51350",
+    "footNote": null
+   }
+  ],
+  [
+   "1974",
+   {
+    "value": "61666",
+    "footNote": null
+   }
+  ],
+  [
+   "1975",
+   {
+    "value": "68968",
+    "footNote": null
+   }
+  ],
+  [
+   "1976",
+   {
+    "value": "71123",
+    "footNote": null
+   }
+  ],
+  [
+   "1977",
+   {
+    "value": "84466",
+    "footNote": null
+   }
+  ]
+ ],
+ "dimensions": [],
+ "other": {
+  "iid": "636",
+  "code": "\"I1685\"",
+  "isShutOff": "false",
+  "shutOffComment": "null",
+  "updatingDate": "1774436948157"
+ }
+}

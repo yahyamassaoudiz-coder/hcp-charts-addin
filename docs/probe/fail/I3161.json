@@ -1,0 +1,110 @@
+{
+ "status": 200,
+ "keys": [
+  "iid",
+  "code",
+  "label",
+  "metaData",
+  "periods",
+  "dimensions",
+  "isShutOff",
+  "shutOffComment",
+  "updatingDate",
+  "data"
+ ],
+ "label": "Produit intérieur brut aux prix constants (Annuelle Base 2007)",
+ "metaData": {
+  "unit": "En millions dhs",
+  "frequency": "AS",
+  "source": "HCP-Direction de la comptabilité nationale",
+  "definitionFr": "ND",
+  "footNotesFr": "En volume aux prix de l’année précédente chaînés",
+  "methodOfCalculationFr": null
+ },
+ "isShutOff": true,
+ "shutOffComment": "La mise à jour de cet indicateur est arrêtée en raison du changement de l’année de base.",
+ "periods": [
+  "2020",
+  "2019",
+  "2018",
+  "2017",
+  "2016",
+  "2015",
+  "2014",
+  "2013",
+  "2012",
+  "2011",
+  "2010",
+  "2009",
+  "2008",
+  "2007"
+ ],
+ "dataType": "object",
+ "dataCount": 14,
+ "dataSample": [
+  [
+   "2007",
+   {
+    "value": "647530",
+    "footNote": null
+   }
+  ],
+  [
+   "2008",
+   {
+    "value": "685885",
+    "footNote": null
+   }
+  ],
+  [
+   "2009",
+   {
+    "value": "714992",
+    "footNote": null
+   }
+  ],
+  [
+   "2010",
+   {
+    "value": "742274",
+    "footNote": null
+   }
+  ],
+  [
+   "2011",
+   {
+    "value": "781212",
+    "footNote": null
+   }
+  ],
+  [
+   "2012",
+   {
+    "value": "804726",
+    "footNote": null
+   }
+  ],
+  [
+   "2013",
+   {
+    "value": "841224",
+    "footNote": null
+   }
+  ],
+  [
+   "2014",
+   {
+    "value": "921893",
+    "footNote": null
+   }
+  ]
+ ],
+ "dimensions": [],
+ "other": {
+  "iid": "31",
+  "code": "\"I3161\"",
+  "isShutOff": "true",
+  "shutOffComment": "\"La mise à jour de cet indicateur est arrêtée en raison du changement de l’année de base.\"",
+  "updatingDate": "1639553400000"
+ }
+}

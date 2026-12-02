@@ -1,0 +1,173 @@
+{
+ "status": 200,
+ "keys": [
+  "iid",
+  "code",
+  "label",
+  "metaData",
+  "periods",
+  "dimensions",
+  "isShutOff",
+  "shutOffComment",
+  "updatingDate",
+  "data"
+ ],
+ "label": "Superficie cultivée des principales légumineuses par région et province (ou préfecture)",
+ "metaData": {
+  "unit": "En milliers d'hectares",
+  "frequency": "AI",
+  "source": "Ministère de l'Agriculture, de la Pêche Maritime, du Développement Rural et des Eaux et Forêts",
+  "definitionFr": "Les légumineuses sont des plantes dont les fruits sont contenus dans des gousses, récoltées pour leurs graines riches en protéines végétales. En agriculture, elles jouent un rôle essentiel pour l'alimentation humaine, animale",
+  "footNotesFr": null,
+  "methodOfCalculationFr": null
+ },
+ "isShutOff": false,
+ "shutOffComment": null,
+ "periods": [
+  "2023-2024",
+  "2022-2023",
+  "2021-2022",
+  "2020-2021",
+  "2019-2020",
+  "2018-2019",
+  "2017-2018",
+  "2016-2017",
+  "2015-2016",
+  "2014-2015"
+ ],
+ "dataType": "object",
+ "dataCount": 2372,
+ "dataSample": [
+  [
+   "4863.4875_2021-2022",
+   {
+    "value": "0.1",
+    "footNote": null
+   }
+  ],
+  [
+   "4863.4875_2020-2021",
+   {
+    "value": "0.6",
+    "footNote": null
+   }
+  ],
+  [
+   "4863.4875_2019-2020",
+   {
+    "value": "0.0",
+    "footNote": null
+   }
+  ],
+  [
+   "4863.4875_2018-2019",
+   {
+    "value": "0.7",
+    "footNote": null
+   }
+  ],
+  [
+   "4863.4875_2017-2018",
+   {
+    "value": "0.0",
+    "footNote": null
+   }
+  ],
+  [
+   "4863.4875_2016-2017",
+   {
+    "value": "0.4",
+    "footNote": null
+   }
+  ],
+  [
+   "4863.4875_2015-2016",
+   {
+    "value": "0.2",
+    "footNote": null
+   }
+  ],
+  [
+   "4863.4875_2014-2015",
+   {
+    "value": "0.2",
+    "footNote": null
+   }
+  ]
+ ],
+ "dimensions": [
+  {
+   "id": 307,
+   "rank": 1,
+   "label": "Régions et Provinces",
+   "modalites": [
+    [
+     4808,
+     "Tanger - Tétouan - Al Hoceima",
+     false
+    ],
+    [
+     4809,
+     "Al Hoceima",
+     false
+    ],
+    [
+     4810,
+     "Chefchaouen",
+     false
+    ],
+    [
+     4811,
+     "Fahs-Anjra",
+     false
+    ],
+    [
+     4812,
+     "Larache",
+     false
+    ],
+    [
+     4813,
+     "M'diaq Fnideq",
+     false
+    ]
+   ],
+   "n": 67
+  },
+  {
+   "id": 308,
+   "rank": 2,
+   "label": "Type de Légumes",
+   "modalites": [
+    [
+     4875,
+     "Fèves",
+     false
+    ],
+    [
+     4876,
+     "Petits-pois",
+     false
+    ],
+    [
+     4877,
+     "Pois chiches",
+     false
+    ],
+    [
+     4878,
+     "Lentilles",
+     false
+    ]
+   ],
+   "n": 4
+  }
+ ],
+ "other": {
+  "iid": "455",
+  "code": "\"I4344\"",
+  "isShutOff": "false",
+  "shutOffComment": "null",
+  "updatingDate": "1795013997354"
+ }
+}

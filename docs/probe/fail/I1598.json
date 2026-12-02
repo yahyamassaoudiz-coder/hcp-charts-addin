@@ -1,0 +1,129 @@
+{
+ "status": 200,
+ "keys": [
+  "iid",
+  "code",
+  "label",
+  "metaData",
+  "periods",
+  "dimensions",
+  "isShutOff",
+  "shutOffComment",
+  "updatingDate",
+  "data"
+ ],
+ "label": "Taux d'accroissement de la population du Maroc  milieu de résidence : 1960-2050",
+ "metaData": {
+  "unit": "En milliers",
+  "frequency": "IR",
+  "source": " HCP-CERED ",
+  "definitionFr": "ND",
+  "footNotesFr": null,
+  "methodOfCalculationFr": null
+ },
+ "isShutOff": false,
+ "shutOffComment": null,
+ "periods": [
+  "2040-2050",
+  "2030-2040",
+  "2020-2030",
+  "2010-2020",
+  "2000-2010",
+  "1990-2000",
+  "1980-1990",
+  "1970-1980",
+  "1960-1970"
+ ],
+ "dataType": "object",
+ "dataCount": 27,
+ "dataSample": [
+  [
+   "5386_1960-1970",
+   {
+    "value": "1.7",
+    "footNote": null
+   }
+  ],
+  [
+   "5386_1970-1980",
+   {
+    "value": "1.6",
+    "footNote": null
+   }
+  ],
+  [
+   "5386_1980-1990",
+   {
+    "value": "0.8",
+    "footNote": null
+   }
+  ],
+  [
+   "5386_1990-2000",
+   {
+    "value": "0.6",
+    "footNote": null
+   }
+  ],
+  [
+   "5386_2000-2010",
+   {
+    "value": "0.2",
+    "footNote": null
+   }
+  ],
+  [
+   "5386_2010-2020",
+   {
+    "value": "-0.3",
+    "footNote": null
+   }
+  ],
+  [
+   "5386_2020-2030",
+   {
+    "value": "-0.4",
+    "footNote": null
+   }
+  ],
+  [
+   "5386_2030-2040",
+   {
+    "value": "-0.5",
+    "footNote": null
+   }
+  ]
+ ],
+ "dimensions": [
+  {
+   "id": 344,
+   "rank": 1,
+   "label": "Milieu",
+   "modalites": [
+    [
+     5384,
+     "Total",
+     true
+    ],
+    [
+     5385,
+     "Urbain",
+     false
+    ],
+    [
+     5386,
+     "Rural",
+     false
+    ]
+   ],
+   "n": 3
+  }
+ ],
+ "other": {
+  "iid": "480",
+  "code": "\"I1598\"",
+  "isShutOff": "false",
+  "shutOffComment": "null",
+  "updatingDate": "1765783800000"
+ }
+}

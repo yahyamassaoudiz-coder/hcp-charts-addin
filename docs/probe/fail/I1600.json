@@ -1,0 +1,156 @@
+{
+ "status": 200,
+ "keys": [
+  "iid",
+  "code",
+  "label",
+  "metaData",
+  "periods",
+  "dimensions",
+  "isShutOff",
+  "shutOffComment",
+  "updatingDate",
+  "data"
+ ],
+ "label": "Taux brut de mortalité ",
+ "metaData": {
+  "unit": "Pour mille",
+  "frequency": "AI",
+  "source": " HCP-CERED ",
+  "definitionFr": "ND",
+  "footNotesFr": null,
+  "methodOfCalculationFr": null
+ },
+ "isShutOff": false,
+ "shutOffComment": null,
+ "periods": [
+  "2049-2050",
+  "2048-2049",
+  "2047-2048",
+  "2046-2047",
+  "2045-2046",
+  "2044-2045",
+  "2043-2044",
+  "2042-2043",
+  "2041-2042",
+  "2040-2041",
+  "2039-2040",
+  "2038-2039",
+  "2037-2038",
+  "2036-2037",
+  "2035-2036",
+  "2034-2035",
+  "2033-2034",
+  "2032-2033",
+  "2031-2032",
+  "2030-2031",
+  "2029-2030",
+  "2028-2029",
+  "2027-2028",
+  "2026-2027",
+  "2025-2026",
+  "2024-2025",
+  "2023-2024",
+  "2022-2023",
+  "2021-2022",
+  "2020-2021",
+  "2019-2020",
+  "2018-2019",
+  "2017-2018",
+  "2016-2017",
+  "2015-2016",
+  "2014-2015"
+ ],
+ "dataType": "object",
+ "dataCount": 108,
+ "dataSample": [
+  [
+   "5390_2014-2015",
+   {
+    "value": "5.6",
+    "footNote": null
+   }
+  ],
+  [
+   "5390_2015-2016",
+   {
+    "value": "5.4",
+    "footNote": null
+   }
+  ],
+  [
+   "5390_2016-2017",
+   {
+    "value": "5.2",
+    "footNote": null
+   }
+  ],
+  [
+   "5390_2017-2018",
+   {
+    "value": "5.1",
+    "footNote": null
+   }
+  ],
+  [
+   "5390_2018-2019",
+   {
+    "value": "5.1",
+    "footNote": null
+   }
+  ],
+  [
+   "5390_2019-2020",
+   {
+    "value": "5",
+    "footNote": null
+   }
+  ],
+  [
+   "5390_2020-2021",
+   {
+    "value": "5.1",
+    "footNote": null
+   }
+  ],
+  [
+   "5390_2021-2022",
+   {
+    "value": "5.1",
+    "footNote": null
+   }
+  ]
+ ],
+ "dimensions": [
+  {
+   "id": 346,
+   "rank": 1,
+   "label": "Milieu",
+   "modalites": [
+    [
+     5390,
+     "Total",
+     true
+    ],
+    [
+     5391,
+     "Urbain",
+     false
+    ],
+    [
+     5392,
+     "Rural",
+     false
+    ]
+   ],
+   "n": 3
+  }
+ ],
+ "other": {
+  "iid": "482",
+  "code": "\"I1600\"",
+  "isShutOff": "false",
+  "shutOffComment": "null",
+  "updatingDate": "1765783800000"
+ }
+}

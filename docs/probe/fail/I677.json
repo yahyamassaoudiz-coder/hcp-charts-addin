@@ -1,0 +1,113 @@
+{
+ "status": 200,
+ "keys": [
+  "iid",
+  "code",
+  "label",
+  "metaData",
+  "periods",
+  "dimensions",
+  "isShutOff",
+  "shutOffComment",
+  "updatingDate",
+  "data"
+ ],
+ "label": "Nombre d'abonnés aux réseaux de transmission de données X.25",
+ "metaData": {
+  "unit": "NOMBRE",
+  "frequency": "AS",
+  "source": " AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUNICATIONS ( ANRT ) ",
+  "definitionFr": "ND",
+  "footNotesFr": null,
+  "methodOfCalculationFr": null
+ },
+ "isShutOff": true,
+ "shutOffComment": "Données non disponibles depuis 2013",
+ "periods": [
+  "2013",
+  "2012",
+  "2011",
+  "2010",
+  "2009",
+  "2008",
+  "2007",
+  "2006",
+  "2005",
+  "2004",
+  "2003",
+  "2002",
+  "2001",
+  "2000",
+  "1999",
+  "1998",
+  "1997"
+ ],
+ "dataType": "object",
+ "dataCount": 17,
+ "dataSample": [
+  [
+   "1997",
+   {
+    "value": null,
+    "footNote": null
+   }
+  ],
+  [
+   "1998",
+   {
+    "value": "2066",
+    "footNote": null
+   }
+  ],
+  [
+   "1999",
+   {
+    "value": "2422",
+    "footNote": null
+   }
+  ],
+  [
+   "2000",
+   {
+    "value": "2690",
+    "footNote": null
+   }
+  ],
+  [
+   "2001",
+   {
+    "value": "2735",
+    "footNote": null
+   }
+  ],
+  [
+   "2002",
+   {
+    "value": "1741",
+    "footNote": null
+   }
+  ],
+  [
+   "2003",
+   {
+    "value": "1537",
+    "footNote": null
+   }
+  ],
+  [
+   "2004",
+   {
+    "value": "1504",
+    "footNote": null
+   }
+  ]
+ ],
+ "dimensions": [],
+ "other": {
+  "iid": "734",
+  "code": "\"I677\"",
+  "isShutOff": "true",
+  "shutOffComment": "\"Données non disponibles depuis 2013\"",
+  "updatingDate": "1418628600000"
+ }
+}

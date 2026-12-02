@@ -1,0 +1,167 @@
+{
+ "status": 200,
+ "keys": [
+  "iid",
+  "code",
+  "label",
+  "metaData",
+  "periods",
+  "dimensions",
+  "isShutOff",
+  "shutOffComment",
+  "updatingDate",
+  "data"
+ ],
+ "label": "Taux de chômage selon les Provinces/Préfectures et le Milieu",
+ "metaData": {
+  "unit": "POURCENTAGE",
+  "frequency": "AS",
+  "source": "MAR_HCP ENQUETE NATIONALE SUR L'EMPLOI ",
+  "definitionFr": "Taux de chômage selon les Provinces/Préfectures et le Milieu",
+  "footNotesFr": "",
+  "methodOfCalculationFr": ""
+ },
+ "isShutOff": false,
+ "shutOffComment": null,
+ "periods": [
+  "2025",
+  "2024",
+  "2023",
+  "2022",
+  "2021",
+  "2020",
+  "2019",
+  "2018",
+  "2017"
+ ],
+ "dataType": "object",
+ "dataCount": 1374,
+ "dataSample": [
+  [
+   "3.11282_2024",
+   {
+    "value": "5.8",
+    "footNote": null
+   }
+  ],
+  [
+   "3.11283_2017",
+   {
+    "value": "3.6",
+    "footNote": null
+   }
+  ],
+  [
+   "3.11283_2019",
+   {
+    "value": "3.6",
+    "footNote": null
+   }
+  ],
+  [
+   "3.11283_2020",
+   {
+    "value": "7.5",
+    "footNote": null
+   }
+  ],
+  [
+   "3.11283_2021",
+   {
+    "value": "4.7",
+    "footNote": null
+   }
+  ],
+  [
+   "3.11283_2022",
+   {
+    "value": "4.6",
+    "footNote": null
+   }
+  ],
+  [
+   "3.11283_2023",
+   {
+    "value": "5.5",
+    "footNote": null
+   }
+  ],
+  [
+   "3.11283_2024",
+   {
+    "value": "5.9",
+    "footNote": null
+   }
+  ]
+ ],
+ "dimensions": [
+  {
+   "id": 1,
+   "rank": 1,
+   "label": "Milieu",
+   "modalites": [
+    [
+     1,
+     "National",
+     true
+    ],
+    [
+     2,
+     "Urbain",
+     false
+    ],
+    [
+     3,
+     "Rural",
+     false
+    ]
+   ],
+   "n": 3
+  },
+  {
+   "id": 763,
+   "rank": null,
+   "label": "Provinces/Préfectures",
+   "modalites": [
+    [
+     11309,
+     "Al Hoceima",
+     false
+    ],
+    [
+     11290,
+     "Chefchaouen",
+     false
+    ],
+    [
+     11287,
+     "Larache",
+     false
+    ],
+    [
+     11297,
+     "Ouezzane",
+     false
+    ],
+    [
+     11273,
+     "Tanger-Assilah",
+     false
+    ],
+    [
+     11296,
+     "Tétouan",
+     false
+    ]
+   ],
+   "n": 71
+  }
+ ],
+ "other": {
+  "iid": "913",
+  "code": "\"IMT_TXCH_02\"",
+  "isShutOff": "false",
+  "shutOffComment": "null",
+  "updatingDate": "1783609374359"
+ }
+}

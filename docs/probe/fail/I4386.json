@@ -1,0 +1,129 @@
+{
+ "status": 200,
+ "keys": [
+  "iid",
+  "code",
+  "label",
+  "metaData",
+  "periods",
+  "dimensions",
+  "isShutOff",
+  "shutOffComment",
+  "updatingDate",
+  "data"
+ ],
+ "label": "Taux de mortalité",
+ "metaData": {
+  "unit": "en ‰",
+  "frequency": "AI",
+  "source": "Haut-Commissariat au Plan",
+  "definitionFr": "Rapport entre le nombre de décès au cours d’une période donnée et la population moyenne de la période considérée.",
+  "footNotesFr": null,
+  "methodOfCalculationFr": null
+ },
+ "isShutOff": true,
+ "shutOffComment": "-",
+ "periods": [
+  "2022-2023",
+  "2021-2022",
+  "2020-2021",
+  "2019-2020",
+  "2018-2019",
+  "2017-2018",
+  "2016-2017",
+  "2015-2016",
+  "2014-2015"
+ ],
+ "dataType": "object",
+ "dataCount": 27,
+ "dataSample": [
+  [
+   "5675_2014-2015",
+   {
+    "value": "4.5",
+    "footNote": null
+   }
+  ],
+  [
+   "5675_2015-2016",
+   {
+    "value": "4.4",
+    "footNote": null
+   }
+  ],
+  [
+   "5675_2016-2017",
+   {
+    "value": "4.3",
+    "footNote": null
+   }
+  ],
+  [
+   "5675_2017-2018",
+   {
+    "value": "4.3",
+    "footNote": null
+   }
+  ],
+  [
+   "5675_2018-2019",
+   {
+    "value": "4.2",
+    "footNote": null
+   }
+  ],
+  [
+   "5675_2019-2020",
+   {
+    "value": "4.3",
+    "footNote": null
+   }
+  ],
+  [
+   "5675_2020-2021",
+   {
+    "value": "4.3",
+    "footNote": null
+   }
+  ],
+  [
+   "5675_2021-2022",
+   {
+    "value": "4.4",
+    "footNote": null
+   }
+  ]
+ ],
+ "dimensions": [
+  {
+   "id": 404,
+   "rank": 1,
+   "label": "Milieu",
+   "modalites": [
+    [
+     5674,
+     "National",
+     true
+    ],
+    [
+     5675,
+     "Urbain",
+     false
+    ],
+    [
+     5676,
+     "Rural",
+     false
+    ]
+   ],
+   "n": 3
+  }
+ ],
+ "other": {
+  "iid": "524",
+  "code": "\"I4386\"",
+  "isShutOff": "true",
+  "shutOffComment": "\"-\"",
+  "updatingDate": "1702625400000"
+ }
+}

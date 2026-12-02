@@ -1,0 +1,110 @@
+{
+ "status": 200,
+ "keys": [
+  "iid",
+  "code",
+  "label",
+  "metaData",
+  "periods",
+  "dimensions",
+  "isShutOff",
+  "shutOffComment",
+  "updatingDate",
+  "data"
+ ],
+ "label": "Produit intérieur brut aux prix courants (Annuelle Base 2007)",
+ "metaData": {
+  "unit": "En millions dhs",
+  "frequency": "AS",
+  "source": " HAUT COMMISSARIAT AU PLAN (DIRECTION DE LA COMPTABILITE NATIONALE ) ",
+  "definitionFr": "ND",
+  "footNotesFr": "En volume prix de l'année précédente chainés",
+  "methodOfCalculationFr": null
+ },
+ "isShutOff": true,
+ "shutOffComment": "La mise à jour de cet indicateur est arrêtée en raison du changement de l’année de base.",
+ "periods": [
+  "2020",
+  "2019",
+  "2018",
+  "2017",
+  "2016",
+  "2015",
+  "2014",
+  "2013",
+  "2012",
+  "2011",
+  "2010",
+  "2009",
+  "2008",
+  "2007"
+ ],
+ "dataType": "object",
+ "dataCount": 14,
+ "dataSample": [
+  [
+   "2007",
+   {
+    "value": "647532",
+    "footNote": null
+   }
+  ],
+  [
+   "2008",
+   {
+    "value": "716959",
+    "footNote": null
+   }
+  ],
+  [
+   "2009",
+   {
+    "value": "748483",
+    "footNote": null
+   }
+  ],
+  [
+   "2010",
+   {
+    "value": "784624",
+    "footNote": null
+   }
+  ],
+  [
+   "2011",
+   {
+    "value": "820077",
+    "footNote": null
+   }
+  ],
+  [
+   "2012",
+   {
+    "value": "847881",
+    "footNote": null
+   }
+  ],
+  [
+   "2013",
+   {
+    "value": "897923",
+    "footNote": null
+   }
+  ],
+  [
+   "2014",
+   {
+    "value": "925376",
+    "footNote": null
+   }
+  ]
+ ],
+ "dimensions": [],
+ "other": {
+  "iid": "30",
+  "code": "\"I1428\"",
+  "isShutOff": "true",
+  "shutOffComment": "\"La mise à jour de cet indicateur est arrêtée en raison du changement de l’année de base.\"",
+  "updatingDate": "1639553400000"
+ }
+}

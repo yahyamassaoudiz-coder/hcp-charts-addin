@@ -1,0 +1,156 @@
+{
+ "status": 200,
+ "keys": [
+  "iid",
+  "code",
+  "label",
+  "metaData",
+  "periods",
+  "dimensions",
+  "isShutOff",
+  "shutOffComment",
+  "updatingDate",
+  "data"
+ ],
+ "label": " Taux d’accroissement naturel ",
+ "metaData": {
+  "unit": "Pour mille",
+  "frequency": "AI",
+  "source": " HCP-CERED ",
+  "definitionFr": "ND",
+  "footNotesFr": null,
+  "methodOfCalculationFr": null
+ },
+ "isShutOff": false,
+ "shutOffComment": null,
+ "periods": [
+  "2049-2050",
+  "2048-2049",
+  "2047-2048",
+  "2046-2047",
+  "2045-2046",
+  "2044-2045",
+  "2043-2044",
+  "2042-2043",
+  "2041-2042",
+  "2040-2041",
+  "2039-2040",
+  "2038-2039",
+  "2037-2038",
+  "2036-2037",
+  "2035-2036",
+  "2034-2035",
+  "2033-2034",
+  "2032-2033",
+  "2031-2032",
+  "2030-2031",
+  "2029-2030",
+  "2028-2029",
+  "2027-2028",
+  "2026-2027",
+  "2025-2026",
+  "2024-2025",
+  "2023-2024",
+  "2022-2023",
+  "2021-2022",
+  "2020-2021",
+  "2019-2020",
+  "2018-2019",
+  "2017-2018",
+  "2016-2017",
+  "2015-2016",
+  "2014-2015"
+ ],
+ "dataType": "object",
+ "dataCount": 108,
+ "dataSample": [
+  [
+   "5398_2014-2015",
+   {
+    "value": "12.3",
+    "footNote": null
+   }
+  ],
+  [
+   "5398_2015-2016",
+   {
+    "value": "12.3",
+    "footNote": null
+   }
+  ],
+  [
+   "5398_2016-2017",
+   {
+    "value": "12.1",
+    "footNote": null
+   }
+  ],
+  [
+   "5398_2017-2018",
+   {
+    "value": "12",
+    "footNote": null
+   }
+  ],
+  [
+   "5398_2018-2019",
+   {
+    "value": "11.7",
+    "footNote": null
+   }
+  ],
+  [
+   "5398_2019-2020",
+   {
+    "value": "11.4",
+    "footNote": null
+   }
+  ],
+  [
+   "5398_2020-2021",
+   {
+    "value": "11.1",
+    "footNote": null
+   }
+  ],
+  [
+   "5398_2021-2022",
+   {
+    "value": "10.8",
+    "footNote": null
+   }
+  ]
+ ],
+ "dimensions": [
+  {
+   "id": 348,
+   "rank": 1,
+   "label": "Milieu",
+   "modalites": [
+    [
+     5396,
+     "Total",
+     true
+    ],
+    [
+     5397,
+     "Urbain",
+     false
+    ],
+    [
+     5398,
+     "Rural",
+     false
+    ]
+   ],
+   "n": 3
+  }
+ ],
+ "other": {
+  "iid": "484",
+  "code": "\"I1602\"",
+  "isShutOff": "false",
+  "shutOffComment": "null",
+  "updatingDate": "1765783800000"
+ }
+}

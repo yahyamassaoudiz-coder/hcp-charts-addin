@@ -1,0 +1,125 @@
+{
+ "status": 200,
+ "keys": [
+  "iid",
+  "code",
+  "label",
+  "metaData",
+  "periods",
+  "dimensions",
+  "isShutOff",
+  "shutOffComment",
+  "updatingDate",
+  "data"
+ ],
+ "label": "Consommation des huiles et graisses",
+ "metaData": {
+  "unit": "TONNE",
+  "frequency": "AS",
+  "source": " MINISTERE DE L'ENERGIE  DES MINES ET DU DEVELOPPEMENT DURABLE ",
+  "definitionFr": "ND",
+  "footNotesFr": null,
+  "methodOfCalculationFr": null
+ },
+ "isShutOff": false,
+ "shutOffComment": null,
+ "periods": [
+  "2024",
+  "2023",
+  "2022",
+  "2021",
+  "2020",
+  "2019",
+  "2018",
+  "2017",
+  "2016",
+  "2015",
+  "2014",
+  "2013",
+  "2012",
+  "2011",
+  "2010",
+  "2009",
+  "2008",
+  "2007",
+  "2006",
+  "2005",
+  "2004",
+  "2003",
+  "2002",
+  "2001",
+  "2000",
+  "1999",
+  "1998",
+  "1997",
+  "1996"
+ ],
+ "dataType": "object",
+ "dataCount": 29,
+ "dataSample": [
+  [
+   "1996",
+   {
+    "value": "74114",
+    "footNote": null
+   }
+  ],
+  [
+   "1997",
+   {
+    "value": "75930",
+    "footNote": null
+   }
+  ],
+  [
+   "1998",
+   {
+    "value": "78000",
+    "footNote": null
+   }
+  ],
+  [
+   "1999",
+   {
+    "value": "71000",
+    "footNote": null
+   }
+  ],
+  [
+   "2000",
+   {
+    "value": "66456",
+    "footNote": null
+   }
+  ],
+  [
+   "2001",
+   {
+    "value": "67563",
+    "footNote": null
+   }
+  ],
+  [
+   "2002",
+   {
+    "value": "69737",
+    "footNote": null
+   }
+  ],
+  [
+   "2003",
+   {
+    "value": "70142",
+    "footNote": null
+   }
+  ]
+ ],
+ "dimensions": [],
+ "other": {
+  "iid": "637",
+  "code": "\"I1684\"",
+  "isShutOff": "false",
+  "shutOffComment": "null",
+  "updatingDate": "1774437083287"
+ }
+}

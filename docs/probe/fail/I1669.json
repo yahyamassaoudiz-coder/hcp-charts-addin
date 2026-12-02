@@ -1,0 +1,121 @@
+{
+ "status": 200,
+ "keys": [
+  "iid",
+  "code",
+  "label",
+  "metaData",
+  "periods",
+  "dimensions",
+  "isShutOff",
+  "shutOffComment",
+  "updatingDate",
+  "data"
+ ],
+ "label": "Production du parc éolien de L'O.N.E.",
+ "metaData": {
+  "unit": "MILLIONS DE K.W.H.",
+  "frequency": "AS",
+  "source": " OFFICE NATIONAL DE L’ELECTRICITE ET DE L’EAU POTABLE ",
+  "definitionFr": "ND",
+  "footNotesFr": null,
+  "methodOfCalculationFr": null
+ },
+ "isShutOff": false,
+ "shutOffComment": null,
+ "periods": [
+  "2024",
+  "2023",
+  "2022",
+  "2021",
+  "2020",
+  "2019",
+  "2018",
+  "2017",
+  "2016",
+  "2015",
+  "2014",
+  "2013",
+  "2012",
+  "2011",
+  "2010",
+  "2009",
+  "2008",
+  "2007",
+  "2006",
+  "2005",
+  "2004",
+  "2003",
+  "2002",
+  "2001",
+  "2000"
+ ],
+ "dataType": "object",
+ "dataCount": 25,
+ "dataSample": [
+  [
+   "2000",
+   {
+    "value": "1.7",
+    "footNote": null
+   }
+  ],
+  [
+   "2001",
+   {
+    "value": "12.8",
+    "footNote": null
+   }
+  ],
+  [
+   "2002",
+   {
+    "value": "14.4",
+    "footNote": null
+   }
+  ],
+  [
+   "2003",
+   {
+    "value": "14.8",
+    "footNote": null
+   }
+  ],
+  [
+   "2004",
+   {
+    "value": "12.7",
+    "footNote": null
+   }
+  ],
+  [
+   "2005",
+   {
+    "value": "15.4",
+    "footNote": null
+   }
+  ],
+  [
+   "2006",
+   {
+    "value": "9.2",
+    "footNote": null
+   }
+  ],
+  [
+   "2007",
+   {
+    "value": "96.6",
+    "footNote": null
+   }
+  ]
+ ],
+ "dimensions": [],
+ "other": {
+  "iid": "619",
+  "code": "\"I1669\"",
+  "isShutOff": "false",
+  "shutOffComment": "null",
+  "updatingDate": "1773663133134"
+ }
+}

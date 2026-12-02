@@ -1,0 +1,173 @@
+{
+ "status": 200,
+ "keys": [
+  "iid",
+  "code",
+  "label",
+  "metaData",
+  "periods",
+  "dimensions",
+  "isShutOff",
+  "shutOffComment",
+  "updatingDate",
+  "data"
+ ],
+ "label": "Superficie cultivée des principales céréales par région et province (ou préfecture)",
+ "metaData": {
+  "unit": "Milliers d'hectares",
+  "frequency": "AI",
+  "source": "Ministère de l'Agriculture, de la Pêche Maritime, du Développement Rural et des Eaux et Forêts",
+  "definitionFr": "Les céréales sont des plantes cultivées principalement pour leurs grains, qui constituent la base de l'alimentation humaine et animale.",
+  "footNotesFr": null,
+  "methodOfCalculationFr": null
+ },
+ "isShutOff": false,
+ "shutOffComment": null,
+ "periods": [
+  "2023-2024",
+  "2022-2023",
+  "2021-2022",
+  "2020-2021",
+  "2019-2020",
+  "2018-2019",
+  "2017-2018",
+  "2016-2017",
+  "2015-2016",
+  "2014-2015"
+ ],
+ "dataType": "object",
+ "dataCount": 2859,
+ "dataSample": [
+  [
+   "4938.4960_2022-2023",
+   {
+    "value": "60.0",
+    "footNote": null
+   }
+  ],
+  [
+   "4938.4960_2021-2022",
+   {
+    "value": "34.0",
+    "footNote": null
+   }
+  ],
+  [
+   "4938.4960_2020-2021",
+   {
+    "value": "87.0",
+    "footNote": null
+   }
+  ],
+  [
+   "4938.4960_2019-2020",
+   {
+    "value": "84.7",
+    "footNote": null
+   }
+  ],
+  [
+   "4938.4960_2018-2019",
+   {
+    "value": "1.1",
+    "footNote": null
+   }
+  ],
+  [
+   "4938.4960_2017-2018",
+   {
+    "value": "57.4",
+    "footNote": null
+   }
+  ],
+  [
+   "4938.4960_2016-2017",
+   {
+    "value": "95.6",
+    "footNote": null
+   }
+  ],
+  [
+   "4938.4960_2015-2016",
+   {
+    "value": "0.0",
+    "footNote": null
+   }
+  ]
+ ],
+ "dimensions": [
+  {
+   "id": 309,
+   "rank": 1,
+   "label": "Régions et provinces",
+   "modalites": [
+    [
+     4880,
+     "Tanger - Tétouan - Al Hoceima",
+     false
+    ],
+    [
+     4881,
+     "Al Hoceima",
+     false
+    ],
+    [
+     4882,
+     "Chefchaouen",
+     false
+    ],
+    [
+     4883,
+     "Fahs-Anjra",
+     false
+    ],
+    [
+     4884,
+     "Larache",
+     false
+    ],
+    [
+     4885,
+     "M'Diq-Fnideq",
+     false
+    ]
+   ],
+   "n": 78
+  },
+  {
+   "id": 310,
+   "rank": 2,
+   "label": "Type de céréale",
+   "modalites": [
+    [
+     4958,
+     "Blé dur",
+     false
+    ],
+    [
+     4959,
+     "Blé tendre",
+     false
+    ],
+    [
+     4960,
+     "Orge",
+     false
+    ],
+    [
+     4961,
+     "Maïs",
+     false
+    ]
+   ],
+   "n": 4
+  }
+ ],
+ "other": {
+  "iid": "456",
+  "code": "\"I4343\"",
+  "isShutOff": "false",
+  "shutOffComment": "null",
+  "updatingDate": "1794924397882"
+ }
+}

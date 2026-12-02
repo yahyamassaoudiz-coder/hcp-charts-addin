@@ -1,0 +1,166 @@
+{
+ "status": 200,
+ "keys": [
+  "iid",
+  "code",
+  "label",
+  "metaData",
+  "periods",
+  "dimensions",
+  "isShutOff",
+  "shutOffComment",
+  "updatingDate",
+  "data"
+ ],
+ "label": "Taux d'activité par sexe et région",
+ "metaData": {
+  "unit": "%",
+  "frequency": "AS",
+  "source": "MAR_HCP ENQUETE NATIONALE SUR L'EMPLOI ",
+  "definitionFr": "Le taux d’activité de la population âgée de 15 ans et plus indique la part des personnes actives âgées de 15 ans et plus parmi la population âgée de 15 ans et plus. C’est le rapport de l'effectif de la population active de 15 ans et plus à celui de la population totale âgée de 15 ans et plus.",
+  "footNotesFr": null,
+  "methodOfCalculationFr": null
+ },
+ "isShutOff": false,
+ "shutOffComment": null,
+ "periods": [
+  "2024",
+  "2023",
+  "2022",
+  "2021",
+  "2020",
+  "2019",
+  "2018",
+  "2017"
+ ],
+ "dataType": "object",
+ "dataCount": 264,
+ "dataSample": [
+  [
+   "20.109_2017",
+   {
+    "value": "72.7",
+    "footNote": null
+   }
+  ],
+  [
+   "20.109_2018",
+   {
+    "value": "72.9",
+    "footNote": null
+   }
+  ],
+  [
+   "20.109_2019",
+   {
+    "value": "72.8",
+    "footNote": null
+   }
+  ],
+  [
+   "20.109_2020",
+   {
+    "value": "72.6",
+    "footNote": null
+   }
+  ],
+  [
+   "20.109_2021",
+   {
+    "value": "72.8",
+    "footNote": null
+   }
+  ],
+  [
+   "20.109_2022",
+   {
+    "value": "72.4",
+    "footNote": null
+   }
+  ],
+  [
+   "20.109_2023",
+   {
+    "value": "71.8",
+    "footNote": null
+   }
+  ],
+  [
+   "20.109_2024",
+   {
+    "value": "71.0",
+    "footNote": null
+   }
+  ]
+ ],
+ "dimensions": [
+  {
+   "id": 5,
+   "rank": 3,
+   "label": "Sexe",
+   "modalites": [
+    [
+     19,
+     "Total",
+     true
+    ],
+    [
+     20,
+     "Masculin",
+     false
+    ],
+    [
+     21,
+     "Feminin",
+     false
+    ]
+   ],
+   "n": 3
+  },
+  {
+   "id": 24,
+   "rank": 2,
+   "label": "Région",
+   "modalites": [
+    [
+     109,
+     "Tanger-Tétouan-Al Hoceïma",
+     false
+    ],
+    [
+     110,
+     "Oriental",
+     false
+    ],
+    [
+     111,
+     "Fès-Meknès",
+     false
+    ],
+    [
+     112,
+     "Rabat-Salé-Kénitra",
+     false
+    ],
+    [
+     113,
+     "Béni Mellal-Khénifra",
+     false
+    ],
+    [
+     114,
+     "Casablanca-settat",
+     false
+    ]
+   ],
+   "n": 11
+  }
+ ],
+ "other": {
+  "iid": "917",
+  "code": "\"IMT20\"",
+  "isShutOff": "false",
+  "shutOffComment": "null",
+  "updatingDate": "1787826387417"
+ }
+}

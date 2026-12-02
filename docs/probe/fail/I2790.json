@@ -1,0 +1,72 @@
+{
+ "status": 200,
+ "keys": [
+  "iid",
+  "code",
+  "label",
+  "metaData",
+  "periods",
+  "dimensions",
+  "isShutOff",
+  "shutOffComment",
+  "updatingDate",
+  "data"
+ ],
+ "label": "Taux d'urbanisation",
+ "metaData": {
+  "unit": "%",
+  "frequency": "IR",
+  "source": "Recensement général de la population et de l'habitat",
+  "definitionFr": "ND",
+  "footNotesFr": null,
+  "methodOfCalculationFr": null
+ },
+ "isShutOff": false,
+ "shutOffComment": null,
+ "periods": [
+  "2024",
+  "2014",
+  "2004",
+  "1994"
+ ],
+ "dataType": "object",
+ "dataCount": 4,
+ "dataSample": [
+  [
+   "1994",
+   {
+    "value": "51.4",
+    "footNote": null
+   }
+  ],
+  [
+   "2004",
+   {
+    "value": "55.1",
+    "footNote": null
+   }
+  ],
+  [
+   "2014",
+   {
+    "value": "60.3",
+    "footNote": null
+   }
+  ],
+  [
+   "2024",
+   {
+    "value": "62.8",
+    "footNote": null
+   }
+  ]
+ ],
+ "dimensions": [],
+ "other": {
+  "iid": "507",
+  "code": "\"I2790\"",
+  "isShutOff": "false",
+  "shutOffComment": "null",
+  "updatingDate": "1777362719435"
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "status": 200,
+ "keys": [
+  "iid",
+  "code",
+  "label",
+  "metaData",
+  "periods",
+  "dimensions",
+  "isShutOff",
+  "shutOffComment",
+  "updatingDate",
+  "data"
+ ],
+ "label": "Les taux de natalité",
+ "metaData": {
+  "unit": "en ‰",
+  "frequency": "AI",
+  "source": "Haut-Commissariat au Plan",
+  "definitionFr": " Nombre de naissances vivantes au cours d’une période donnée rapporté à la population moyenne de la période considérée.",
+  "footNotesFr": null,
+  "methodOfCalculationFr": null
+ },
+ "isShutOff": true,
+ "shutOffComment": "-",
+ "periods": [
+  "2022-2023",
+  "2021-2022",
+  "2020-2021",
+  "2019-2020",
+  "2018-2019",
+  "2017-2018",
+  "2016-2017",
+  "2015-2016",
+  "2014-2015"
+ ],
+ "dataType": "object",
+ "dataCount": 27,
+ "dataSample": [
+  [
+   "5677_2014-2015",
+   {
+    "value": "17.8",
+    "footNote": null
+   }
+  ],
+  [
+   "5677_2015-2016",
+   {
+    "value": "17.6",
+    "footNote": null
+   }
+  ],
+  [
+   "5677_2016-2017",
+   {
+    "value": "17.4",
+    "footNote": null
+   }
+  ],
+  [
+   "5677_2017-2018",
+   {
+    "value": "17.2",
+    "footNote": null
+   }
+  ],
+  [
+   "5677_2018-2019",
+   {
+    "value": "16.9",
+    "footNote": null
+   }
+  ],
+  [
+   "5677_2019-2020",
+   {
+    "value": "16.7",
+    "footNote": null
+   }
+  ],
+  [
+   "5677_2020-2021",
+   {
+    "value": "16.5",
+    "footNote": null
+   }
+  ],
+  [
+   "5677_2021-2022",
+   {
+    "value": "16.2",
+    "footNote": null
+   }
+  ]
+ ],
+ "dimensions": [
+  {
+   "id": 405,
+   "rank": 1,
+   "label": "Milieu",
+   "modalites": [
+    [
+     5677,
+     "Total",
+     true
+    ],
+    [
+     5678,
+     "Urbain",
+     false
+    ],
+    [
+     5679,
+     "Rural",
+     false
+    ]
+   ],
+   "n": 3
+  }
+ ],
+ "other": {
+  "iid": "525",
+  "code": "\"I4485\"",
+  "isShutOff": "true",
+  "shutOffComment": "\"-\"",
+  "updatingDate": "1702625400000"
+ }
+}

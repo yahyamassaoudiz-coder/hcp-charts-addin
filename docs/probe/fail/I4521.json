@@ -1,0 +1,146 @@
+{
+ "status": 200,
+ "keys": [
+  "iid",
+  "code",
+  "label",
+  "metaData",
+  "periods",
+  "dimensions",
+  "isShutOff",
+  "shutOffComment",
+  "updatingDate",
+  "data"
+ ],
+ "label": "Evolution de la superficie des cultures maraîchères de saison",
+ "metaData": {
+  "unit": "hectare",
+  "frequency": "AI",
+  "source": "Ministère de l'Agriculture, de la Pêche Maritime, du Développement Rural et des Eaux et Forêts",
+  "definitionFr": "La culture maraichère représente la culture de végétaux à usage alimentaire. Elle peut regrouper la culture de légumes ou de potagers comme les tomates, aubergines, melons, poireaux, salades, radis, choux, concombres, cultures de baies, etc",
+  "footNotesFr": null,
+  "methodOfCalculationFr": null
+ },
+ "isShutOff": false,
+ "shutOffComment": null,
+ "periods": [
+  "2023-2024",
+  "2022-2023",
+  "2021-2022",
+  "2020-2021",
+  "2019-2020",
+  "2018-2019",
+  "2017-2018",
+  "2016-2017",
+  "2015-2016",
+  "2014-2015",
+  "2013-2014"
+ ],
+ "dataType": "object",
+ "dataCount": 304,
+ "dataSample": [
+  [
+   "5161_2017-2018",
+   {
+    "value": "0",
+    "footNote": null
+   }
+  ],
+  [
+   "5161_2018-2019",
+   {
+    "value": "0",
+    "footNote": null
+   }
+  ],
+  [
+   "5161_2019-2020",
+   {
+    "value": "10",
+    "footNote": null
+   }
+  ],
+  [
+   "5161_2021-2022",
+   {
+    "value": "35",
+    "footNote": null
+   }
+  ],
+  [
+   "5161_2022-2023",
+   {
+    "value": "76",
+    "footNote": null
+   }
+  ],
+  [
+   "5161_2023-2024",
+   {
+    "value": "65",
+    "footNote": null
+   }
+  ],
+  [
+   "5160_2013-2014",
+   {
+    "value": "3451",
+    "footNote": null
+   }
+  ],
+  [
+   "5160_2014-2015",
+   {
+    "value": "3344",
+    "footNote": null
+   }
+  ]
+ ],
+ "dimensions": [
+  {
+   "id": 317,
+   "rank": 1,
+   "label": "Maraîchage de saison",
+   "modalites": [
+    [
+     5144,
+     "Total",
+     true
+    ],
+    [
+     5145,
+     "Ail",
+     false
+    ],
+    [
+     5146,
+     "Artichaut",
+     false
+    ],
+    [
+     5147,
+     "Asperge",
+     false
+    ],
+    [
+     5148,
+     "Aubergine",
+     false
+    ],
+    [
+     5149,
+     "Betterave pottager",
+     false
+    ]
+   ],
+   "n": 32
+  }
+ ],
+ "other": {
+  "iid": "460",
+  "code": "\"I4521\"",
+  "isShutOff": "false",
+  "shutOffComment": "null",
+  "updatingDate": "1794401884114"
+ }
+}
