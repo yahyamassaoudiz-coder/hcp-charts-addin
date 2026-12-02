@@ -1,0 +1,24 @@
+GET	document	200	https://bds.hcp.ma/		text/html
+GET	stylesheet	200	https://bds.hcp.ma/styles-VKN67TSO.css		text/css
+GET	script	200	https://bds.hcp.ma/chunk-BGASNQER.js		application/javascript
+GET	script	200	https://bds.hcp.ma/chunk-PHBLNOBF.js		application/javascript
+GET	script	200	https://bds.hcp.ma/chunk-APQT6EWX.js		application/javascript
+GET	script	200	https://bds.hcp.ma/polyfills-B6TNHZQ6.js		application/javascript
+GET	script	200	https://bds.hcp.ma/main-D7Y3DSQB.js		application/javascript
+GET	script	200	https://bds.hcp.ma/chunk-X4LA47KK.js		application/javascript
+GET	xhr	200	https://bds.hcp.ma/api/v1/subject-groups		application/json; charset=utf-8
+GET	image	200	https://bds.hcp.ma/assets/images/hcp_bg.png		image/png
+GET	image	200	https://bds.hcp.ma/assets/images/bg_13888.png		image/png
+GET	font	200	https://fonts.gstatic.com/s/materialicons/v145/flUhRq6tzZclQEJ-Vdg-IuiaDsNc.woff2		font/woff2
+GET	document	200	https://bds.hcp.ma/main/home		text/html
+GET	stylesheet	200	https://bds.hcp.ma/styles-VKN67TSO.css		text/css
+GET	script	200	https://bds.hcp.ma/chunk-BGASNQER.js		application/javascript
+GET	script	200	https://bds.hcp.ma/chunk-PHBLNOBF.js		application/javascript
+GET	script	200	https://bds.hcp.ma/chunk-APQT6EWX.js		application/javascript
+GET	script	200	https://bds.hcp.ma/polyfills-B6TNHZQ6.js		application/javascript
+GET	script	200	https://bds.hcp.ma/main-D7Y3DSQB.js		application/javascript
+GET	script	200	https://bds.hcp.ma/chunk-X4LA47KK.js		application/javascript
+GET	xhr	200	https://bds.hcp.ma/api/v1/subject-groups		application/json; charset=utf-8
+GET	image	200	https://bds.hcp.ma/assets/images/hcp_bg.png		image/png
+GET	image	200	https://bds.hcp.ma/assets/images/bg_13888.png		image/png
+GET	font	200	https://fonts.gstatic.com/s/materialicons/v145/flUhRq6tzZclQEJ-Vdg-IuiaDsNc.woff2		font/woff2
