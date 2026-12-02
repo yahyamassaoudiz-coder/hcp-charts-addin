@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T22:12:20.002Z",
+  "generatedAt": "2026-12-02T22:14:59.371Z",
   "ckanBase": "https://data.gov.ma/data/api/3/action",
   "indicators": {
     "taux_chomage": {
@@ -162,7 +162,7 @@
       "filters": null,
       "sourceLabel": "Banque mondiale (WDI)",
       "worldbank": "SP.POP.TOTL",
-      "worldbankScale": 1e-06,
+      "worldbankScale": 0.000001,
       "datasetTitle": "SP.POP.TOTL — Population, total",
       "mapped": true,
       "locked": true,
@@ -486,7 +486,7 @@
       "filters": null,
       "sourceLabel": "Banque mondiale (WDI)",
       "worldbank": "AG.PRD.CREL.MT",
-      "worldbankScale": 1e-05,
+      "worldbankScale": 0.00001,
       "datasetTitle": "AG.PRD.CREL.MT — Cereal production (metric tons) → millions de quintaux",
       "mapped": true,
       "locked": true,
@@ -575,7 +575,7 @@
       "filters": null,
       "sourceLabel": "Banque mondiale (WDI)",
       "worldbank": "BX.KLT.DINV.CD.WD",
-      "worldbankScale": 1e-09,
+      "worldbankScale": 1e-9,
       "datasetTitle": "BX.KLT.DINV.CD.WD — Foreign direct investment, net inflows (BoP, current US$)",
       "mapped": true,
       "locked": true,

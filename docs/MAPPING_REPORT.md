@@ -1,6 +1,6 @@
 # Rapport de mappage des indicateurs
 
-Généré le 2026-12-02T22:12:20.003Z — source https://data.gov.ma/data/api/3/action — 82 jeux HCP.
+Généré le 2026-12-02T22:14:59.373Z — source https://data.gov.ma/data/api/3/action — 82 jeux HCP.
 
 Corrigez les lignes 🟡/🟠 dans `src/constants/indicatorMap.json` puis mettez `"locked": true`.
 
@@ -35,3 +35,10 @@ Corrigez les lignes 🟡/🟠 dans `src/constants/indicatorMap.json` puis mettez
 | exportations | 🔒 verrouillé | Exportations à prix courants (Annuelle Base 2014) |  |
 | importations | 🔒 verrouillé | Importations à prix courants (Annuelle Base 2014) |  |
 | ide | 🔒 verrouillé | BX.KLT.DINV.CD.WD — Foreign direct investment, net inflows (BoP, current US$) |  |
+| solde_commercial | 🔒 verrouillé | Calcul : (p0 - p1) / 1000 |  |
+| taux_couverture | 🔒 verrouillé | Calcul : p0 / p1 * 100 |  |
+| ouverture | 🔒 verrouillé | Calcul : (p0 + p1) / p2 * 100 |  |
+| part_agriculture_pib | 🔒 verrouillé | Calcul : p0 / p1 * 100 |  |
+| part_industrie_pib | 🔒 verrouillé | Calcul : p0 / p1 * 100 |  |
+| part_tertiaire_pib | 🔒 verrouillé | Calcul : p0 / p1 * 100 |  |
+| productivite_travail | 🔒 verrouillé | Calcul : p0 / (p1 + p2) |  |

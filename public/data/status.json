@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T22:13:10.936Z",
-  "total": 29,
-  "available": 27,
+  "generatedAt": "2026-12-02T22:16:11.859Z",
+  "total": 36,
+  "available": 34,
   "indicators": [
     {
       "id": "taux_chomage",
@@ -349,6 +349,90 @@
       "stale": false,
       "years": "1970–2025",
       "source": "Banque mondiale (WDI)",
+      "unavailable": false
+    },
+    {
+      "id": "solde_commercial",
+      "label": "Solde commercial",
+      "mapped": true,
+      "national": true,
+      "pendingReview": false,
+      "ok": true,
+      "stale": false,
+      "years": "2014–2025",
+      "source": "HCP — data.gov.ma (calcul)",
+      "unavailable": false
+    },
+    {
+      "id": "taux_couverture",
+      "label": "Taux de couverture",
+      "mapped": true,
+      "national": true,
+      "pendingReview": false,
+      "ok": true,
+      "stale": false,
+      "years": "2014–2025",
+      "source": "HCP — data.gov.ma (calcul)",
+      "unavailable": false
+    },
+    {
+      "id": "ouverture",
+      "label": "Degré d'ouverture",
+      "mapped": true,
+      "national": true,
+      "pendingReview": false,
+      "ok": true,
+      "stale": false,
+      "years": "2014–2025",
+      "source": "HCP — data.gov.ma (calcul)",
+      "unavailable": false
+    },
+    {
+      "id": "part_agriculture_pib",
+      "label": "Part de l'agriculture dans le PIB",
+      "mapped": true,
+      "national": true,
+      "pendingReview": false,
+      "ok": true,
+      "stale": false,
+      "years": "2014–2025",
+      "source": "HCP — data.gov.ma (calcul)",
+      "unavailable": false
+    },
+    {
+      "id": "part_industrie_pib",
+      "label": "Part de l'industrie manufacturière dans le PIB",
+      "mapped": true,
+      "national": true,
+      "pendingReview": false,
+      "ok": true,
+      "stale": false,
+      "years": "2014–2025",
+      "source": "HCP — data.gov.ma (calcul)",
+      "unavailable": false
+    },
+    {
+      "id": "part_tertiaire_pib",
+      "label": "Part des services dans le PIB",
+      "mapped": true,
+      "national": true,
+      "pendingReview": false,
+      "ok": true,
+      "stale": false,
+      "years": "2014–2025",
+      "source": "HCP — data.gov.ma (calcul)",
+      "unavailable": false
+    },
+    {
+      "id": "productivite_travail",
+      "label": "Productivité apparente du travail",
+      "mapped": true,
+      "national": true,
+      "pendingReview": false,
+      "ok": true,
+      "stale": false,
+      "years": "2014–2025",
+      "source": "HCP — data.gov.ma (calcul)",
       "unavailable": false
     }
   ]
