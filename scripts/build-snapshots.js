@@ -34,7 +34,7 @@ const DATASTORE_PAGE = 5000;
 const DATASTORE_MAX = 50000;
 
 const MAPPING_KEYS = ["layout", "yearField", "regionField", "cityField", "valueField", "rowLabelField",
-  "rowMatch", "filters", "scale", "transform", "sheet", "headerRow"];
+  "rowMatch", "filters", "scale", "transform", "sheet", "headerRow", "sourceLabel"];
 export function pickMapping(m) {
   const out = {};
   for (const k of MAPPING_KEYS) if (m[k] !== undefined) out[k] = m[k];
@@ -56,7 +56,71 @@ export async function parseResource(buf, format, { sheet, headerRow } = {}) {
   return tableFromMatrix(parsed.data, { headerRow }).rows;
 }
 
+// ── Derived and external series ─────────────────────────────
+// Both end up as [{ "Année": yyyy, "Valeur": v }] with a long-table mapping,
+// so the add-in reads them exactly like any HCP table.
+const CATALOG_DIR = path.join(ROOT, "public/data/catalog");
+const fold = (s) => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
+
+/** One annual series from a catalog cube (built by build-catalog.js) and exact dimension filters. */
+export function seriesFromCube(cube, filters = {}) {
+  const idx = cube.dims.map(d => {
+    if (!(d.name in filters)) return null;
+    const i = d.values.findIndex(v => fold(v) === fold(filters[d.name]));
+    if (i < 0) throw new Error(`« ${filters[d.name]} » introuvable dans ${d.name}`);
+    return i;
+  });
+  const rows = cube.rows.filter(r => r.d.every((v, k) => idx[k] === null || v === idx[k]));
+  if (rows.length !== 1) throw new Error(`${rows.length} lignes correspondent dans ${cube.id || "le jeu"} (1 attendue)`);
+  const out = new Map();
+  cube.periods.forEach((p, k) => { if (/^\d{4}$/.test(p.key) && rows[0].v[k] !== null) out.set(+p.key, rows[0].v[k]); });
+  return out;
+}
+
+/** sum: every part present that year; ratio: parts[0] / parts[1]. */
+export function combineSeries(parts, op, scale = 1) {
+  const years = [...parts[0].keys()].filter(y => parts.every(p => p.has(y))).sort((a, b) => a - b);
+  return years.map(y => {
+    const v = op === "ratio" ? parts[0].get(y) / parts[1].get(y) : parts.reduce((s, p) => s + p.get(y), 0);
+    return { "Année": y, "Valeur": Math.round(v * scale * 1000) / 1000 };
+  }).filter(r => Number.isFinite(r.Valeur));
+}
+
+async function derivedRows(spec) {
+  const parts = spec.parts.map(p => {
+    const f = path.join(CATALOG_DIR, `${p.datasetId}.json`);
+    if (!fs.existsSync(f)) throw new Error(`jeu ${p.datasetId} absent du catalogue`);
+    return seriesFromCube(JSON.parse(fs.readFileSync(f, "utf8")), p.filters);
+  });
+  return combineSeries(parts, spec.op, spec.scale ?? 1);
+}
+
+/** World Bank WDI, Morocco: api.worldbank.org (public, no key). */
+export function worldBankToRows(json, scale = 1) {
+  const data = Array.isArray(json) ? json[1] : null;
+  if (!Array.isArray(data)) throw new Error(json?.[0]?.message?.[0]?.value || "réponse Banque mondiale inattendue");
+  return data.filter(d => d.value !== null && /^\d{4}$/.test(d.date))
+    .map(d => ({ "Année": +d.date, "Valeur": Math.round(d.value * scale * 1000) / 1000 }))
+    .sort((a, b) => a["Année"] - b["Année"]);
+}
+
+async function worldBankRows(code, scale) {
+  const url = `https://api.worldbank.org/v2/country/MAR/indicator/${encodeURIComponent(code)}?format=json&per_page=200`;
+  for (let attempt = 1; ; attempt++) {
+    try {
+      const r = await fetch(url, { headers: { "User-Agent": UA, Accept: "application/json" } });
+      if (!r.ok) throw new Error(`Banque mondiale ${r.status}`);
+      return worldBankToRows(await r.json(), scale);
+    } catch (e) {
+      if (attempt >= 3) throw e;
+      await new Promise(ok => setTimeout(ok, 2000 * attempt));
+    }
+  }
+}
+
 async function fetchRows(ind, base) {
+  if (ind.derived) return { method: "derived", rows: await derivedRows(ind.derived) };
+  if (ind.worldbank) return { method: "worldbank", rows: await worldBankRows(ind.worldbank, ind.worldbankScale ?? 1) };
   if (ind.datastoreActive && ind.resourceId) {
     const rows = [];
     for (let offset = 0; offset < DATASTORE_MAX; offset += DATASTORE_PAGE) {
@@ -94,7 +158,8 @@ export function writeStatus(generatedAt, index, map) {
     id: b.id, label: b.label, mapped: !!map[b.id]?.mapped,
     national: map[b.id] ? !map[b.id].regionField : undefined,
     pendingReview: !!index[b.id]?.pendingReview,
-    ok: !!index[b.id]?.ok, stale: !!index[b.id]?.stale, years: index[b.id]?.years || ""
+    ok: !!index[b.id]?.ok, stale: !!index[b.id]?.stale, years: index[b.id]?.years || "",
+    source: index[b.id]?.source || null, unavailable: !!map[b.id]?.unavailable
   }));
   fs.mkdirSync(DATA_DIR, { recursive: true });
   fs.writeFileSync(path.join(DATA_DIR, "status.json"), JSON.stringify({
@@ -137,13 +202,14 @@ async function main() {
       if (!v.ok) throw new Error(`aucun point exploitable (${v.warnings[0] || "vérifiez yearField/valueField"})`);
       fs.writeFileSync(file, JSON.stringify({
         id: baseInd.id, fetchedAt: now,
-        source: { datasetId: m.datasetId, datasetTitle: m.datasetTitle, resourceUrl: m.resourceUrl, lastModified: m.lastModified, method },
+        source: { datasetId: m.datasetId, datasetTitle: m.datasetTitle, resourceUrl: m.resourceUrl, lastModified: m.lastModified, method,
+                  label: m.sourceLabel || "HCP — data.gov.ma" },
         // the add-in normalises with THIS mapping, so an older build of the add-in
         // (e.g. the standalone test HTML) stays correct when the mapping changes
         mapping: pickMapping(m),
         records: rows
       }));
-      index[baseInd.id] = { ok: true, fetchedAt: now, rows: rows.length, years: v.years, stale: false };
+      index[baseInd.id] = { ok: true, fetchedAt: now, rows: rows.length, years: v.years, stale: false, source: m.sourceLabel || "HCP — data.gov.ma" };
       lines.push([baseInd.label, "✅", v.years, `${rows.length} lignes${v.warnings.length ? " — " + v.warnings[0] : ""}`]);
     } catch (e) {
       const prev = prevIndex[baseInd.id];

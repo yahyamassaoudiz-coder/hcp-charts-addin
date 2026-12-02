@@ -220,7 +220,7 @@ function populateIndicators() {
         '<label class="indicator-item__label" for="chk-' + escapeHtml(ind.id) + '">' +
         escapeHtml(ind.label) + '</label>' +
         '<span class="indicator-item__unit">' + escapeHtml(ind.unit) + '</span>' +
-        (ind.mapped ? '' : '<span class="indicator-item__badge">non relié</span>');
+        (ind.mapped ? '' : '<span class="indicator-item__badge">' + (ind.unavailable ? 'indisponible' : 'non relié') + '</span>');
       DOM.indicatorList.appendChild(item);
     }
   }

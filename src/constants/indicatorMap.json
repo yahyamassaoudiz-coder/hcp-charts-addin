@@ -46,23 +46,43 @@
       }
     },
     "population_active": {
-      "datasetId": "data_i4243",
-      "datasetTitle": "Taux d'emploi par branche d'activité de la population active occupée (Trimestriel)",
-      "resourceId": "19f37e5e-f051-4d37-98ad-1abf41c0e927",
-      "resourceUrl": "https://data.gov.ma/data/dataset/d6e6ef89-1a3f-4504-baa5-6009bda9b75c/resource/19f37e5e-f051-4d37-98ad-1abf41c0e927/download/i_i4243_data.xlsx",
-      "format": "XLSX",
-      "datastoreActive": false,
       "layout": "long",
-      "yearField": null,
+      "yearField": "Année",
+      "valueField": "Valeur",
       "regionField": null,
       "cityField": null,
-      "valueField": null,
-      "confidence": "low",
-      "note": "aucun jeu HCP correspondant sur data.gov.ma",
-      "fieldName": null,
-      "lastModified": "2026-10-30T10:55:20.476618",
+      "rowLabelField": null,
+      "rowMatch": null,
+      "filters": null,
+      "sourceLabel": "HCP — data.gov.ma",
+      "datasetTitle": "Actifs occupés (rémunérés + non rémunérés) + chômeurs",
+      "derived": {
+        "op": "sum",
+        "parts": [
+          {
+            "datasetId": "data_i2867",
+            "filters": {
+              "Sexe": "Total"
+            }
+          },
+          {
+            "datasetId": "data_i2866",
+            "filters": {
+              "Sexe": "Total"
+            }
+          },
+          {
+            "datasetId": "data_i2868",
+            "filters": {
+              "Milieu": "National",
+              "Sexe": "Total"
+            }
+          }
+        ]
+      },
+      "mapped": true,
       "locked": true,
-      "mapped": false
+      "confidence": "manual"
     },
     "chomage_urbain": {
       "datasetId": "data_i3287",
@@ -132,22 +152,21 @@
       }
     },
     "population_totale": {
-      "datasetId": "data_i45",
-      "datasetTitle": "Part de la population active en chômage",
-      "resourceId": "00baff6b-3db4-4415-be3b-6997d0f40db1",
-      "resourceUrl": "https://data.gov.ma/data/dataset/4a34944f-545f-44bb-afb6-565018ba33a9/resource/00baff6b-3db4-4415-be3b-6997d0f40db1/download/i_i45_data.xlsx",
-      "format": "XLSX",
-      "datastoreActive": false,
-      "layout": "wide",
-      "rowLabelField": "Milieu de résidence",
-      "rowMatch": null,
+      "layout": "long",
+      "yearField": "Année",
+      "valueField": "Valeur",
       "regionField": null,
-      "confidence": "low",
-      "note": "aucun jeu HCP correspondant sur data.gov.ma",
-      "fieldName": null,
-      "lastModified": "2026-10-30T10:55:38.645057",
+      "cityField": null,
+      "rowLabelField": null,
+      "rowMatch": null,
+      "filters": null,
+      "sourceLabel": "Banque mondiale (WDI)",
+      "worldbank": "SP.POP.TOTL",
+      "worldbankScale": 1e-06,
+      "datasetTitle": "SP.POP.TOTL — Population, total",
+      "mapped": true,
       "locked": true,
-      "mapped": false
+      "confidence": "manual"
     },
     "pib": {
       "datasetId": "data_i4272",
@@ -194,41 +213,54 @@
       "transform": "pct_change"
     },
     "pib_habitant": {
-      "datasetId": "data_i4275",
-      "datasetTitle": "Décomposition du PIB aux prix courants (Trimestrielle Base 2014)",
-      "resourceId": "a860a446-e6cb-4b8a-a402-4d421b74f34f",
-      "resourceUrl": "https://data.gov.ma/data/dataset/204bdf15-5673-471d-afc9-0f16a080ec23/resource/a860a446-e6cb-4b8a-a402-4d421b74f34f/download/i_i4275_data.xlsx",
-      "format": "XLSX",
-      "datastoreActive": false,
       "layout": "long",
-      "yearField": null,
+      "yearField": "Année",
+      "valueField": "Valeur",
       "regionField": null,
       "cityField": null,
-      "valueField": null,
-      "confidence": "low",
-      "note": "colonne année introuvable",
-      "fieldName": null,
-      "lastModified": "2026-10-30T10:55:35.731860",
-      "locked": false,
-      "mapped": false
+      "rowLabelField": null,
+      "rowMatch": null,
+      "filters": null,
+      "sourceLabel": "Banque mondiale (WDI)",
+      "worldbank": "NY.GDP.PCAP.CN",
+      "worldbankScale": 1,
+      "datasetTitle": "NY.GDP.PCAP.CN — GDP per capita (current LCU)",
+      "mapped": true,
+      "locked": true,
+      "confidence": "manual"
     },
     "investissement_pib": {
-      "datasetId": "data_i4268",
-      "datasetTitle": "Formation brute de capital fixe par produit à prix courants (Annuelle Base 2014)",
-      "resourceId": "2c98508b-d650-4d9b-919a-4710780cdf8c",
-      "resourceUrl": "https://data.gov.ma/data/dataset/6e057d59-6503-4e4e-85e3-9cb8d594d504/resource/2c98508b-d650-4d9b-919a-4710780cdf8c/download/i_i4268_data.xlsx",
-      "format": "XLSX",
-      "datastoreActive": false,
-      "layout": "wide",
-      "rowLabelField": "Produits",
-      "rowMatch": null,
+      "layout": "long",
+      "yearField": "Année",
+      "valueField": "Valeur",
       "regionField": null,
-      "confidence": "low",
-      "note": "table large : ligne de l'indicateur introuvable — renseignez rowMatch",
-      "fieldName": null,
-      "lastModified": "2026-10-30T10:55:30.233019",
-      "locked": false,
-      "mapped": false
+      "cityField": null,
+      "rowLabelField": null,
+      "rowMatch": null,
+      "filters": null,
+      "sourceLabel": "HCP — data.gov.ma",
+      "datasetTitle": "FBCF / PIB, prix courants, base 2014",
+      "derived": {
+        "op": "ratio",
+        "scale": 100,
+        "parts": [
+          {
+            "datasetId": "data_i4268",
+            "filters": {
+              "Produits": "Total"
+            }
+          },
+          {
+            "datasetId": "data_i4272",
+            "filters": {
+              "Opérations": "Produit intérieur brut"
+            }
+          }
+        ]
+      },
+      "mapped": true,
+      "locked": true,
+      "confidence": "manual"
     },
     "ipc": {
       "datasetId": "data_i3981",
@@ -341,22 +373,10 @@
       "scale": 0.001
     },
     "indice_production_industrielle": {
-      "datasetId": "data_i1418",
-      "datasetTitle": "Indice des prix à la production industrielle, énergétique et minière (IPP) (Base 100 :  2010)",
-      "resourceId": "2614b2a9-7ae8-4f11-bf85-13870c64ea1d",
-      "resourceUrl": "https://data.gov.ma/data/dataset/04f4c363-19b5-48ca-a84a-a1d792b14349/resource/2614b2a9-7ae8-4f11-bf85-13870c64ea1d/download/i_i1418_data.xlsx",
-      "format": "XLSX",
-      "datastoreActive": false,
-      "layout": "wide",
-      "rowLabelField": "Activités économiques",
-      "rowMatch": null,
-      "regionField": null,
-      "confidence": "low",
-      "note": "aucun jeu HCP correspondant sur data.gov.ma",
-      "fieldName": null,
-      "lastModified": "2026-10-30T10:54:50.273336",
+      "mapped": false,
       "locked": true,
-      "mapped": false
+      "unavailable": true,
+      "note": "aucune source publique (ni data.gov.ma, ni Banque mondiale)"
     },
     "exportations": {
       "datasetId": "data_i4266",
@@ -401,6 +421,165 @@
         "Produits": "Total"
       },
       "scale": 0.001
+    },
+    "natalite": {
+      "layout": "long",
+      "yearField": "Année",
+      "valueField": "Valeur",
+      "regionField": null,
+      "cityField": null,
+      "rowLabelField": null,
+      "rowMatch": null,
+      "filters": null,
+      "sourceLabel": "Banque mondiale (WDI)",
+      "worldbank": "SP.DYN.CBRT.IN",
+      "worldbankScale": 1,
+      "datasetTitle": "SP.DYN.CBRT.IN — Birth rate, crude (per 1,000 people)",
+      "mapped": true,
+      "locked": true,
+      "confidence": "manual"
+    },
+    "mortalite": {
+      "layout": "long",
+      "yearField": "Année",
+      "valueField": "Valeur",
+      "regionField": null,
+      "cityField": null,
+      "rowLabelField": null,
+      "rowMatch": null,
+      "filters": null,
+      "sourceLabel": "Banque mondiale (WDI)",
+      "worldbank": "SP.DYN.CDRT.IN",
+      "worldbankScale": 1,
+      "datasetTitle": "SP.DYN.CDRT.IN — Death rate, crude (per 1,000 people)",
+      "mapped": true,
+      "locked": true,
+      "confidence": "manual"
+    },
+    "esperance_vie": {
+      "layout": "long",
+      "yearField": "Année",
+      "valueField": "Valeur",
+      "regionField": null,
+      "cityField": null,
+      "rowLabelField": null,
+      "rowMatch": null,
+      "filters": null,
+      "sourceLabel": "Banque mondiale (WDI)",
+      "worldbank": "SP.DYN.LE00.IN",
+      "worldbankScale": 1,
+      "datasetTitle": "SP.DYN.LE00.IN — Life expectancy at birth",
+      "mapped": true,
+      "locked": true,
+      "confidence": "manual"
+    },
+    "urbanisation": {
+      "layout": "long",
+      "yearField": "Année",
+      "valueField": "Valeur",
+      "regionField": null,
+      "cityField": null,
+      "rowLabelField": null,
+      "rowMatch": null,
+      "filters": null,
+      "sourceLabel": "Banque mondiale (WDI)",
+      "worldbank": "SP.URB.TOTL.IN.ZS",
+      "worldbankScale": 1,
+      "datasetTitle": "SP.URB.TOTL.IN.ZS — Urban population (% of total)",
+      "mapped": true,
+      "locked": true,
+      "confidence": "manual"
+    },
+    "scolarisation_primaire": {
+      "layout": "long",
+      "yearField": "Année",
+      "valueField": "Valeur",
+      "regionField": null,
+      "cityField": null,
+      "rowLabelField": null,
+      "rowMatch": null,
+      "filters": null,
+      "sourceLabel": "Banque mondiale (WDI)",
+      "worldbank": "SE.PRM.NENR",
+      "worldbankScale": 1,
+      "datasetTitle": "SE.PRM.NENR — School enrollment, primary (% net)",
+      "mapped": true,
+      "locked": true,
+      "confidence": "manual"
+    },
+    "medecins": {
+      "layout": "long",
+      "yearField": "Année",
+      "valueField": "Valeur",
+      "regionField": null,
+      "cityField": null,
+      "rowLabelField": null,
+      "rowMatch": null,
+      "filters": null,
+      "sourceLabel": "Banque mondiale (WDI)",
+      "worldbank": "SH.MED.PHYS.ZS",
+      "worldbankScale": 10,
+      "datasetTitle": "SH.MED.PHYS.ZS — Physicians (per 1,000 people) × 10",
+      "mapped": true,
+      "locked": true,
+      "confidence": "manual"
+    },
+    "mortalite_infantile": {
+      "layout": "long",
+      "yearField": "Année",
+      "valueField": "Valeur",
+      "regionField": null,
+      "cityField": null,
+      "rowLabelField": null,
+      "rowMatch": null,
+      "filters": null,
+      "sourceLabel": "Banque mondiale (WDI)",
+      "worldbank": "SP.DYN.IMRT.IN",
+      "worldbankScale": 1,
+      "datasetTitle": "SP.DYN.IMRT.IN — Mortality rate, infant (per 1,000 live births)",
+      "mapped": true,
+      "locked": true,
+      "confidence": "manual"
+    },
+    "production_cerealiere": {
+      "layout": "long",
+      "yearField": "Année",
+      "valueField": "Valeur",
+      "regionField": null,
+      "cityField": null,
+      "rowLabelField": null,
+      "rowMatch": null,
+      "filters": null,
+      "sourceLabel": "Banque mondiale (WDI)",
+      "worldbank": "AG.PRD.CREL.MT",
+      "worldbankScale": 1e-05,
+      "datasetTitle": "AG.PRD.CREL.MT — Cereal production (metric tons) → millions de quintaux",
+      "mapped": true,
+      "locked": true,
+      "confidence": "manual"
+    },
+    "ide": {
+      "layout": "long",
+      "yearField": "Année",
+      "valueField": "Valeur",
+      "regionField": null,
+      "cityField": null,
+      "rowLabelField": null,
+      "rowMatch": null,
+      "filters": null,
+      "sourceLabel": "Banque mondiale (WDI)",
+      "worldbank": "BX.KLT.DINV.CD.WD",
+      "worldbankScale": 1e-09,
+      "datasetTitle": "BX.KLT.DINV.CD.WD — Foreign direct investment, net inflows (BoP, current US$)",
+      "mapped": true,
+      "locked": true,
+      "confidence": "manual"
+    },
+    "abandon_scolaire": {
+      "mapped": false,
+      "locked": true,
+      "unavailable": true,
+      "note": "aucune source publique (ni data.gov.ma, ni Banque mondiale)"
     }
   }
 }

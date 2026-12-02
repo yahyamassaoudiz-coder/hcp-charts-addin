@@ -277,7 +277,7 @@ export const BASE_INDICATORS = [
   },
   {
     id: "ide", label: "IDE reçus", category: "industrie",
-    unit: "Mrd MAD", description: "Investissements Directs Étrangers reçus par le Maroc",
+    unit: "Mrd USD", description: "Investissements Directs Étrangers reçus par le Maroc",
     datasetId: "investissements-directs-etrangers", resourceId: "", resourceUrl: "",
     fieldName: "ide_recus", yearField: "annee", regionField: null,
     cityField: null, datastoreActive: false,
@@ -296,7 +296,7 @@ const STATIC_MODE = (import.meta.env?.VITE_DATA_SOURCE || "proxy") === "static";
 
 const MAP_FIELDS = ["datasetId", "datasetTitle", "resourceId", "resourceUrl", "format", "datastoreActive",
   "layout", "yearField", "regionField", "cityField", "valueField", "rowLabelField", "rowMatch",
-  "filters", "sheet", "headerRow", "scale", "transform", "confidence", "lastModified"];
+  "filters", "sheet", "headerRow", "scale", "transform", "confidence", "lastModified", "sourceLabel"];
 
 export const INDICATORS = BASE_INDICATORS.map((base) => {
   const m = (INDICATOR_MAP.indicators || {})[base.id];
@@ -329,6 +329,8 @@ export function applySnapshotStatus(status) {
     const s = byId[ind.id];
     ind.mapped = !!s?.ok;
     ind.snapshotDate = s?.ok ? status.generatedAt : null;
+    if (s?.source) ind.sourceLabel = s.source;
+    ind.unavailable = !!s?.unavailable;
     if (s?.national === true) ind.availableRegions = "national";
   }
   return INDICATORS.filter(i => i.mapped).length;

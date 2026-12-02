@@ -47,15 +47,15 @@ jobs:
         continue-on-error: true
         run: npm run map-indicators
 
-      - name: Fetch data snapshots
-        id: snap
-        continue-on-error: true
-        run: npm run snapshots
-
       - name: Build full HCP catalog (every dataset)
         id: catalog
         continue-on-error: true
         run: npm run catalog
+
+      - name: Fetch data snapshots
+        id: snap
+        continue-on-error: true
+        run: npm run snapshots
 
       - name: Sample HCP files (first run, or commit message with [inspect])
         continue-on-error: true

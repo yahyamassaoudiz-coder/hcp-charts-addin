@@ -65,3 +65,34 @@ describe("web.html", () => {
     expect(fs.readFileSync("src/taskpane/web.html", "utf8")).toBe(toWebHtml(fs.readFileSync("src/taskpane/taskpane.html", "utf8")));
   });
 });
+
+describe("derived and external series", async () => {
+  const { seriesFromCube, combineSeries, worldBankToRows } = await import("../../scripts/build-snapshots.js");
+  const cube = { id: "x", dims: [{ name: "Sexe", values: ["Total", "Féminin"] }],
+    periods: [{ key: "2024" }, { key: "2025" }], rows: [{ d: [0], v: [10, 12] }, { d: [1], v: [4, 5] }] };
+  it("picks exactly one row by exact (accent-insensitive) dimension filters", () => {
+    expect([...seriesFromCube(cube, { Sexe: "feminin" }).entries()]).toEqual([[2024, 4], [2025, 5]]);
+    expect(() => seriesFromCube(cube, {})).toThrow(/2 lignes/);
+    expect(() => seriesFromCube(cube, { Sexe: "Autre" })).toThrow(/introuvable/);
+  });
+  it("sums parts and computes ratios only for years where every part exists", () => {
+    const a = new Map([[2023, 1], [2024, 2], [2025, 3]]), b = new Map([[2024, 8], [2025, 10]]);
+    expect(combineSeries([a, b], "sum")).toEqual([{ "Année": 2024, "Valeur": 10 }, { "Année": 2025, "Valeur": 13 }]);
+    expect(combineSeries([a, b], "ratio", 100)).toEqual([{ "Année": 2024, "Valeur": 25 }, { "Année": 2025, "Valeur": 30 }]);
+  });
+  it("parses the World Bank v2 JSON and scales values", () => {
+    const json = [{ page: 1, pages: 1, per_page: 200, total: 3 }, [
+      { indicator: { id: "SP.POP.TOTL" }, countryiso3code: "MAR", date: "2024", value: 38081173 },
+      { indicator: { id: "SP.POP.TOTL" }, countryiso3code: "MAR", date: "2023", value: 37712505 },
+      { indicator: { id: "SP.POP.TOTL" }, countryiso3code: "MAR", date: "2025", value: null }]];
+    expect(worldBankToRows(json, 1e-6)).toEqual([{ "Année": 2023, "Valeur": 37.713 }, { "Année": 2024, "Valeur": 38.081 }]);
+    expect(() => worldBankToRows([{ message: [{ value: "Invalid value" }] }])).toThrow(/Invalid value/);
+  });
+  it("source note names the World Bank when it is used", async () => {
+    const { buildSourceNote } = await import("../../src/services/LabelBuilder.js");
+    expect(buildSourceNote({ indicators: [{ sourceLabel: "HCP — data.gov.ma" }] })).toBe("Source : HCP — data.gov.ma");
+    expect(buildSourceNote({ indicators: [{ sourceLabel: "Banque mondiale (WDI)" }] })).toBe("Source : Banque mondiale (WDI)");
+    expect(buildSourceNote({ indicators: [{ sourceLabel: "HCP — data.gov.ma" }, { sourceLabel: "Banque mondiale (WDI)" }] }))
+      .toBe("Sources : HCP — data.gov.ma ; Banque mondiale (WDI)");
+  });
+});

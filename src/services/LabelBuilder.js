@@ -63,8 +63,11 @@ export function buildYAxisTitle(params) {
   return "";
 }
 
-export function buildSourceNote() {
-  return STRINGS.chart.source;
+export function buildSourceNote(params = {}) {
+  const labels = [...new Set((params.indicators || []).map(i => i.sourceLabel).filter(Boolean))];
+  if (!labels.length || (labels.length === 1 && /data\.gov\.ma/.test(labels[0]))) return STRINGS.chart.source;
+  const all = labels.map(l => /data\.gov\.ma/.test(l) ? "HCP — data.gov.ma" : l);
+  return (all.length > 1 ? "Sources : " : "Source : ") + [...new Set(all)].join(" ; ");
 }
 
 export function buildAllLabels(params) {
@@ -73,7 +76,7 @@ export function buildAllLabels(params) {
     subtitle: buildSubtitle(params),
     xAxisTitle: buildXAxisTitle(params),
     yAxisTitle: buildYAxisTitle(params),
-    sourceNote: buildSourceNote(),
+    sourceNote: buildSourceNote(params),
     hasSubtitle: buildSubtitle(params).length > 0,
     hasYAxis: buildYAxisTitle(params).length > 0,
     indicatorCount: params.indicators ? params.indicators.length : 0
