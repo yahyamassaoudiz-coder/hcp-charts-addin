@@ -24,8 +24,8 @@ jobs:
         continue-on-error: true
         run: |
           mkdir -p docs/probe
-          node scripts/probe/bds-api-probe.js 2>&1 | tee docs-probe-api.log
-          mv docs-probe-api.log docs/probe/api/run.log || true
+          node scripts/probe/bds-data-probe.js I3287 2>&1 | tee docs-probe-data.log
+          mv docs-probe-data.log docs/probe/data/run.log || true
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"
