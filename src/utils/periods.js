@@ -35,6 +35,11 @@ export function parsePeriod(header) {
     const y = +raw;
     return { key: raw, label: raw, freq: "annual", year: y };
   }
+  // year ranges: crop/school years "2014-2015", projection decades "2040-2050"
+  if ((m = /^((?:19|20)\d{2})\s*[-/]\s*((?:19|20)\d{2})$/.exec(raw)) && +m[2] > +m[1]) {
+    const a = +m[1], b = +m[2];
+    return { key: `${a}-${b}`, label: `${a}-${b}`, freq: b - a === 1 ? "annual" : "multiyear", year: a };
+  }
   // BDS API notation: 2025T4, 2026M10, 2025S1
   if ((m = /^((?:19|20)\d{2})T([1-4])$/.exec(raw))) return { key: `${m[1]}-Q${m[2]}`, label: `T${m[2]} ${m[1]}`, freq: "quarterly", year: +m[1] };
   if ((m = /^((?:19|20)\d{2})M(1[0-2]|0?[1-9])$/.exec(raw))) {
@@ -63,6 +68,6 @@ export function dominantFrequency(periods) {
   return Object.entries(c).sort((a, b) => b[1] - a[1])[0]?.[0] || null;
 }
 
-export const FREQ_LABELS = { annual: "Annuelle", semiannual: "Semestrielle", quarterly: "Trimestrielle", monthly: "Mensuelle" };
+export const FREQ_LABELS = { annual: "Annuelle", semiannual: "Semestrielle", quarterly: "Trimestrielle", monthly: "Mensuelle", multiyear: "Pluriannuelle" };
 
 export default { parsePeriod, dominantFrequency, FREQ_LABELS };

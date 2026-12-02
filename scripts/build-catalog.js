@@ -160,7 +160,10 @@ async function main() {
     await new Promise(r => setTimeout(r, 150));
   }
 
-  entries.sort((a, b) => a.theme.localeCompare(b.theme, "fr") || a.title.localeCompare(b.title, "fr"));
+  // keep entries written by build-bds.js (not on data.gov.ma) so a BDS outage never shrinks the catalog
+  const mine = new Set(entries.map(e => e.id));
+  for (const d of prev.datasets) if (!mine.has(d.id) && d.subject !== undefined) entries.push(d);
+  entries.sort((a, b) => (a.theme || "").localeCompare(b.theme || "", "fr") || a.title.localeCompare(b.title, "fr"));
   fs.writeFileSync(indexPath, JSON.stringify({ generatedAt: new Date().toISOString(), count: entries.length, datasets: entries }, null, 1) + "\n");
   // problems, kept in the repo (the Actions summary needs a login to read)
   fs.writeFileSync(path.join(ROOT, "docs/CATALOG_REPORT.md"), [

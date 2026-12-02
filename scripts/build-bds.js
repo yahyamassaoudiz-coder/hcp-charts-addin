@@ -61,7 +61,10 @@ export function cubeFromBds(ind) {
     const mods = [...d.modalites].sort((a, b) => a.rank - b.rank);
     return { name: d.label.trim(), mods, values: mods.map(m => m.label.trim()), default: (mods.find(m => m.total) || mods[0])?.label.trim() };
   });
-  const pos = dims.map(d => new Map(d.mods.map((m, i) => [String(m.id), i])));
+  // value keys list modalite ids in an order that is not always the dimension
+  // rank: map every id to (dimension, position) instead of assuming the order
+  const where = new Map();
+  dims.forEach((d, di) => d.mods.forEach((m, i) => where.set(String(m.id), [di, i])));
   const parsed = (ind.periods || []).map(p => ({ raw: p, p: parsePeriod(p) })).filter(x => x.p);
   if (!parsed.length) throw new Error("aucune période reconnue");
   parsed.sort((a, b) => a.p.key.localeCompare(b.p.key));
@@ -70,11 +73,19 @@ export function cubeFromBds(ind) {
   const rows = new Map();
   for (const [key, cell] of Object.entries(ind.data || {})) {
     const cut = key.lastIndexOf("_");
-    const ids = key.slice(0, cut).split("."), period = key.slice(cut + 1);
+    const ids = cut < 0 ? [] : key.slice(0, cut).split(".");     // no dimension: key is just the period
+    const period = cut < 0 ? key : key.slice(cut + 1);
     const c = col.get(period);
     if (c === undefined) continue;
-    const d = ids.map((id, k) => pos[k]?.get(id));
-    if (d.length !== dims.length || d.some(x => x === undefined)) continue;
+    if (ids.length !== dims.length) continue;
+    const d = new Array(dims.length);
+    let okKey = true;
+    for (const id of ids) {
+      const w = where.get(id);
+      if (!w || d[w[0]] !== undefined) { okKey = false; break; }
+      d[w[0]] = w[1];
+    }
+    if (!okKey) continue;
     const v = normalizeValue(cell && typeof cell === "object" ? cell.value : cell);
     const rk = d.join(".");
     if (!rows.has(rk)) rows.set(rk, { d, v: new Array(parsed.length).fill(null) });

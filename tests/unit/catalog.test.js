@@ -99,3 +99,26 @@ describe("BDS (bds.hcp.ma) conversion", async () => {
       .toEqual([{ code: "I9", label: "IPC", theme: "Economie", subject: "Prix", subSubject: "IPC" }]);
   });
 });
+
+describe("BDS edge cases", async () => {
+  const { cubeFromBds } = await import("../../scripts/build-bds.js");
+  const { parsePeriod } = await import("../../src/utils/periods.js");
+  it("indicators without dimensions (keys are bare periods)", () => {
+    const c = cubeFromBds({ metaData: { frequency: "AS" }, periods: ["2008", "2007"], dimensions: [],
+      data: { "2007": { value: "647532" }, "2008": { value: "716959" } } });
+    expect(c.dims).toEqual([]);
+    expect(c.rows).toEqual([{ d: [], v: [647532, 716959] }]);
+  });
+  it("value keys in a different order than dimension ranks", () => {
+    const c = cubeFromBds({ metaData: { frequency: "AS" }, periods: ["2017"],
+      dimensions: [{ id: 1, rank: 1, label: "Région", modalites: [{ id: 109, rank: 1, label: "Oriental" }] },
+                   { id: 2, rank: 2, label: "Sexe", modalites: [{ id: 20, rank: 1, label: "Total", total: true }] }],
+      data: { "20.109_2017": { value: "72.7" } } });
+    expect(c.rows).toEqual([{ d: [0, 0], v: [72.7] }]);
+  });
+  it("crop/school years and projection decades", () => {
+    expect(parsePeriod("2014-2015")).toMatchObject({ key: "2014-2015", freq: "annual", year: 2014 });
+    expect(parsePeriod("2040-2050")).toMatchObject({ freq: "multiyear" });
+    expect(parsePeriod("2015-2014")).toBeNull();
+  });
+});
