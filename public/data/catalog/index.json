@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T11:31:37.661Z",
+ "generatedAt": "2026-12-08T13:21:18.715Z",
  "source": "bds.hcp.ma",
  "count": 784,
  "datasets": [
@@ -15867,7 +15867,7 @@
    "freq": "annual",
    "unit": "MILLIONS DE DH",
    "first": "1970",
-   "last": "2024",
+   "last": "2025",
    "dims": [
     {
      "name": "Type de mandat de la poste",
@@ -15876,7 +15876,7 @@
    ],
    "rows": 3,
    "kb": 3,
-   "modified": "2026-04-06T13:47:03.332Z"
+   "modified": "2026-12-07T11:51:52.790Z"
   },
   {
    "id": "data_i708",
@@ -15889,7 +15889,7 @@
    "freq": "annual",
    "unit": "NOMBRE",
    "first": "1970",
-   "last": "2024",
+   "last": "2025",
    "dims": [
     {
      "name": "Établissements postaux",
@@ -15898,7 +15898,7 @@
    ],
    "rows": 5,
    "kb": 3,
-   "modified": "2026-04-07T11:07:07.634Z"
+   "modified": "2026-12-07T12:08:21.168Z"
   },
   {
    "id": "data_i719",
@@ -16060,7 +16060,7 @@
    "freq": "annual",
    "unit": "MILLIERS",
    "first": "1970",
-   "last": "2024",
+   "last": "2025",
    "dims": [
     {
      "name": "Type de mandat de la poste",
@@ -16069,7 +16069,7 @@
    ],
    "rows": 3,
    "kb": 3,
-   "modified": "2026-04-03T12:39:21.771Z"
+   "modified": "2026-12-07T11:30:16.243Z"
   },
   {
    "id": "data_i4403",
@@ -16565,7 +16565,7 @@
    "freq": "annual",
    "unit": "KILOMETRE",
    "first": "1997",
-   "last": "2024",
+   "last": "2025",
    "dims": [
     {
      "name": "Catégorie des routes (Nouvelle classification)",
@@ -16574,7 +16574,7 @@
    ],
    "rows": 4,
    "kb": 2,
-   "modified": "2026-03-25T11:06:39.027Z"
+   "modified": "2026-12-02T13:16:28.372Z"
   },
   {
    "id": "data_i1714",
@@ -17262,11 +17262,11 @@
    "freq": "annual",
    "unit": "NOMBRE",
    "first": "1970",
-   "last": "2024",
+   "last": "2025",
    "dims": [],
    "rows": 1,
    "kb": 2,
-   "modified": "2026-03-25T13:57:51.754Z"
+   "modified": "2026-12-04T11:54:12.278Z"
   },
   {
    "id": "data_i809",

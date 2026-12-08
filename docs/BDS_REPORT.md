@@ -1,6 +1,6 @@
 # Base de données statistiques HCP — 784/784 indicateurs actualisés
 
-Généré le 2026-12-07T11:31:37.677Z · 784 au total dans le catalogue
+Généré le 2026-12-08T13:21:18.718Z · 784 au total dans le catalogue
 
 | | Code | Indicateur | Période | Détail |
 |---|---|---|---|---|
@@ -664,7 +664,7 @@ Généré le 2026-12-07T11:31:37.677Z · 784 au total dans le catalogue
 | ✅ | I208 | Nombre de films visés au cours de l'année | 1970 → 2024 | 4 séries · 3 Ko |
 | ✅ | I207 | Nombre de places de cinéma | 1970 → 2024 | 1 séries · 2 Ko |
 | ✅ | I206 | Nombre de salles de cinéma | 1970 → 2024 | 1 séries · 2 Ko |
-| ✅ | I1725 | Longueur des routes revêtues | 1997 → 2024 | 4 séries · 2 Ko |
+| ✅ | I1725 | Longueur des routes revêtues | 1997 → 2025 | 4 séries · 2 Ko |
 | ✅ | I4209 | Réseau Routier Total | 2010 → 2024 | 5 séries · 1 Ko |
 | ✅ | I1722 | Nombre de voitures de tourisme montées localement  | 1971 → 2013 | 5 séries · 3 Ko |
 | ✅ | I1721 | Nombre de véhicules utilitaires montés localement  | 1971 → 2013 | 11 séries · 4 Ko |
@@ -676,7 +676,7 @@ Généré le 2026-12-07T11:31:37.677Z · 784 au total dans le catalogue
 | ✅ | I830 | Nombre d'entreprises propriétaires de véhicules destinés pour le transport public de marchandises  | 1972 → 1995 | 1 séries · 1 Ko |
 | ✅ | I829 | Nombre de véhicules destinés pour le transport public de marchandises pour toutes les directions | 1972 → 1995 | 1 séries · 1 Ko |
 | ✅ | I827 | Nombre de véhicules autorisés pour le transport public de marchandises dans les villes | 1972 → 1995 | 1 séries · 1 Ko |
-| ✅ | I825 | Nombre total des accidents survenus | 1970 → 2024 | 1 séries · 2 Ko |
+| ✅ | I825 | Nombre total des accidents survenus | 1970 → 2025 | 1 séries · 2 Ko |
 | ✅ | I824 | Nombre d'accidents survenus en agglomération | 1970 → 2024 | 1 séries · 2 Ko |
 | ✅ | I823 | Nombre total de victimes des accidents survenus en agglomération | 1970 → 2024 | 1 séries · 2 Ko |
 | ✅ | I822 | Nombre d'entreprises propriétaires de cars destinés pour le transport public de voyageurs | 1972 → 1995 | 1 séries · 1 Ko |
@@ -734,10 +734,10 @@ Généré le 2026-12-07T11:31:37.677Z · 784 au total dans le catalogue
 | ✅ | I743 | Nombre d'heures de vol réalisées par la flotte de Royal Air Maroc  | 1971 → 2013 | 1 séries · 2 Ko |
 | ✅ | I707 | Nombre de paquets de poste et imprimés | 1970 → 1995 | 6 séries · 2 Ko |
 | ✅ | I706 | Nombre de colis postaux | 1970 → 2024 | 5 séries · 3 Ko |
-| ✅ | I699 | Nombre des mandats | 1970 → 2024 | 3 séries · 3 Ko |
-| ✅ | I698 | Montant des mandats | 1970 → 2024 | 3 séries · 3 Ko |
+| ✅ | I699 | Nombre des mandats | 1970 → 2025 | 3 séries · 3 Ko |
+| ✅ | I698 | Montant des mandats | 1970 → 2025 | 3 séries · 3 Ko |
 | ✅ | I700 | Courrier par avion | 1970 → 1995 | 2 séries · 1 Ko |
-| ✅ | I708 | Nombre d'établissements postaux | 1970 → 2024 | 5 séries · 3 Ko |
+| ✅ | I708 | Nombre d'établissements postaux | 1970 → 2025 | 5 séries · 3 Ko |
 | ✅ | I1341 | Nombre de communications télégraphiques | 1970 → 2009 | 2 séries · 2 Ko |
 | ✅ | I713 | Nombre de communications téléphoniques inter- urbaines | 1970 → 1989 | 1 séries · 1 Ko |
 | ✅ | I722 | Communications radio- téléphoniques maritimes | 1970 → 1980 | 1 séries · 1 Ko |
