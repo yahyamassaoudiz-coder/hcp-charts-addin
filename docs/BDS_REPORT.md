@@ -1,6 +1,6 @@
 # Base de données statistiques HCP — 784/784 indicateurs actualisés
 
-Généré le 2026-12-08T13:21:18.718Z · 784 au total dans le catalogue
+Généré le 2026-12-09T14:49:37.780Z · 784 au total dans le catalogue
 
 | | Code | Indicateur | Période | Détail |
 |---|---|---|---|---|
@@ -715,9 +715,9 @@ Généré le 2026-12-08T13:21:18.718Z · 784 au total dans le catalogue
 | ✅ | I794 | Jauge nette des navires entrés et sortis dans les ports marocains | 1970 → 1984 | 6 séries · 2 Ko |
 | ✅ | I791 | Longueur des quais dans les ports marocains | 1970 → 1981 | 1 séries · 1 Ko |
 | ✅ | I792 | Nombre de grues dans les ports marocains | 1970 → 1981 | 1 séries · 1 Ko |
-| ✅ | I1715 | Autres mouvements non commerciaux des avions | 2004 → 2024 | 18 séries · 3 Ko |
-| ✅ | I1714 | Mouvements des avions | 2004 → 2024 | 18 séries · 3 Ko |
-| ✅ | I1713 | Mouvements des avions commerciaux | 2004 → 2024 | 54 séries · 8 Ko |
+| ✅ | I1713 | Mouvements commerciaux des avions | 2004 → 2025 | 54 séries · 9 Ko |
+| ✅ | I1715 | Autres mouvements non commerciaux des avions | 2004 → 2025 | 18 séries · 3 Ko |
+| ✅ | I1714 | Mouvements des avions | 2004 → 2025 | 18 séries · 3 Ko |
 | ✅ | I1712 | Nombre de voyageurs | 2004 → 2024 | 18 séries · 4 Ko |
 | ✅ | I1711 | Nombre de voyageurs (Trafic commercial) | 2004 → 2024 | 72 séries · 12 Ko |
 | ✅ | I1710 | Nombre de voyageurs (trafic non commercial) | 2004 → 2024 | 18 séries · 3 Ko |

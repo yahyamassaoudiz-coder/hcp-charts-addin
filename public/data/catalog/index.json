@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T13:21:18.715Z",
+ "generatedAt": "2026-12-09T14:49:37.778Z",
  "source": "bds.hcp.ma",
  "count": 784,
  "datasets": [
@@ -16327,7 +16327,7 @@
    "freq": "annual",
    "unit": "NOMBRE",
    "first": "2004",
-   "last": "2024",
+   "last": "2025",
    "dims": [
     {
      "name": "Aéroport",
@@ -16336,7 +16336,7 @@
    ],
    "rows": 18,
    "kb": 3,
-   "modified": "2026-03-30T16:02:49.601Z"
+   "modified": "2026-12-08T15:49:47.086Z"
   },
   {
    "id": "data_i826",
@@ -16577,31 +16577,9 @@
    "modified": "2026-12-02T13:16:28.372Z"
   },
   {
-   "id": "data_i1714",
-   "code": "I1714",
-   "title": "Mouvements des avions",
-   "theme": "Transport & T.I.C",
-   "subject": "Transport",
-   "subSubject": "Transport aérien",
-   "keywords": "",
-   "freq": "annual",
-   "unit": "NOMBRE",
-   "first": "2004",
-   "last": "2024",
-   "dims": [
-    {
-     "name": "Aéroport",
-     "count": 18
-    }
-   ],
-   "rows": 18,
-   "kb": 3,
-   "modified": "2026-03-31T10:36:28.550Z"
-  },
-  {
    "id": "data_i1713",
    "code": "I1713",
-   "title": "Mouvements des avions commerciaux",
+   "title": "Mouvements commerciaux des avions",
    "theme": "Transport & T.I.C",
    "subject": "Transport",
    "subSubject": "Transport aérien",
@@ -16609,7 +16587,7 @@
    "freq": "annual",
    "unit": "NOMBRE",
    "first": "2004",
-   "last": "2024",
+   "last": "2025",
    "dims": [
     {
      "name": "Aéroport",
@@ -16621,8 +16599,30 @@
     }
    ],
    "rows": 54,
-   "kb": 8,
-   "modified": "2026-06-10T11:43:50.387Z"
+   "kb": 9,
+   "modified": "2026-12-08T17:18:45.863Z"
+  },
+  {
+   "id": "data_i1714",
+   "code": "I1714",
+   "title": "Mouvements des avions",
+   "theme": "Transport & T.I.C",
+   "subject": "Transport",
+   "subSubject": "Transport aérien",
+   "keywords": "",
+   "freq": "annual",
+   "unit": "NOMBRE",
+   "first": "2004",
+   "last": "2025",
+   "dims": [
+    {
+     "name": "Aéroport",
+     "count": 18
+    }
+   ],
+   "rows": 18,
+   "kb": 3,
+   "modified": "2026-12-08T16:29:11.461Z"
   },
   {
    "id": "data_i824",
