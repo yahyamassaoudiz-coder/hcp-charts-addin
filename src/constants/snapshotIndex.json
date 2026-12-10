@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-09T14:49:39.000Z",
+  "generatedAt": "2026-12-10T17:00:32.530Z",
   "ckanBase": "https://data.gov.ma/data/api/3/action",
   "indicators": {
     "taux_chomage": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 99,
       "years": "2015–2025",
       "stale": false,
@@ -12,7 +12,7 @@
     },
     "taux_emploi": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 3,
       "years": "2012–2025",
       "stale": false,
@@ -20,7 +20,7 @@
     },
     "population_active": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 14,
       "years": "2011–2025",
       "stale": false,
@@ -28,7 +28,7 @@
     },
     "chomage_urbain": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 99,
       "years": "2015–2025",
       "stale": false,
@@ -36,7 +36,7 @@
     },
     "chomage_rural": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 99,
       "years": "2015–2025",
       "stale": false,
@@ -44,7 +44,7 @@
     },
     "chomage_jeunes": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 45,
       "years": "2014–2025",
       "stale": false,
@@ -52,7 +52,7 @@
     },
     "population_totale": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 66,
       "years": "1960–2025",
       "stale": false,
@@ -60,7 +60,7 @@
     },
     "natalite": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 65,
       "years": "1960–2024",
       "stale": false,
@@ -68,7 +68,7 @@
     },
     "mortalite": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 65,
       "years": "1960–2024",
       "stale": false,
@@ -76,7 +76,7 @@
     },
     "esperance_vie": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 65,
       "years": "1960–2024",
       "stale": false,
@@ -84,7 +84,7 @@
     },
     "urbanisation": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 66,
       "years": "1960–2025",
       "stale": false,
@@ -92,7 +92,7 @@
     },
     "pib": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 19,
       "years": "2014–2025",
       "stale": false,
@@ -100,7 +100,7 @@
     },
     "croissance_pib": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 19,
       "years": "2015–2025",
       "stale": false,
@@ -108,16 +108,15 @@
     },
     "pib_habitant": {
       "ok": true,
-      "fetchedAt": "2026-12-08T13:21:22.806Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 66,
       "years": "1960–2025",
-      "stale": true,
-      "source": "Banque mondiale (WDI)",
-      "lastError": "Banque mondiale 502"
+      "stale": false,
+      "source": "Banque mondiale (WDI)"
     },
     "investissement_pib": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 12,
       "years": "2014–2025",
       "stale": false,
@@ -125,7 +124,7 @@
     },
     "ipc": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 2744,
       "years": "2017–2025",
       "stale": false,
@@ -133,7 +132,7 @@
     },
     "inflation": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 2744,
       "years": "2018–2025",
       "stale": false,
@@ -141,7 +140,7 @@
     },
     "inflation_alimentaire": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 2744,
       "years": "2018–2025",
       "stale": false,
@@ -149,16 +148,15 @@
     },
     "scolarisation_primaire": {
       "ok": true,
-      "fetchedAt": "2026-12-08T13:21:22.806Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 46,
       "years": "1971–2018",
-      "stale": true,
-      "source": "Banque mondiale (WDI)",
-      "lastError": "Banque mondiale 502"
+      "stale": false,
+      "source": "Banque mondiale (WDI)"
     },
     "medecins": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 19,
       "years": "1960–2021",
       "stale": false,
@@ -166,7 +164,7 @@
     },
     "couverture_medicale": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 3,
       "years": "2011–2025",
       "stale": false,
@@ -174,7 +172,7 @@
     },
     "mortalite_infantile": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 65,
       "years": "1960–2024",
       "stale": false,
@@ -182,7 +180,7 @@
     },
     "production_cerealiere": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 64,
       "years": "1961–2024",
       "stale": false,
@@ -190,7 +188,7 @@
     },
     "exportations_agricoles": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 30,
       "years": "2014–2025",
       "stale": false,
@@ -198,7 +196,7 @@
     },
     "exportations": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 30,
       "years": "2014–2025",
       "stale": false,
@@ -206,7 +204,7 @@
     },
     "importations": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 30,
       "years": "2014–2025",
       "stale": false,
@@ -214,7 +212,7 @@
     },
     "ide": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 56,
       "years": "1970–2025",
       "stale": false,
@@ -222,7 +220,7 @@
     },
     "solde_commercial": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 12,
       "years": "2014–2025",
       "stale": false,
@@ -230,7 +228,7 @@
     },
     "taux_couverture": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 12,
       "years": "2014–2025",
       "stale": false,
@@ -238,7 +236,7 @@
     },
     "ouverture": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 12,
       "years": "2014–2025",
       "stale": false,
@@ -246,7 +244,7 @@
     },
     "part_agriculture_pib": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 12,
       "years": "2014–2025",
       "stale": false,
@@ -254,7 +252,7 @@
     },
     "part_industrie_pib": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 12,
       "years": "2014–2025",
       "stale": false,
@@ -262,7 +260,7 @@
     },
     "part_tertiaire_pib": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 12,
       "years": "2014–2025",
       "stale": false,
@@ -270,7 +268,7 @@
     },
     "productivite_travail": {
       "ok": true,
-      "fetchedAt": "2026-12-09T14:49:39.000Z",
+      "fetchedAt": "2026-12-10T17:00:32.530Z",
       "rows": 12,
       "years": "2014–2025",
       "stale": false,

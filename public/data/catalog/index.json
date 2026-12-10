@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-09T14:49:37.778Z",
+ "generatedAt": "2026-12-10T17:00:27.747Z",
  "source": "bds.hcp.ma",
- "count": 784,
+ "count": 805,
  "datasets": [
   {
    "id": "data_i4381",
@@ -13924,6 +13924,50 @@
    "modified": "2026-07-02T10:23:39.760Z"
   },
   {
+   "id": "data_imt_emo_mo_2",
+   "code": "IMT_EMO_MO_2",
+   "title": "Main-d'œuvre par milieu de résidence (Milliers)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Main-d'œuvre",
+   "keywords": "",
+   "freq": "quarterly",
+   "unit": "milliers",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 1,
+   "modified": "2026-12-03T12:25:52.636Z"
+  },
+  {
+   "id": "data_imt_emo_su_1",
+   "code": "IMT_EMO_SU_1",
+   "title": "Main-d'œuvre sous utilisée par milieu de résidence (Milliers)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Sous-utilisation de la main-d'œuvre",
+   "keywords": "",
+   "freq": "quarterly",
+   "unit": "milliers",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 1,
+   "modified": "2026-12-09T10:51:56.573Z"
+  },
+  {
    "id": "data_i45",
    "code": "I45",
    "title": "Part de la population active en chômage",
@@ -13952,6 +13996,72 @@
    "rows": 36,
    "kb": 7,
    "modified": "2026-04-08T13:39:26.899Z"
+  },
+  {
+   "id": "data_imt_emo_su_6",
+   "code": "IMT_EMO_SU_6",
+   "title": "Population au chômage strict par milieu de résidence (Milliers)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Sous-utilisation de la main-d'œuvre",
+   "keywords": "chomeurs",
+   "freq": "quarterly",
+   "unit": "milliers",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 1,
+   "modified": "2026-12-09T11:36:11.234Z"
+  },
+  {
+   "id": "data_imt_emo_mo_1",
+   "code": "IMT_EMO_MO_1",
+   "title": "Population en âge de travailler (15 ans et plus) par milieu de résidence (Milliers)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Main-d'œuvre",
+   "keywords": "",
+   "freq": "quarterly",
+   "unit": "milliers",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 1,
+   "modified": "2026-12-03T12:22:19.372Z"
+  },
+  {
+   "id": "data_imt_emo_emp_1",
+   "code": "IMT_EMO_EMP_1",
+   "title": "Population en emploi contre revenu par milieu de résidence (Milliers)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Emploi contre revenu",
+   "keywords": "",
+   "freq": "quarterly",
+   "unit": "milliers",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 1,
+   "modified": "2026-12-07T10:43:10.057Z"
   },
   {
    "id": "data_i2861",
@@ -13998,6 +14108,32 @@
    "modified": "2026-05-04T09:22:33.979Z"
   },
   {
+   "id": "data_imt_emo_emp_6",
+   "code": "IMT_EMO_EMP_6",
+   "title": "Secteur d'activité de la population en emploi contre revenu par milieu de résidence (%)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Emploi contre revenu",
+   "keywords": "",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Secteur d'activité",
+     "count": 6
+    }
+   ],
+   "rows": 18,
+   "kb": 1,
+   "modified": "2026-12-07T11:19:33.609Z"
+  },
+  {
    "id": "data_i2863",
    "code": "I2863",
    "title": "Structure des actifs occupés",
@@ -14040,6 +14176,84 @@
    "rows": 5,
    "kb": 1,
    "modified": "2026-04-08T14:10:56.631Z"
+  },
+  {
+   "id": "data_imt_emo_su_4",
+   "code": "IMT_EMO_SU_4",
+   "title": "Taux composite de la sous-utilisation de la main-d'œuvre par âge et par milieu de résidence (%)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Sous-utilisation de la main-d'œuvre",
+   "keywords": "",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Âge",
+     "count": 5
+    }
+   ],
+   "rows": 15,
+   "kb": 1,
+   "modified": "2026-12-09T11:13:47.112Z"
+  },
+  {
+   "id": "data_imt_emo_su_5",
+   "code": "IMT_EMO_SU_5",
+   "title": "Taux composite de la sous-utilisation de la main-d'œuvre par diplôme et par milieu de résidence (%)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Sous-utilisation de la main-d'œuvre",
+   "keywords": "",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Diplôme",
+     "count": 5
+    }
+   ],
+   "rows": 15,
+   "kb": 1,
+   "modified": "2026-12-09T11:23:09.796Z"
+  },
+  {
+   "id": "data_imt_emo_su_3",
+   "code": "IMT_EMO_SU_3",
+   "title": "Taux composite de la sous-utilisation de la main-d'œuvre par sexe et par milieu de résidence (%)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Sous-utilisation de la main-d'œuvre",
+   "keywords": "",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 9,
+   "kb": 1,
+   "modified": "2026-12-09T11:05:18.040Z"
   },
   {
    "id": "data_imt20",
@@ -14196,6 +14410,84 @@
    "rows": 15,
    "kb": 4,
    "modified": "2026-04-09T08:53:12.721Z"
+  },
+  {
+   "id": "data_imt_emo_emp_4",
+   "code": "IMT_EMO_EMP_4",
+   "title": "Taux d'emploi contre revenu par âge et par milieu de résidence (%)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Emploi contre revenu",
+   "keywords": "",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Âge",
+     "count": 5
+    }
+   ],
+   "rows": 15,
+   "kb": 1,
+   "modified": "2026-12-07T10:59:45.477Z"
+  },
+  {
+   "id": "data_imt_emo_emp_5",
+   "code": "IMT_EMO_EMP_5",
+   "title": "Taux d'emploi contre revenu par diplôme et par milieu de résidence (%)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Emploi contre revenu",
+   "keywords": "",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Diplôme",
+     "count": 5
+    }
+   ],
+   "rows": 15,
+   "kb": 1,
+   "modified": "2026-12-07T11:06:51.276Z"
+  },
+  {
+   "id": "data_imt_emo_emp_3",
+   "code": "IMT_EMO_EMP_3",
+   "title": "Taux d'emploi contre revenu par sexe et par milieu de résidence (%)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Emploi contre revenu",
+   "keywords": "",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 9,
+   "kb": 1,
+   "modified": "2026-12-07T10:54:58.475Z"
   },
   {
    "id": "data_i1465",
@@ -14544,6 +14836,84 @@
    "modified": "2026-03-25T08:24:37.460Z"
   },
   {
+   "id": "data_imt_emo_su_11",
+   "code": "IMT_EMO_SU_11",
+   "title": "Taux de chômage strict par âge et par milieu de résidence (%)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Sous-utilisation de la main-d'œuvre",
+   "keywords": "chomeurs",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Âge",
+     "count": 5
+    }
+   ],
+   "rows": 15,
+   "kb": 1,
+   "modified": "2026-12-09T12:16:07.307Z"
+  },
+  {
+   "id": "data_imt_emo_su_12",
+   "code": "IMT_EMO_SU_12",
+   "title": "Taux de chômage strict par diplôme et par milieu de résidence (%)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Sous-utilisation de la main-d'œuvre",
+   "keywords": "chomeurs",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Diplôme",
+     "count": 5
+    }
+   ],
+   "rows": 15,
+   "kb": 1,
+   "modified": "2026-12-09T12:21:13.533Z"
+  },
+  {
+   "id": "data_imt_emo_su_10",
+   "code": "IMT_EMO_SU_10",
+   "title": "Taux de chômage strict par sexe et par milieu de résidence (%)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Sous-utilisation de la main-d'œuvre",
+   "keywords": "chomeurs",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 9,
+   "kb": 1,
+   "modified": "2026-12-09T12:11:17.509Z"
+  },
+  {
    "id": "data_i2865",
    "code": "I2865",
    "title": "Taux de couverture des travailleurs salariés de 15 ans et plus par une assurance maladie liée à leur emploi",
@@ -14564,6 +14934,150 @@
    "rows": 3,
    "kb": 1,
    "modified": "2026-04-08T14:17:40.254Z"
+  },
+  {
+   "id": "data_imt_emo_mo_3",
+   "code": "IMT_EMO_MO_3",
+   "title": "Taux de féminité de la main-d'œuvre par milieu de résidence (%)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Main-d'œuvre",
+   "keywords": "",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 1,
+   "modified": "2026-12-03T12:33:28.313Z"
+  },
+  {
+   "id": "data_imt_emo_su_7",
+   "code": "IMT_EMO_SU_7",
+   "title": "Taux de féminité de la population au chômage strict par milieu de résidence (%)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Sous-utilisation de la main-d'œuvre",
+   "keywords": "chomeurs",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 1,
+   "modified": "2026-12-09T12:00:58.865Z"
+  },
+  {
+   "id": "data_imt_emo_emp_2",
+   "code": "IMT_EMO_EMP_2",
+   "title": "Taux de féminité de la population en emploi contre revenu par milieu de résidence (%)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Emploi contre revenu",
+   "keywords": "",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 1,
+   "modified": "2026-12-07T10:48:16.706Z"
+  },
+  {
+   "id": "data_imt_emo_mo_5",
+   "code": "IMT_EMO_MO_5",
+   "title": "Taux de participation à la main-d'œuvre par âge et par milieu de résidence (%)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Main-d'œuvre",
+   "keywords": "",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Âge",
+     "count": 5
+    }
+   ],
+   "rows": 15,
+   "kb": 1,
+   "modified": "2026-12-03T12:49:45.453Z"
+  },
+  {
+   "id": "data_imt_emo_mo_6",
+   "code": "IMT_EMO_MO_6",
+   "title": "Taux de participation à la main-d'œuvre par diplôme et par milieu de résidence (%)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Main-d'œuvre",
+   "keywords": "",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Diplôme",
+     "count": 5
+    }
+   ],
+   "rows": 15,
+   "kb": 1,
+   "modified": "2026-12-03T12:57:21.373Z"
+  },
+  {
+   "id": "data_imt_emo_mo_4",
+   "code": "IMT_EMO_MO_4",
+   "title": "Taux de participation à la main-d'œuvre par sexe et par milieu de résidence (%)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Main-d'œuvre",
+   "keywords": "",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 9,
+   "kb": 1,
+   "modified": "2026-12-03T12:43:31.304Z"
   },
   {
    "id": "data_i40",

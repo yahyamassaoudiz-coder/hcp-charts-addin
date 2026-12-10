@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T14:49:39.000Z",
+  "generatedAt": "2026-12-10T17:00:32.530Z",
   "total": 36,
   "available": 34,
   "indicators": [
@@ -166,7 +166,7 @@
       "national": true,
       "pendingReview": false,
       "ok": true,
-      "stale": true,
+      "stale": false,
       "years": "1960–2025",
       "source": "Banque mondiale (WDI)",
       "unavailable": false
@@ -226,7 +226,7 @@
       "national": true,
       "pendingReview": false,
       "ok": true,
-      "stale": true,
+      "stale": false,
       "years": "1971–2018",
       "source": "Banque mondiale (WDI)",
       "unavailable": false

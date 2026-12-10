@@ -1,6 +1,6 @@
-# Base de données statistiques HCP — 784/784 indicateurs actualisés
+# Base de données statistiques HCP — 805/805 indicateurs actualisés
 
-Généré le 2026-12-09T14:49:37.780Z · 784 au total dans le catalogue
+Généré le 2026-12-10T17:00:27.750Z · 805 au total dans le catalogue
 
 | | Code | Indicateur | Période | Détail |
 |---|---|---|---|---|
@@ -756,6 +756,27 @@ Généré le 2026-12-09T14:49:37.780Z · 784 au total dans le catalogue
 | ✅ | I677 | Nombre d'abonnés aux réseaux de transmission de données X.25 | 1997 → 2013 | 1 séries · 1 Ko |
 | ✅ | I4403 | Accès à internet par sexe | 2016 → 2024 | 2 séries · 1 Ko |
 | ✅ | I4383 | Acces à l'internet par groupe d'âge | 2019 → 2024 | 9 séries · 1 Ko |
+| ✅ | IMT_EMO_MO_1 | Population en âge de travailler (15 ans et plus) par milieu de résidence (Milliers) | T1 2026 → T3 2026 | 3 séries · 1 Ko |
+| ✅ | IMT_EMO_MO_2 | Main-d'œuvre par milieu de résidence (Milliers) | T1 2026 → T3 2026 | 3 séries · 1 Ko |
+| ✅ | IMT_EMO_MO_3 | Taux de féminité de la main-d'œuvre par milieu de résidence (%) | T1 2026 → T3 2026 | 3 séries · 1 Ko |
+| ✅ | IMT_EMO_MO_4 | Taux de participation à la main-d'œuvre par sexe et par milieu de résidence (%) | T1 2026 → T3 2026 | 9 séries · 1 Ko |
+| ✅ | IMT_EMO_MO_5 | Taux de participation à la main-d'œuvre par âge et par milieu de résidence (%) | T1 2026 → T3 2026 | 15 séries · 1 Ko |
+| ✅ | IMT_EMO_MO_6 | Taux de participation à la main-d'œuvre par diplôme et par milieu de résidence (%) | T1 2026 → T3 2026 | 15 séries · 1 Ko |
+| ✅ | IMT_EMO_EMP_1 | Population en emploi contre revenu par milieu de résidence (Milliers) | T1 2026 → T3 2026 | 3 séries · 1 Ko |
+| ✅ | IMT_EMO_EMP_2 | Taux de féminité de la population en emploi contre revenu par milieu de résidence (%) | T1 2026 → T3 2026 | 3 séries · 1 Ko |
+| ✅ | IMT_EMO_EMP_3 | Taux d'emploi contre revenu par sexe et par milieu de résidence (%) | T1 2026 → T3 2026 | 9 séries · 1 Ko |
+| ✅ | IMT_EMO_EMP_4 | Taux d'emploi contre revenu par âge et par milieu de résidence (%) | T1 2026 → T3 2026 | 15 séries · 1 Ko |
+| ✅ | IMT_EMO_EMP_5 | Taux d'emploi contre revenu par diplôme et par milieu de résidence (%) | T1 2026 → T3 2026 | 15 séries · 1 Ko |
+| ✅ | IMT_EMO_EMP_6 | Secteur d'activité de la population en emploi contre revenu par milieu de résidence (%) | T1 2026 → T3 2026 | 18 séries · 1 Ko |
+| ✅ | IMT_EMO_SU_1 | Main-d'œuvre sous utilisée par milieu de résidence (Milliers) | T1 2026 → T3 2026 | 3 séries · 1 Ko |
+| ✅ | IMT_EMO_SU_3 | Taux composite de la sous-utilisation de la main-d'œuvre par sexe et par milieu de résidence (%) | T1 2026 → T3 2026 | 9 séries · 1 Ko |
+| ✅ | IMT_EMO_SU_4 | Taux composite de la sous-utilisation de la main-d'œuvre par âge et par milieu de résidence (%) | T1 2026 → T3 2026 | 15 séries · 1 Ko |
+| ✅ | IMT_EMO_SU_5 | Taux composite de la sous-utilisation de la main-d'œuvre par diplôme et par milieu de résidence (%) | T1 2026 → T3 2026 | 15 séries · 1 Ko |
+| ✅ | IMT_EMO_SU_6 | Population au chômage strict par milieu de résidence (Milliers) | T1 2026 → T3 2026 | 3 séries · 1 Ko |
+| ✅ | IMT_EMO_SU_7 | Taux de féminité de la population au chômage strict par milieu de résidence (%) | T1 2026 → T3 2026 | 3 séries · 1 Ko |
+| ✅ | IMT_EMO_SU_10 | Taux de chômage strict par sexe et par milieu de résidence (%) | T1 2026 → T3 2026 | 9 séries · 1 Ko |
+| ✅ | IMT_EMO_SU_11 | Taux de chômage strict par âge et par milieu de résidence (%) | T1 2026 → T3 2026 | 15 séries · 1 Ko |
+| ✅ | IMT_EMO_SU_12 | Taux de chômage strict par diplôme et par milieu de résidence (%) | T1 2026 → T3 2026 | 15 séries · 1 Ko |
 | ✅ | I4002 | Taux de chômage selon le Milieu, les diplômes | 2020 → 2025 | 21 séries · 2 Ko |
 | ✅ | I4001 | Taux de chômage selon le Milieu, le sexe et le groupe d'âges | 2014 → 2025 | 45 séries · 4 Ko |
 | ✅ | I1462 | Taux de chômage selon le Milieu, le sexe et les régions | 1977 → 2014 | 135 séries · 28 Ko |
@@ -776,9 +797,9 @@ Généré le 2026-12-09T14:49:37.780Z · 784 au total dans le catalogue
 | ✅ | I2864 | Structure des actifs occupés selon le status professionnel | 2011 → 2025 | 5 séries · 1 Ko |
 | ✅ | I2865 | Taux de couverture des travailleurs salariés de 15 ans et plus par une assurance maladie liée à leur emploi | 2011 → 2025 | 3 séries · 1 Ko |
 | ✅ | I2866 | Actifs occupés de 15 ans et plus occupant des emplois non rémunérés | 2011 → 2025 | 3 séries · 1 Ko |
-| ✅ | IMT20 | Taux d'activité par sexe et région | 2017 → 2024 | 33 séries · 3 Ko |
 | ✅ | I2867 | Effectif des actifs occupés ayant un emploi rémunéré  | 2011 → 2025 | 3 séries · 1 Ko |
 | ✅ | I4246 | Taux d'activité selon les tranches d'âge et sexe R_3228 | 1999 → 2025 | 15 séries · 4 Ko |
+| ✅ | IMT20 | Taux d'activité par sexe et région | 2017 → 2024 | 33 séries · 3 Ko |
 | ✅ | I4003 | La population active occupée selon le sexe et la profession | 2018 → 2025 | 30 séries · 3 Ko |
 | ✅ | IMT_TXACT_02 | Taux d'activité selon les Provinces/Préfectures et le Milieu | 2017 → 2025 | 212 séries · 15 Ko |
 | ✅ | I4241 | Taux d'activité selon les tranches d'âge et le Milieu | 1999 → 2025 | 15 séries · 3 Ko |
