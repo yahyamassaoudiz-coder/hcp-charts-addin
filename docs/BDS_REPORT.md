@@ -1,6 +1,6 @@
-# Base de données statistiques HCP — 805/805 indicateurs actualisés
+# Base de données statistiques HCP — 815/815 indicateurs actualisés
 
-Généré le 2026-12-10T17:00:27.750Z · 805 au total dans le catalogue
+Généré le 2026-12-11T18:08:22.746Z · 815 au total dans le catalogue
 
 | | Code | Indicateur | Période | Détail |
 |---|---|---|---|---|
@@ -716,9 +716,9 @@ Généré le 2026-12-10T17:00:27.750Z · 805 au total dans le catalogue
 | ✅ | I791 | Longueur des quais dans les ports marocains | 1970 → 1981 | 1 séries · 1 Ko |
 | ✅ | I792 | Nombre de grues dans les ports marocains | 1970 → 1981 | 1 séries · 1 Ko |
 | ✅ | I1713 | Mouvements commerciaux des avions | 2004 → 2025 | 54 séries · 9 Ko |
-| ✅ | I1715 | Autres mouvements non commerciaux des avions | 2004 → 2025 | 18 séries · 3 Ko |
-| ✅ | I1714 | Mouvements des avions | 2004 → 2025 | 18 séries · 3 Ko |
-| ✅ | I1712 | Nombre de voyageurs | 2004 → 2024 | 18 séries · 4 Ko |
+| ✅ | I1715 | mouvements non commerciaux des avions | 2004 → 2025 | 18 séries · 3 Ko |
+| ✅ | I1714 | Total des Mouvements des avions | 2004 → 2025 | 18 séries · 3 Ko |
+| ✅ | I1712 | Nombre de voyageurs | 2004 → 2025 | 18 séries · 4 Ko |
 | ✅ | I1711 | Nombre de voyageurs (Trafic commercial) | 2004 → 2024 | 72 séries · 12 Ko |
 | ✅ | I1710 | Nombre de voyageurs (trafic non commercial) | 2004 → 2024 | 18 séries · 3 Ko |
 | ✅ | I750 | Passagers-kilomètres réalisés par la flotte de Royal Air Maroc | 1970 → 2013 | 1 séries · 2 Ko |
@@ -727,7 +727,7 @@ Généré le 2026-12-10T17:00:27.750Z · 805 au total dans le catalogue
 | ✅ | I744 | Nombre de kilomètres parcourus par la flotte de Royal Air Maroc | 1970 → 2013 | 1 séries · 2 Ko |
 | ✅ | I747 | Tonnage de courrier et de poste transporté par la flotte de Royal Air Maroc | 1970 → 2013 | 1 séries · 2 Ko |
 | ✅ | I746 | Tonnage de frêt et de bagages transporté par la flotte de Royal Air Maroc | 1970 → 2013 | 1 séries · 2 Ko |
-| ✅ | I738 | Tonnage du fret aérien | 2005 → 2024 | 16 séries · 3 Ko |
+| ✅ | I738 | Tonnage du fret aérien | 2005 → 2025 | 17 séries · 3 Ko |
 | ✅ | I754 | Coefficient d'exploitation des avions de la flotte de Royal Air Maroc | 1970 → 2013 | 1 séries · 2 Ko |
 | ✅ | I753 | Coefficient d'occupation des sièges de la flotte de Royal Air Maroc | 1970 → 2013 | 1 séries · 2 Ko |
 | ✅ | I745 | Nombre de passagers transportés par la flotte de Royal Air Maroc | 1970 → 2013 | 1 séries · 2 Ko |
@@ -777,6 +777,16 @@ Généré le 2026-12-10T17:00:27.750Z · 805 au total dans le catalogue
 | ✅ | IMT_EMO_SU_10 | Taux de chômage strict par sexe et par milieu de résidence (%) | T1 2026 → T3 2026 | 9 séries · 1 Ko |
 | ✅ | IMT_EMO_SU_11 | Taux de chômage strict par âge et par milieu de résidence (%) | T1 2026 → T3 2026 | 15 séries · 1 Ko |
 | ✅ | IMT_EMO_SU_12 | Taux de chômage strict par diplôme et par milieu de résidence (%) | T1 2026 → T3 2026 | 15 séries · 1 Ko |
+| ✅ | IMT_EMO_SU_13 | Main-d'œuvre potentielle par milieu de résidence (Milliers) | T1 2026 → T3 2026 | 3 séries · 1 Ko |
+| ✅ | IMT_EMO_SU_14 | Taux de féminité de la main-d'œuvre potentielle par milieu de résidence (%) | T1 2026 → T3 2026 | 3 séries · 1 Ko |
+| ✅ | IMT_EMO_SU_15 | Part de la main-d'œuvre potentielle dans la population hors main-d'œuvre par milieu de résidence (%) | T1 2026 → T3 2026 | 3 séries · 1 Ko |
+| ✅ | IMT_EMO_SU_16 | Taux combiné du chômage strict et de la main-d'œuvre potentielle par sexe et par milieu de résidence (%) | T1 2026 → T3 2026 | 9 séries · 1 Ko |
+| ✅ | IMT_EMO_SU_17 | Taux combiné du chômage strict et de la main-d'œuvre potentielle par âge et par milieu de résidence (%) | T1 2026 → T3 2026 | 15 séries · 1 Ko |
+| ✅ | IMT_EMO_SU_18 | Taux combiné du chômage strict et de la main-d'œuvre potentielle par diplôme et par milieu de résidence (%) | T1 2026 → T3 2026 | 15 séries · 1 Ko |
+| ✅ | IMT_EMO_SU_19 | Population en emploi contre revenu en sous-emploi lié à la durée de travail par milieu de résidence  (Milliers) | T1 2026 → T3 2026 | 3 séries · 1 Ko |
+| ✅ | IMT_EMO_SU_21 | Taux combiné du chômage strict et du sous-emploi lié à la durée de travail par sexe et par milieu de résidence (%) | T1 2026 → T3 2026 | 9 séries · 1 Ko |
+| ✅ | IMT_EMO_SU_22 | Taux combiné du chômage strict et du sous-emploi lié à la durée de travail par âge et par milieu de résidence (%) | T1 2026 → T3 2026 | 15 séries · 1 Ko |
+| ✅ | IMT_EMO_SU_23 | Taux combiné du chômage strict et du sous-emploi lié à la durée de travail par diplôme et par milieu de résidence (%) | T1 2026 → T3 2026 | 15 séries · 1 Ko |
 | ✅ | I4002 | Taux de chômage selon le Milieu, les diplômes | 2020 → 2025 | 21 séries · 2 Ko |
 | ✅ | I4001 | Taux de chômage selon le Milieu, le sexe et le groupe d'âges | 2014 → 2025 | 45 séries · 4 Ko |
 | ✅ | I1462 | Taux de chômage selon le Milieu, le sexe et les régions | 1977 → 2014 | 135 séries · 28 Ko |

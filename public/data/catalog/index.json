@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-10T17:00:27.747Z",
+ "generatedAt": "2026-12-11T18:08:22.744Z",
  "source": "bds.hcp.ma",
- "count": 805,
+ "count": 815,
  "datasets": [
   {
    "id": "data_i4381",
@@ -13946,6 +13946,28 @@
    "modified": "2026-12-03T12:25:52.636Z"
   },
   {
+   "id": "data_imt_emo_su_13",
+   "code": "IMT_EMO_SU_13",
+   "title": "Main-d'œuvre potentielle par milieu de résidence (Milliers)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Sous-utilisation de la main-d'œuvre",
+   "keywords": "",
+   "freq": "quarterly",
+   "unit": "milliers",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 1,
+   "modified": "2026-12-09T14:06:12.015Z"
+  },
+  {
    "id": "data_imt_emo_su_1",
    "code": "IMT_EMO_SU_1",
    "title": "Main-d'œuvre sous utilisée par milieu de résidence (Milliers)",
@@ -13966,6 +13988,28 @@
    "rows": 3,
    "kb": 1,
    "modified": "2026-12-09T10:51:56.573Z"
+  },
+  {
+   "id": "data_imt_emo_su_15",
+   "code": "IMT_EMO_SU_15",
+   "title": "Part de la main-d'œuvre potentielle dans la population hors main-d'œuvre par milieu de résidence (%)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Sous-utilisation de la main-d'œuvre",
+   "keywords": "",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 1,
+   "modified": "2026-12-09T14:17:52.925Z"
   },
   {
    "id": "data_i45",
@@ -14040,6 +14084,28 @@
    "rows": 3,
    "kb": 1,
    "modified": "2026-12-03T12:22:19.372Z"
+  },
+  {
+   "id": "data_imt_emo_su_19",
+   "code": "IMT_EMO_SU_19",
+   "title": "Population en emploi contre revenu en sous-emploi lié à la durée de travail par milieu de résidence  (Milliers)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Sous-utilisation de la main-d'œuvre",
+   "keywords": "",
+   "freq": "quarterly",
+   "unit": "milliers",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 1,
+   "modified": "2026-12-10T10:54:44.712Z"
   },
   {
    "id": "data_imt_emo_emp_1",
@@ -14176,6 +14242,162 @@
    "rows": 5,
    "kb": 1,
    "modified": "2026-04-08T14:10:56.631Z"
+  },
+  {
+   "id": "data_imt_emo_su_17",
+   "code": "IMT_EMO_SU_17",
+   "title": "Taux combiné du chômage strict et de la main-d'œuvre potentielle par âge et par milieu de résidence (%)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Sous-utilisation de la main-d'œuvre",
+   "keywords": "chomeurs",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Âge",
+     "count": 5
+    }
+   ],
+   "rows": 15,
+   "kb": 1,
+   "modified": "2026-12-09T14:27:55.451Z"
+  },
+  {
+   "id": "data_imt_emo_su_18",
+   "code": "IMT_EMO_SU_18",
+   "title": "Taux combiné du chômage strict et de la main-d'œuvre potentielle par diplôme et par milieu de résidence (%)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Sous-utilisation de la main-d'œuvre",
+   "keywords": "chomeurs",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Diplôme",
+     "count": 5
+    }
+   ],
+   "rows": 15,
+   "kb": 1,
+   "modified": "2026-12-09T14:32:13.520Z"
+  },
+  {
+   "id": "data_imt_emo_su_16",
+   "code": "IMT_EMO_SU_16",
+   "title": "Taux combiné du chômage strict et de la main-d'œuvre potentielle par sexe et par milieu de résidence (%)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Sous-utilisation de la main-d'œuvre",
+   "keywords": "chomeurs",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 9,
+   "kb": 1,
+   "modified": "2026-12-09T14:22:51.698Z"
+  },
+  {
+   "id": "data_imt_emo_su_22",
+   "code": "IMT_EMO_SU_22",
+   "title": "Taux combiné du chômage strict et du sous-emploi lié à la durée de travail par âge et par milieu de résidence (%)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Sous-utilisation de la main-d'œuvre",
+   "keywords": "chomeurs",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Âge",
+     "count": 5
+    }
+   ],
+   "rows": 15,
+   "kb": 1,
+   "modified": "2026-12-10T11:16:34.529Z"
+  },
+  {
+   "id": "data_imt_emo_su_23",
+   "code": "IMT_EMO_SU_23",
+   "title": "Taux combiné du chômage strict et du sous-emploi lié à la durée de travail par diplôme et par milieu de résidence (%)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Sous-utilisation de la main-d'œuvre",
+   "keywords": "chomeurs",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Diplôme",
+     "count": 5
+    }
+   ],
+   "rows": 15,
+   "kb": 1,
+   "modified": "2026-12-10T11:21:50.235Z"
+  },
+  {
+   "id": "data_imt_emo_su_21",
+   "code": "IMT_EMO_SU_21",
+   "title": "Taux combiné du chômage strict et du sous-emploi lié à la durée de travail par sexe et par milieu de résidence (%)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Sous-utilisation de la main-d'œuvre",
+   "keywords": "chomeurs",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    },
+    {
+     "name": "Sexe",
+     "count": 3
+    }
+   ],
+   "rows": 9,
+   "kb": 1,
+   "modified": "2026-12-10T11:04:43.590Z"
   },
   {
    "id": "data_imt_emo_su_4",
@@ -14956,6 +15178,28 @@
    "rows": 3,
    "kb": 1,
    "modified": "2026-12-03T12:33:28.313Z"
+  },
+  {
+   "id": "data_imt_emo_su_14",
+   "code": "IMT_EMO_SU_14",
+   "title": "Taux de féminité de la main-d'œuvre potentielle par milieu de résidence (%)",
+   "theme": "Marché du travail",
+   "subject": "Marché du travail",
+   "subSubject": "Sous-utilisation de la main-d'œuvre",
+   "keywords": "",
+   "freq": "quarterly",
+   "unit": "%",
+   "first": "T1 2026",
+   "last": "T3 2026",
+   "dims": [
+    {
+     "name": "Milieu",
+     "count": 3
+    }
+   ],
+   "rows": 3,
+   "kb": 1,
+   "modified": "2026-12-09T14:11:10.510Z"
   },
   {
    "id": "data_imt_emo_su_7",
@@ -17616,7 +17860,7 @@
    "freq": "annual",
    "unit": "NOMBRE",
    "first": "2004",
-   "last": "2024",
+   "last": "2025",
    "dims": [
     {
      "name": "Aéroport",
@@ -17625,7 +17869,7 @@
    ],
    "rows": 18,
    "kb": 4,
-   "modified": "2026-03-31T10:47:21.871Z"
+   "modified": "2026-12-11T15:36:40.117Z"
   },
   {
    "id": "data_i1711",
@@ -18036,20 +18280,20 @@
    "freq": "annual",
    "unit": "TONNE",
    "first": "2005",
-   "last": "2024",
+   "last": "2025",
    "dims": [
     {
      "name": "Aéroport",
-     "count": 16
+     "count": 17
     },
     {
      "name": "Destination du voyageur",
      "count": 1
     }
    ],
-   "rows": 16,
+   "rows": 17,
    "kb": 3,
-   "modified": "2026-06-02T15:46:43.925Z"
+   "modified": "2026-12-11T15:09:31.135Z"
   },
   {
    "id": "data_i785",
